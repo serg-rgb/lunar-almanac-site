@@ -14,4 +14,4 @@ Optimized files, with the version in the name because `/assets/` is cached as im
 - `assets/moon/nasa-lro-nearside-v1-1400.avif` (native resolution of this mosaic; not enlarged)
 - `assets/moon/nasa-lro-nearside-v1-1200.webp` (largest WebP still under 150 KB)
 
-The tomato, carrot, cabbage, pumpkin and herb drawings on the promo are original illustrations for this site, not photographs.
+Each crop page and each card on the crops index uses an original inline drawing in the same night-garden palette. Tomato, carrot, cabbage and basil are the drawings first made for the banner. The banner itself is only the Moon photograph.

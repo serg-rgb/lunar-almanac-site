@@ -1,6 +1,7 @@
 """Build the eight Lunar Almanac editions as static HTML. Python 3.9+."""
 import calendar
 import hashlib
+from crop_art import ART
 import json
 import math
 import os
@@ -196,6 +197,9 @@ def load_content():
         raise SystemExit('Duplicate crop slug')
     if len(CROPS) < 25:
         raise SystemExit(f'Expected at least 25 crops, found {len(CROPS)}')
+    missing_art = [slug for slug in slugs if slug not in ART]
+    if missing_art or set(ART) - set(slugs):
+        raise SystemExit(f'Crop art mismatch: missing {missing_art} extra {sorted(set(ART) - set(slugs))}')
     MONTHS = {int(record['head'][0]): record for record in load_records(ROOT / 'content/months.txt')}
     if set(MONTHS) != set(range(1, 13)):
         raise SystemExit('months.txt must define months 1–12')
@@ -343,16 +347,13 @@ def moon_photo(angle, label, mask_id, eager=False):
     )
 
 
-def crop_garland():
-    """Small botanical drawings for the promo. Original artwork, night palette."""
-    drawings = {
-        'tomato': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="48" rx="22" ry="20" fill="#c94b3c"/><ellipse cx="32" cy="42" rx="8" ry="5" fill="#f0b2a8" opacity=".5"/><path fill="#7ea84e" d="M40 30c1.5-7 7-9 11-7-3.5 1.6-5.5 5-5.5 7.2 5.2-.2 10.2-2 12.4 1.6-5.4 1.6-9 1-12 .2.2 3.4-1.6 7-5.9 7s-6.1-3.6-5.9-7c-3 .8-6.6 1.4-12-.2 2.2-3.6 7.2-1.8 12.4-1.6 0-2.2-2-5.6-5.5-7.2 4-2 9.5 0 11 7z"/><path fill="#d8f56a" d="M37 16c1.4 2.2 1.6 3.2.4 4.2-1.6-1.2-2.6-2.6-1.6-4.6.4.1.8.2 1.2.4z"/></svg>''',
-        'carrot': '''<svg viewBox="0 0 80 80" aria-hidden="true"><path fill="#e07a32" d="M36 24c7 12 16 30 10 44-1.6 3.2-7 3.4-9 .2C27 50 28 34 36 24z"/><path fill="#f3c396" opacity=".55" d="M40 30c2.4 8 3.2 18 2.2 30-5.4-8-7.4-18-2.2-30z"/><path fill="#6f9a4e" d="M34 26C30 16 36 10 44 10c1.4 5.2-2.2 8.6-6.2 10.4 6.4-1.2 13.2-.4 15.4 4.2-6.6.4-11.2 2.2-15.6 5-1.6-4.6-5.4-6.6-3.6-3.6z"/><path fill="#d8f56a" d="M42 12c2 3.2 1.6 5.2-.4 6.4-1.6-2-2.8-4-1.2-6.8.6.1 1.1.2 1.6.4z"/></svg>''',
-        'cabbage': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="46" rx="26" ry="20" fill="#4f7d48"/><ellipse cx="40" cy="46" rx="19" ry="15" fill="#8fbf62"/><ellipse cx="40" cy="46" rx="11" ry="8" fill="#e4efd4"/><path fill="#6f9a4e" d="M40 22c7 5 12 9 10 16-6-3.6-12-3.2-18 .4-1.4-6.4.6-11.4 8-16.4z"/><path fill="#d8f56a" d="M36 24c3 2 6 2.4 8 .6-3 .2-5.2-.4-8-.6z"/></svg>''',
-        'pumpkin': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="48" rx="26" ry="18" fill="#e0943a"/><ellipse cx="27" cy="48" rx="10" ry="16" fill="#c97828"/><ellipse cx="53" cy="48" rx="10" ry="16" fill="#c97828"/><path fill="#f2c07a" opacity=".4" d="M34 34c2 8 2 18 0 26-3-8-3-18 0-26z"/><path fill="#6f9a4e" d="M36 18h8c1 6-1 10-4 12-3-2-5-6-4-12z"/><path fill="#d8f56a" d="M44 16c4 2 6 6 5 10-3-1-5-4-5-10z"/></svg>''',
-        'herb': '''<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 72c1-18 2-32 0-48" fill="none" stroke="#6f9a4e" stroke-width="2" stroke-linecap="round"/><ellipse cx="27" cy="40" rx="13" ry="7" transform="rotate(-32 27 40)" fill="#7ea84e"/><ellipse cx="53" cy="36" rx="13" ry="7" transform="rotate(30 53 36)" fill="#b6d96e"/><ellipse cx="29" cy="54" rx="12" ry="6" transform="rotate(-18 29 54)" fill="#5f8a46"/><ellipse cx="52" cy="52" rx="12" ry="6" transform="rotate(20 52 52)" fill="#9dcc6a"/><ellipse cx="40" cy="20" rx="6" ry="10" fill="#d8f56a"/></svg>''',
-    }
-    return ''.join(f'<span class="crop crop-{name}">{svg}</span>' for name, svg in drawings.items())
+def crop_svg(slug, label):
+    """Inline drawing. The accessible name is the crop’s name in this language."""
+    label = esc(label)
+    return (
+        f'<svg class="crop-svg" viewBox="0 0 80 80" role="img" aria-label="{label}">'
+        f'<title>{label}</title>{ART[slug]}</svg>'
+    )
 
 
 def format_date(lang, c, year, month, day, with_year=True):
@@ -418,7 +419,7 @@ def promo(c, lang):
 <p>{esc(c["moonplanBody"])} <a href="{MOONPLAN}{lang}/">{esc(c["moonplanLink"])}</a></p>
 <div class="promo-links"><a href="{APP}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
 <a class="qr" href="{APP}"><img src="/assets/moonplan/app-qr.svg" width="72" height="72" alt="{esc(c["appAlt"])}"></a></div></div>
-<div class="promo-art" aria-hidden="true">{crop_garland()}<div class="moon-stage">{moon_photo(180, None, "moon-mask-promo")}</div></div></aside>'''
+<div class="promo-art"><div class="moon-stage">{moon_photo(180, None, "moon-mask-promo")}</div></div></aside>'''
 
 
 def contextual(c, lang):
@@ -586,10 +587,12 @@ def home(lang, c):
 def crop_card(lang, c, crop):
     slug, cat, tradition = crop['head'][0], crop['head'][1], crop['head'][2]
     text = crop['i18n'][lang]
+    name_id = f'crop-{slug}'
     return (
-        f'<a class="card" href="/{lang}/crops/{slug}/">{badge(c, tradition)}'
+        f'<a class="card" href="/{lang}/crops/{slug}/" aria-labelledby="{name_id}">'
+        f'<span class="crop-art">{crop_svg(slug, text["name"])}</span>{badge(c, tradition)}'
         f'<span class="kicker">{esc(cat_label(c, cat))}</span>'
-        f'<span class="name">{esc(text["name"])}</span><p class="sum">{esc(text["summary"])}</p></a>'
+        f'<span class="name" id="{name_id}">{esc(text["name"])}</span><p class="sum">{esc(text["summary"])}</p></a>'
     )
 
 
@@ -624,9 +627,10 @@ def crop_page(lang, c, crop):
     )
     related_html = f'<p class="note">{esc(c["related"])}: {guide_links}</p>' if guide_links else ''
     body = (
-        f'<header class="lead"><p class="kicker">{esc(cat_label(c, cat))}</p><h1>{esc(text["title"])}</h1>'
+        f'<header class="lead crop-lead"><div class="crop-hero">{crop_svg(slug, text["name"])}</div><div>'
+        f'<p class="kicker">{esc(cat_label(c, cat))}</p><h1>{esc(text["title"])}</h1>'
         f'<p class="lede">{esc(text["summary"])}</p>{badge(c, tradition)}'
-        f'<p class="note">{esc(c["climate"])}</p></header><div class="advice">{sections}</div>'
+        f'<p class="note">{esc(c["climate"])}</p></div></header><div class="advice">{sections}</div>'
         f'<section class="section"><h2>{esc(c["calendar"])} · 2027</h2><p>{esc(c["yearIntro"])}</p>{month_links(lang, c, 2027)}</section>'
         f'{related_html}{sources_aside(c, source_keys.split(",") + ["study"])}{contextual(c, lang)}'
     )
