@@ -106,7 +106,7 @@ es sow | Siembra directa a 2–3 cm, en suelo húmedo pero no encharcado. Aguant
 es transplant | No le gusta el trasplante. Si tienes que moverlo, hazlo pequeño y con las raíces enteras.
 es harvest | Coge los de desgranar cuando la vaina esté llena. Los tirabeques y los cometodo, mientras la vaina siga tierna. El azúcar pasa a almidón si esperas.
 es tips | Un enrejado mantiene las vainas limpias // Una segunda hilera dos semanas después vale más que una siembra enorme // En veranos calurosos, una cosecha temprana y otra tardía ganan a la de pleno verano
-es region | En clima fresco es de primavera; donde el verano quema, de otoño o invierno. En el sur, la ventana fresca cae en otros meses. En el trópico bajo va mal.
+es region | En clima fresco es de primavera; donde el verano quema, de otoño o invierno. En el sur, la época fresca cae en otros meses. En el trópico bajo va mal.
 es lore | Los almanaques lo agrupan con lo de superficie y la luna creciente. La señal real es el suelo fresco.
 fr name | Pois
 fr title | Quand semer les pois

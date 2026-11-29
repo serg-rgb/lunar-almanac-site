@@ -29,7 +29,7 @@ de region | Kurze, kühle Sommer brauchen frühe Sorten. In heißfeuchtem Klima 
 de lore | Angloamerikanische Almanache rechnen Tomaten zu den Fruchtgemüsen und legen Aussaat und Pflanzung auf den zunehmenden Mond.
 es name | Tomates
 es title | Cuándo sembrar tomates y trasplantarlos
-es summary | Siembra los tomates bajo techo unas seis u ocho semanas antes de la última helada de primavera y plántalos fuera solo cuando las noches se queden por encima de unos 10 °C. La luna creciente es una tradición opcional dentro de esa ventana, no un sustituto.
+es summary | Siembra los tomates bajo techo unas seis u ocho semanas antes de la última helada de primavera y plántalos fuera solo cuando las noches se queden por encima de unos 10 °C. La luna creciente es una tradición opcional dentro de ese plazo, no un sustituto.
 es sow | Cuenta desde la helada que esperas en tu huerto. Siembra en un sustrato húmedo y mantén las macetas cerca de 21–27 °C hasta que nazcan. La luz fuerte evita que las plántulas se alarguen. En una habitación cálida y clara bastan cinco o seis semanas; en una fresca hace falta más.
 es transplant | Aclimata durante siete a diez días. Planta el tallo un poco más profundo que en la maceta, en suelo ya templado, pasada la helada. La tierra fría y empapada frena el crecimiento.
 es harvest | Cosecha cuando el fruto tenga el color maduro de su variedad. Antes de una helada de otoño, entra los frutos verdes ya grandes para que terminen de colorear dentro.
