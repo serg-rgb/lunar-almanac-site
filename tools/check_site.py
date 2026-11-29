@@ -99,6 +99,28 @@ def main():
             if expect not in by_route:
                 errors.append(f'{route} hreflang points at missing {expect}')
                 break
+    html_pages = sorted(DIST.rglob('*.html'))
+    missing_banner = []
+    for path in html_pages:
+        text = path.read_text(encoding='utf-8')
+        route = route_of(path) if path.name == 'index.html' else '/' + path.relative_to(DIST).as_posix()
+        if route == '/404.html':
+            lang = 'en'
+        elif route == '/':
+            lang = 'en'
+        else:
+            lang = route.strip('/').split('/')[0]
+        store = {'en': 'us', 'de': 'de', 'es': 'es', 'fr': 'fr', 'it': 'it', 'pt-br': 'br', 'ru': 'ru', 'ja': 'jp'}[lang]
+        ok = (
+            text.count('class="promo"') == 1
+            and f'https://apps.apple.com/{store}/app/id6830957447' in text
+            and f'/assets/app-store-{lang}.svg' in text
+            and 'nasa-lro-nearside-v1-' in text
+        )
+        if not ok:
+            missing_banner.append(route)
+            errors.append(f'{route} missing Moonplan banner')
+    print(f'{len(html_pages)} pages, {len(html_pages) - len(missing_banner)} with Moonplan banner')
     print(f'{len(pages)} pages, {len(errors)} errors')
     for line in errors[:40]:
         print(line)

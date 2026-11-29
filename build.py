@@ -23,6 +23,7 @@ NAMES = dict(zip(LANGS, (
     'Português (Brasil)', 'Русский', '日本語',
 )))
 APP = 'https://apps.apple.com/app/id6830957447'
+STORE = {'en': 'us', 'de': 'de', 'es': 'es', 'fr': 'fr', 'it': 'it', 'pt-br': 'br', 'ru': 'ru', 'ja': 'jp'}
 MOONPLAN = 'https://moonplan.day/'
 CATS = ('vegetable', 'herb', 'berry', 'flower', 'fruit', 'houseplant')
 CONTENT_DATE = '2026-11-29'
@@ -422,13 +423,18 @@ def month_links(lang, c, year):
     return f'<nav class="months">{links}</nav>'
 
 
+def app_url(lang):
+    return f'https://apps.apple.com/{STORE[lang]}/app/id6830957447'
+
+
 def promo(c, lang):
+    store = app_url(lang)
     return f'''<aside class="promo" aria-label="Moonplan">
-<div><a class="brandish" href="{APP}"><img class="icon" src="/assets/moonplan/app-icon.webp" width="36" height="36" alt="">{esc(c["cta"])}</a>
+<div><a class="brandish" href="{store}"><img class="icon" src="/assets/moonplan/app-icon.webp" width="36" height="36" alt="">{esc(c["cta"])}</a>
 <h2>{esc(c["cta"])}</h2><p>{esc(c["ctaBody"])}</p>
 <p>{esc(c["moonplanBody"])} <a href="{MOONPLAN}{lang}/">{esc(c["moonplanLink"])}</a></p>
-<div class="promo-links"><a href="{APP}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
-<a class="qr" href="{APP}"><img src="/assets/moonplan/app-qr.svg" width="72" height="72" alt="{esc(c["appAlt"])}"></a></div></div>
+<div class="promo-links"><a href="{store}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
+<a class="qr" href="{store}"><img src="/assets/moonplan/app-qr.svg" width="72" height="72" alt="{esc(c["appAlt"])}"></a></div></div>
 <div class="promo-art"><div class="moon-stage">{moon_photo(180, None, "moon-mask-promo")}</div></div></aside>'''
 
 
@@ -497,7 +503,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
 <header><div class="bar"><a class="brand" href="/{lang}/">{logo}</a>{nav}
 <div class="tools"><button type="button" class="theme" data-theme-toggle data-to-dark="{esc(c["themeToDark"])}" data-to-light="{esc(c["themeToLight"])}" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.5 2.5a9 9 0 1 0 7 14 7 7 0 0 1-7-14Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path stroke="currentColor" stroke-width="2" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></button>
 <details class="langs"><summary aria-label="{esc(c["language"])}">{esc(NAMES[lang])}</summary><div>{switches}</div></details></div></div>{sub}</header>
-<main id="main" class="wrap">{crumb}{body}</main>
+<main id="main" class="wrap">{crumb}{body}{promo(c, lang)}</main>
 <footer><div class="foot"><div><a class="brand" href="/{lang}/">{logo}</a><p class="note">{esc(c["footerNote"])}</p><small>© Aurelia Labs LLC · <a href="mailto:admin@aurelialabs.io">admin@aurelialabs.io</a></small></div>{foot}</div></footer>
 <script src="{STATIC["js"]}"></script></body></html>'''
     target = OUT / route.strip('/') / 'index.html'
@@ -603,8 +609,7 @@ def home(lang, c):
 <div class="card-grid">{cards_html}</div><p><a class="btn" href="/{lang}/crops/">{esc(c["browse"])}</a></p></section>
 <section class="section"><p class="kicker">05</p><h2>{esc(c["guides"])}</h2><p>{esc(c["guidesIntro"])}</p><p><a href="/{lang}/guides/">{esc(c["guides"])}</a></p></section>
 <section class="section split"><article><p class="kicker">{esc(c["news"])}</p><h2>{esc(c["story"])}</h2><p>{esc(c["newsBody"].split("|")[0])}</p><p><a href="/{lang}/news/2027-edition/">{esc(c["read"])}</a></p></article>
-<article><p class="kicker">2026 / 2027</p><h2>{esc(c["archive"])}</h2><p>{esc(c["archiveNote"])}</p><p><a href="/{lang}/archive/">{esc(c["archive"])}</a></p></article></section>
-{promo(c, lang)}'''
+<article><p class="kicker">2026 / 2027</p><h2>{esc(c["archive"])}</h2><p>{esc(c["archiveNote"])}</p><p><a href="/{lang}/archive/">{esc(c["archive"])}</a></p></article></section>'''
     write_page(lang, c, '', c['title'], c['intro'], body, extra_head=moon_preload())
 
 
@@ -740,7 +745,7 @@ def traditions_page(lang, c):
         f'<header class="lead"><p class="kicker">{esc(c["edition"])}</p><h1>{esc(c["trad"])}</h1></header>'
         f'<div class="prose">{paras(c["tradBody"].replace("|", "||"))}</div>'
         f'<div class="table-wrap">{table}</div><div class="prose">{extra}</div>'
-        f'<div class="phase-grid">{cards}</div>{article_note(lang, c, "traditions")}{sources_aside(c, ("lore", "roots", "roman", "flowers", "study", "illinois", "wsu", "astro"))}{promo(c, lang)}'
+        f'<div class="phase-grid">{cards}</div>{article_note(lang, c, "traditions")}{sources_aside(c, ("lore", "roots", "roman", "flowers", "study", "illinois", "wsu", "astro"))}'
     )
     write_page(lang, c, 'traditions/', c['trad'], c['tradBody'].split('|')[0], body, 'WebPage', [(f'/{lang}/traditions/', c['trad'])])
 
@@ -1174,7 +1179,9 @@ def selector():
 <link rel="stylesheet" href="{STATIC["css"]}"><script type="application/ld+json">{payload}</script></head>
 <body><main class="wrap selector"><img src="/assets/mark.svg" width="64" height="64" alt=""><p class="kicker">2026–2027</p>
 <h1>Lunar Almanac</h1><p class="lede">A lunar planting calendar in eight languages. Choose one to open the sowing tables and crop guides.</p>
-<nav class="months">{links}</nav></main><script src="{STATIC["js"]}"></script></body></html>'''
+<nav class="months">{links}</nav></main>
+<div class="wrap">{promo(read('en'), 'en')}</div>
+<script src="{STATIC["js"]}"></script></body></html>'''
     (OUT / 'index.html').write_text(html, encoding='utf-8')
     SITEMAP.append(('/', CONTENT_DATE))
 
@@ -1240,12 +1247,24 @@ def write_sitemap():
     (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n', encoding='utf-8')
 
 
+def not_found():
+    c = read('en')
+    html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · {esc(c["brand"])}</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="{STATIC["css"]}"></head>
+<body><main id="main" class="wrap"><p class="kicker">404</p><h1>Page not found</h1>
+<p class="lede">That address is not in this almanac.</p><p><a href="/">Choose a language</a></p>
+{promo(c, 'en')}</main></body></html>'''
+    (OUT / '404.html').write_text(html, encoding='utf-8')
+
+
 def build():
     load_content()
     prepare_output()
     for lang in LANGS:
         edition(lang, read(lang))
     selector()
+    not_found()
     write_sitemap()
     print(len(SITEMAP), 'pages')
 
