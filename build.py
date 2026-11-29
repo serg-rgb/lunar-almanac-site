@@ -268,10 +268,38 @@ def illum_pct(angle):
 
 
 def moon_svg(angle, label=None):
+    attrs = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return (
+        f'<svg viewBox="0 0 100 100"{attrs}>'
+        f'<circle cx="50" cy="50" r="48" fill="#1c2633" stroke="#d5deea" stroke-width="1.25"/>'
+        f'<path fill="#f4f0e4" d="{lit_path(angle, radius=46)}"/></svg>'
+    )
+
+
+# Photograph: NASA/GSFC/Arizona State University, Lunar Reconnaissance Orbiter
+# Camera, nearside mosaic from mid-December 2010. Public domain.
+# https://apod.nasa.gov/apod/ap110303.html
+# Crop drawings beside the promo are original illustrations for this site.
+MOON_AVIF = (
+    ('/assets/moon/nasa-lro-nearside-v1-480.avif', 480),
+    ('/assets/moon/nasa-lro-nearside-v1-640.avif', 640),
+    ('/assets/moon/nasa-lro-nearside-v1-800.avif', 800),
+    ('/assets/moon/nasa-lro-nearside-v1-1400.avif', 1400),
+)
+MOON_WEBP = (
+    ('/assets/moon/nasa-lro-nearside-v1-480.webp', 480),
+    ('/assets/moon/nasa-lro-nearside-v1-640.webp', 640),
+    ('/assets/moon/nasa-lro-nearside-v1-800.webp', 800),
+    ('/assets/moon/nasa-lro-nearside-v1-1200.webp', 1200),
+)
+MOON_SIZES = '(max-width: 700px) 240px, 280px'
+
+
+def lit_path(angle, radius=50, cx=50, cy=50, steps=48):
+    """Northern view: waxing light on the right. Same curve as assets/site.js."""
     angle = angle % 360
     mirror = angle > 180
     phi = math.radians(360 - angle if mirror else angle)
-    radius, cx, cy, steps = 46, 50, 50, 48
     right, term = [], []
     for step in range(steps + 1):
         y = -radius + (2 * radius * step) / steps
@@ -283,13 +311,48 @@ def moon_svg(angle, label=None):
             x_term = 2 * cx - x_term
         right.append(f'{x_limb:.2f} {cy + y:.2f}')
         term.append(f'{x_term:.2f} {cy + y:.2f}')
-    path = 'M ' + ' L '.join(right + term[::-1]) + ' Z'
-    attrs = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return 'M ' + ' L '.join(right + term[::-1]) + ' Z'
+
+
+def moon_preload():
+    srcset = ', '.join(f'{url} {width}w' for url, width in MOON_AVIF)
     return (
-        f'<svg viewBox="0 0 100 100"{attrs}>'
-        f'<circle cx="50" cy="50" r="48" fill="#1c2633" stroke="#d5deea" stroke-width="1.25"/>'
-        f'<path fill="#f4f0e4" d="{path}"/></svg>'
+        f'<link rel="preload" as="image" type="image/avif" imagesrcset="{srcset}" '
+        f'imagesizes="{MOON_SIZES}">'
     )
+
+
+def moon_photo(angle, label, mask_id, eager=False):
+    """Full-disc NASA photo with the unlit part covered. Northern orientation."""
+    avif = ', '.join(f'{url} {width}w' for url, width in MOON_AVIF)
+    webp = ', '.join(f'{url} {width}w' for url, width in MOON_WEBP)
+    loading = 'eager' if eager else 'lazy'
+    fetch = 'high' if eager else 'low'
+    labelled = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return (
+        f'<div class="moon-photo"{labelled}>'
+        f'<picture><source type="image/avif" srcset="{avif}" sizes="{MOON_SIZES}">'
+        f'<img src="/assets/moon/nasa-lro-nearside-v1-800.webp" srcset="{webp}" sizes="{MOON_SIZES}" '
+        f'width="280" height="280" alt="" decoding="async" loading="{loading}" fetchpriority="{fetch}"></picture>'
+        f'<svg class="moon-shade" viewBox="0 0 100 100" aria-hidden="true"><defs>'
+        f'<mask id="{mask_id}"><rect width="100" height="100" fill="#fff"/>'
+        f'<path data-moon-lit d="{lit_path(angle)}"/></mask></defs>'
+        f'<circle cx="50" cy="50" r="50" fill="#05080c" mask="url(#{mask_id})"/>'
+        f'<circle cx="50" cy="50" r="49.25" fill="none" stroke="rgba(213,222,234,.5)" stroke-width="0.6"/>'
+        f'</svg></div>'
+    )
+
+
+def crop_garland():
+    """Small botanical drawings for the promo. Original artwork, night palette."""
+    drawings = {
+        'tomato': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="48" rx="22" ry="20" fill="#c94b3c"/><ellipse cx="32" cy="42" rx="8" ry="5" fill="#f0b2a8" opacity=".5"/><path fill="#7ea84e" d="M40 30c1.5-7 7-9 11-7-3.5 1.6-5.5 5-5.5 7.2 5.2-.2 10.2-2 12.4 1.6-5.4 1.6-9 1-12 .2.2 3.4-1.6 7-5.9 7s-6.1-3.6-5.9-7c-3 .8-6.6 1.4-12-.2 2.2-3.6 7.2-1.8 12.4-1.6 0-2.2-2-5.6-5.5-7.2 4-2 9.5 0 11 7z"/><path fill="#d8f56a" d="M37 16c1.4 2.2 1.6 3.2.4 4.2-1.6-1.2-2.6-2.6-1.6-4.6.4.1.8.2 1.2.4z"/></svg>''',
+        'carrot': '''<svg viewBox="0 0 80 80" aria-hidden="true"><path fill="#e07a32" d="M36 24c7 12 16 30 10 44-1.6 3.2-7 3.4-9 .2C27 50 28 34 36 24z"/><path fill="#f3c396" opacity=".55" d="M40 30c2.4 8 3.2 18 2.2 30-5.4-8-7.4-18-2.2-30z"/><path fill="#6f9a4e" d="M34 26C30 16 36 10 44 10c1.4 5.2-2.2 8.6-6.2 10.4 6.4-1.2 13.2-.4 15.4 4.2-6.6.4-11.2 2.2-15.6 5-1.6-4.6-5.4-6.6-3.6-3.6z"/><path fill="#d8f56a" d="M42 12c2 3.2 1.6 5.2-.4 6.4-1.6-2-2.8-4-1.2-6.8.6.1 1.1.2 1.6.4z"/></svg>''',
+        'cabbage': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="46" rx="26" ry="20" fill="#4f7d48"/><ellipse cx="40" cy="46" rx="19" ry="15" fill="#8fbf62"/><ellipse cx="40" cy="46" rx="11" ry="8" fill="#e4efd4"/><path fill="#6f9a4e" d="M40 22c7 5 12 9 10 16-6-3.6-12-3.2-18 .4-1.4-6.4.6-11.4 8-16.4z"/><path fill="#d8f56a" d="M36 24c3 2 6 2.4 8 .6-3 .2-5.2-.4-8-.6z"/></svg>''',
+        'pumpkin': '''<svg viewBox="0 0 80 80" aria-hidden="true"><ellipse cx="40" cy="48" rx="26" ry="18" fill="#e0943a"/><ellipse cx="27" cy="48" rx="10" ry="16" fill="#c97828"/><ellipse cx="53" cy="48" rx="10" ry="16" fill="#c97828"/><path fill="#f2c07a" opacity=".4" d="M34 34c2 8 2 18 0 26-3-8-3-18 0-26z"/><path fill="#6f9a4e" d="M36 18h8c1 6-1 10-4 12-3-2-5-6-4-12z"/><path fill="#d8f56a" d="M44 16c4 2 6 6 5 10-3-1-5-4-5-10z"/></svg>''',
+        'herb': '''<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 72c1-18 2-32 0-48" fill="none" stroke="#6f9a4e" stroke-width="2" stroke-linecap="round"/><ellipse cx="27" cy="40" rx="13" ry="7" transform="rotate(-32 27 40)" fill="#7ea84e"/><ellipse cx="53" cy="36" rx="13" ry="7" transform="rotate(30 53 36)" fill="#b6d96e"/><ellipse cx="29" cy="54" rx="12" ry="6" transform="rotate(-18 29 54)" fill="#5f8a46"/><ellipse cx="52" cy="52" rx="12" ry="6" transform="rotate(20 52 52)" fill="#9dcc6a"/><ellipse cx="40" cy="20" rx="6" ry="10" fill="#d8f56a"/></svg>''',
+    }
+    return ''.join(f'<span class="crop crop-{name}">{svg}</span>' for name, svg in drawings.items())
 
 
 def format_date(lang, c, year, month, day, with_year=True):
@@ -355,7 +418,7 @@ def promo(c, lang):
 <p>{esc(c["moonplanBody"])} <a href="{MOONPLAN}{lang}/">{esc(c["moonplanLink"])}</a></p>
 <div class="promo-links"><a href="{APP}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
 <a class="qr" href="{APP}"><img src="/assets/moonplan/app-qr.svg" width="72" height="72" alt="{esc(c["appAlt"])}"></a></div></div>
-<div class="moon-stage" aria-hidden="true">{moon_svg(180)}</div></aside>'''
+<div class="promo-art" aria-hidden="true">{crop_garland()}<div class="moon-stage">{moon_photo(180, None, "moon-mask-promo")}</div></div></aside>'''
 
 
 def contextual(c, lang):
@@ -371,7 +434,7 @@ def nav_html(c, path, items, cls):
     return f'<nav class="{cls}">' + ''.join(parts) + '</nav>'
 
 
-def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None):
+def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None, extra_head=''):
     route = f'/{lang}/{path}'
     title_e, desc_e = esc(title), esc(desc)
     nav = nav_html(c, path, NAV, 'nav').replace('{lang}', lang)
@@ -416,7 +479,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
 <meta property="og:type" content="{'article' if kind == 'Article' else 'website'}"><meta property="og:image" content="{ORIGIN}/assets/night-garden.webp">
 <meta property="og:locale" content="{OG_LOCALE[lang]}"><meta property="og:site_name" content="{esc(c["brand"])}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eef2ec">
-<meta name="apple-itunes-app" content="app-id=6830957447"><link rel="icon" href="/assets/mark.svg">{fonts}
+<meta name="apple-itunes-app" content="app-id=6830957447"><link rel="icon" href="/assets/mark.svg">{fonts}{extra_head}
 <link rel="stylesheet" href="{STATIC["css"]}"><script type="application/ld+json">{payload}</script></head>
 <body><a class="skip" href="#main">{esc(c["skip"])}</a>
 <header><div class="bar"><a class="brand" href="/{lang}/">{logo}</a>{nav}
@@ -487,7 +550,7 @@ def hero(lang, c):
 <div class="actions"><a class="btn" href="/{lang}/2027/">{esc(c["open"])}</a>
 <a class="btn ghost" data-this-month href="{this_month}">{esc(c["thisMonth"])}</a></div></div>
 <div class="hero-moon" data-moon data-phases="{esc(c["phaseEight"])}" data-wax="{esc(c["growth"].split("|")[0])}" data-wane="{esc(c["growth"].split("|")[1])}" data-next="{esc(c["nextPhase"])}" data-local="{esc(c["localTime"])}">
-<div class="moon-stage" data-moon-stage>{moon_svg(angle, phase)}</div>
+<div class="moon-stage" data-moon-stage>{moon_photo(angle, phase, "moon-mask-hero", eager=True)}</div>
 <p class="kicker">{esc(c["moonNow"])}</p>
 <p class="moon-phase" data-moon-phase>{esc(phase)}</p>
 <p class="moon-illum" data-moon-illum>{illum_pct(angle)}%</p>
@@ -517,7 +580,7 @@ def home(lang, c):
 <section class="section split"><article><p class="kicker">{esc(c["news"])}</p><h2>{esc(c["story"])}</h2><p>{esc(c["newsBody"].split("|")[0])}</p><p><a href="/{lang}/news/2027-edition/">{esc(c["read"])}</a></p></article>
 <article><p class="kicker">2026 / 2027</p><h2>{esc(c["archive"])}</h2><p>{esc(c["archiveNote"])}</p><p><a href="/{lang}/archive/">{esc(c["archive"])}</a></p></article></section>
 {promo(c, lang)}'''
-    write_page(lang, c, '', c['title'], c['intro'], body)
+    write_page(lang, c, '', c['title'], c['intro'], body, extra_head=moon_preload())
 
 
 def crop_card(lang, c, crop):
