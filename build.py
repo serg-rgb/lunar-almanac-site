@@ -209,7 +209,7 @@ def load_content():
     global ARTICLES
     ARTICLES = load_records(ROOT / 'content/articles.txt')
     for record in ARTICLES:
-        record['langs'] = ('en', 'ru')
+        record['langs'] = LANGS
         for lang in record['langs']:
             text = record['i18n'][lang]
             if not text.get('title') or not text.get('desc') or not text.get('s1') or not text.get('faqs'):
@@ -890,10 +890,22 @@ TOKEN = re.compile(r'\{([a-z0-9:-]+)\}')
 TABLE_HEAD = {
     'en': ('Month', 'Waning days, excluding new moon and full moon'),
     'ru': ('Месяц', 'Убывающая Луна, без новолуния и полнолуния'),
+    'de': ('Monat', 'Abnehmende Tage, ohne Neu- und Vollmond'),
+    'es': ('Mes', 'Días de luna menguante, sin luna nueva ni llena'),
+    'fr': ('Mois', 'Jours de lune décroissante, hors nouvelle et pleine lune'),
+    'it': ('Mese', 'Giorni di luna calante, senza luna nuova né piena'),
+    'pt-br': ('Mês', 'Dias de lua minguante, sem lua nova nem cheia'),
+    'ja': ('月', '欠けていく日（新月と満月の日を除く）'),
 }
 QUARTER_HEAD = {
     'en': ('Quarter', 'UTC'),
     'ru': ('Четверть', 'UTC'),
+    'de': ('Viertel', 'UTC'),
+    'es': ('Cuarto', 'UTC'),
+    'fr': ('Quartier', 'UTC'),
+    'it': ('Quarto', 'UTC'),
+    'pt-br': ('Quarto', 'UTC'),
+    'ja': ('四分点', 'UTC'),
 }
 
 
@@ -909,10 +921,29 @@ def waning_days(year, month):
     return found
 
 
+def month_label(lang, c, year, month):
+    name = c['months'].split('|')[int(month) - 1]
+    if lang == 'ja':
+        return f'{year}年{int(month)}月'
+    return f'{name} {year}'
+
+
 def month_link(lang, c, year, month):
-    name = c['months'].split('|')[month - 1]
-    label = f'{year}年{month}月' if lang == 'ja' else f'{name} {year}'
-    return f'<a href="/{lang}/{year}/{month:02}/">{esc(label)}</a>'
+    label = month_label(lang, c, year, month)
+    return f'<a href="/{lang}/{year}/{int(month):02}/">{esc(label)}</a>'
+
+
+def quarter_stamp(lang, c, moment):
+    date = format_date(lang, c, moment.year, moment.month, moment.day)
+    return f'{date}, {moment:%H:%M} UTC'
+
+
+def format_day_list(lang, days):
+    if lang == 'ja':
+        return '、'.join(f'{day}日' for day in days)
+    if lang == 'de':
+        return ', '.join(f'{day}.' for day in days)
+    return ', '.join(str(day) for day in days)
 
 
 def token_label(key, lang, c):
@@ -920,8 +951,7 @@ def token_label(key, lang, c):
         return crop_map()[key.split(':', 1)[1]]['i18n'][lang]['name']
     if key.startswith('month:'):
         year, month = key.split(':')[1].split('-')
-        name = c['months'].split('|')[int(month) - 1]
-        return f'{name} {year}'
+        return month_label(lang, c, year, month)
     if key == 'traditions':
         return c['trad']
     if key.startswith('guide:'):
@@ -977,7 +1007,7 @@ def quarter_table(year, month, lang, c):
         if moment.year == year and moment.month == month and quarter in (0, 1, 2, 3):
             phase = names[quarter * 2]
             rows.append(
-                f'<tr><th scope="row">{esc(phase)}</th><td>{moment:%Y-%m-%d %H:%M} UTC</td></tr>'
+                f'<tr><th scope="row">{esc(phase)}</th><td>{esc(quarter_stamp(lang, c, moment))}</td></tr>'
             )
     head = ''.join(f'<th scope="col">{esc(item)}</th>' for item in heads)
     caption = month_link(lang, c, year, month)
@@ -988,7 +1018,7 @@ def phase_day_table(months, lang, c, year=2027):
     heads = TABLE_HEAD[lang]
     rows = []
     for month in months:
-        days = ', '.join(str(day) for day in waning_days(year, month))
+        days = format_day_list(lang, waning_days(year, month))
         rows.append(f'<tr><th scope="row">{month_link(lang, c, year, month)}</th><td>{esc(days)}</td></tr>')
     head = ''.join(f'<th scope="col">{esc(item)}</th>' for item in heads)
     return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
@@ -1010,25 +1040,55 @@ def rich_blocks(text, lang, c):
     return ''.join(blocks)
 
 
+NOTE = {
+    'en': (
+        'A longer look at whether planting by the moon works, and the 2027 potato dates if you want the tradition beside the soil: ',
+        'The direct answer, with the sources, is ',
+    ),
+    'ru': (
+        'Отдельный разбор, помогает ли посадка по Луне, и даты 2027 года для картофеля, если хотите держать традицию рядом с почвой: ',
+        'Короткий ответ на вопрос, есть ли у этого основания, собран на странице ',
+    ),
+    'de': (
+        'Ob Gärtnern nach dem Mond hilft, und die Kartoffeltage 2027, wenn Sie die Überlieferung neben der Bodenregel wollen: ',
+        'Die direkte Antwort, mit den Quellen: ',
+    ),
+    'es': (
+        'Si ayuda cultivar según la Luna, y los días de 2027 para la patata si quieres la tradición junto a la regla del suelo: ',
+        'La respuesta directa, con las fuentes: ',
+    ),
+    'fr': (
+        'Si jardiner avec la Lune aide, et les dates 2027 de la pomme de terre si vous voulez la tradition à côté de la règle du sol : ',
+        'La réponse directe, avec les sources : ',
+    ),
+    'it': (
+        'Se coltivare secondo la Luna aiuta, e i giorni 2027 per le patate se vuoi la tradizione accanto alla regola del suolo: ',
+        'La risposta diretta, con le fonti: ',
+    ),
+    'pt-br': (
+        'Se plantar conforme a Lua ajuda, e os dias de 2027 para a batata se você quiser a tradição ao lado da regra do solo: ',
+        'A resposta direta, com as fontes: ',
+    ),
+    'ja': (
+        '月に合わせて植えることが役立つか、そして土の条件と並べて言い伝えを使う場合の2027年のジャガイモの日：',
+        '根拠つきの直接の答えは',
+    ),
+}
+
+
 def article_note(lang, c, slug):
-    if lang not in ('en', 'ru'):
+    by_slug = {item['head'][0]: item for item in ARTICLES}
+    evidence = by_slug.get('does-planting-by-the-moon-work')
+    potatoes = by_slug.get('potatoes-by-the-moon-2027')
+    if not evidence or lang not in evidence['langs'] or lang not in NOTE:
         return ''
-    if slug == 'potato':
-        if lang == 'ru':
-            return (
-                '<p class="note">Отдельный разбор, помогает ли посадка по Луне, и даты 2027 года для картофеля, '
-                f'если хотите держать традицию рядом с почвой: <a href="/ru/guides/does-planting-by-the-moon-work/">помогает ли сажать по Луне</a> · '
-                f'<a href="/ru/guides/potatoes-by-the-moon-2027/">картофель по Луне в 2027</a>.</p>'
-            )
-        return (
-            '<p class="note">A longer look at whether planting by the moon works, and the 2027 potato dates if you want the tradition beside the soil: '
-            f'<a href="/en/guides/does-planting-by-the-moon-work/">does planting by the moon work?</a> · '
-            f'<a href="/en/guides/potatoes-by-the-moon-2027/">potatoes by the moon in 2027</a>.</p>'
-        )
+    lead, direct = NOTE[lang]
+    evidence_link = f'<a href="/{lang}/guides/does-planting-by-the-moon-work/">{esc(evidence["i18n"][lang]["title"])}</a>'
+    if slug == 'potato' and potatoes:
+        potato_link = f'<a href="/{lang}/guides/potatoes-by-the-moon-2027/">{esc(potatoes["i18n"][lang]["title"])}</a>'
+        return f'<p class="note">{esc(lead)}{evidence_link} · {potato_link}.</p>'
     if slug == 'traditions':
-        if lang == 'ru':
-            return '<p class="note">Короткий ответ на вопрос, есть ли у этого основания, собран на странице <a href="/ru/guides/does-planting-by-the-moon-work/">помогает ли сажать по Луне</a>.</p>'
-        return '<p class="note">The direct answer, with the sources, is <a href="/en/guides/does-planting-by-the-moon-work/">does planting by the moon work?</a></p>'
+        return f'<p class="note">{esc(direct)}{evidence_link}.</p>'
     return ''
 
 
