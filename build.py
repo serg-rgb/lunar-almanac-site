@@ -430,7 +430,7 @@ def app_url(lang):
 def promo(c, lang):
     store = app_url(lang)
     return f'''<aside class="promo" aria-label="Moonplan">
-<div><a class="brandish" href="{store}"><img class="icon" src="/assets/moonplan/app-icon.webp" width="36" height="36" alt="">{esc(c["cta"])}</a>
+<div><a class="brandish" href="{store}"><img class="icon" src="/assets/moonplan/app-icon.webp" width="36" height="36" alt="">Moonplan</a>
 <h2>{esc(c["cta"])}</h2><p>{esc(c["ctaBody"])}</p>
 <p>{esc(c["moonplanBody"])} <a href="{MOONPLAN}{lang}/">{esc(c["moonplanLink"])}</a></p>
 <div class="promo-links"><a href="{store}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
