@@ -1,6 +1,7 @@
 """Build the eight Lunar Almanac editions as static HTML. Python 3.9+."""
 import calendar
 import hashlib
+from crop_art import ART
 import json
 import math
 import os
@@ -196,6 +197,9 @@ def load_content():
         raise SystemExit('Duplicate crop slug')
     if len(CROPS) < 25:
         raise SystemExit(f'Expected at least 25 crops, found {len(CROPS)}')
+    missing_art = [slug for slug in slugs if slug not in ART]
+    if missing_art or set(ART) - set(slugs):
+        raise SystemExit(f'Crop art mismatch: missing {missing_art} extra {sorted(set(ART) - set(slugs))}')
     MONTHS = {int(record['head'][0]): record for record in load_records(ROOT / 'content/months.txt')}
     if set(MONTHS) != set(range(1, 13)):
         raise SystemExit('months.txt must define months 1–12')
@@ -268,10 +272,38 @@ def illum_pct(angle):
 
 
 def moon_svg(angle, label=None):
+    attrs = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return (
+        f'<svg viewBox="0 0 100 100"{attrs}>'
+        f'<circle cx="50" cy="50" r="48" fill="#1c2633" stroke="#d5deea" stroke-width="1.25"/>'
+        f'<path fill="#f4f0e4" d="{lit_path(angle, radius=46)}"/></svg>'
+    )
+
+
+# Photograph: NASA/GSFC/Arizona State University, Lunar Reconnaissance Orbiter
+# Camera, nearside mosaic from mid-December 2010. Public domain.
+# https://apod.nasa.gov/apod/ap110303.html
+# Crop drawings beside the promo are original illustrations for this site.
+MOON_AVIF = (
+    ('/assets/moon/nasa-lro-nearside-v1-480.avif', 480),
+    ('/assets/moon/nasa-lro-nearside-v1-640.avif', 640),
+    ('/assets/moon/nasa-lro-nearside-v1-800.avif', 800),
+    ('/assets/moon/nasa-lro-nearside-v1-1400.avif', 1400),
+)
+MOON_WEBP = (
+    ('/assets/moon/nasa-lro-nearside-v1-480.webp', 480),
+    ('/assets/moon/nasa-lro-nearside-v1-640.webp', 640),
+    ('/assets/moon/nasa-lro-nearside-v1-800.webp', 800),
+    ('/assets/moon/nasa-lro-nearside-v1-1200.webp', 1200),
+)
+MOON_SIZES = '(max-width: 700px) 240px, 280px'
+
+
+def lit_path(angle, radius=50, cx=50, cy=50, steps=48):
+    """Northern view: waxing light on the right. Same curve as assets/site.js."""
     angle = angle % 360
     mirror = angle > 180
     phi = math.radians(360 - angle if mirror else angle)
-    radius, cx, cy, steps = 46, 50, 50, 48
     right, term = [], []
     for step in range(steps + 1):
         y = -radius + (2 * radius * step) / steps
@@ -283,12 +315,44 @@ def moon_svg(angle, label=None):
             x_term = 2 * cx - x_term
         right.append(f'{x_limb:.2f} {cy + y:.2f}')
         term.append(f'{x_term:.2f} {cy + y:.2f}')
-    path = 'M ' + ' L '.join(right + term[::-1]) + ' Z'
-    attrs = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return 'M ' + ' L '.join(right + term[::-1]) + ' Z'
+
+
+def moon_preload():
+    srcset = ', '.join(f'{url} {width}w' for url, width in MOON_AVIF)
     return (
-        f'<svg viewBox="0 0 100 100"{attrs}>'
-        f'<circle cx="50" cy="50" r="48" fill="#1c2633" stroke="#d5deea" stroke-width="1.25"/>'
-        f'<path fill="#f4f0e4" d="{path}"/></svg>'
+        f'<link rel="preload" as="image" type="image/avif" imagesrcset="{srcset}" '
+        f'imagesizes="{MOON_SIZES}">'
+    )
+
+
+def moon_photo(angle, label, mask_id, eager=False):
+    """Full-disc NASA photo with the unlit part covered. Northern orientation."""
+    avif = ', '.join(f'{url} {width}w' for url, width in MOON_AVIF)
+    webp = ', '.join(f'{url} {width}w' for url, width in MOON_WEBP)
+    loading = 'eager' if eager else 'lazy'
+    fetch = 'high' if eager else 'low'
+    labelled = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    return (
+        f'<div class="moon-photo"{labelled}>'
+        f'<picture><source type="image/avif" srcset="{avif}" sizes="{MOON_SIZES}">'
+        f'<img src="/assets/moon/nasa-lro-nearside-v1-800.webp" srcset="{webp}" sizes="{MOON_SIZES}" '
+        f'width="280" height="280" alt="" decoding="async" loading="{loading}" fetchpriority="{fetch}"></picture>'
+        f'<svg class="moon-shade" viewBox="0 0 100 100" aria-hidden="true"><defs>'
+        f'<mask id="{mask_id}"><rect width="100" height="100" fill="#fff"/>'
+        f'<path data-moon-lit d="{lit_path(angle)}"/></mask></defs>'
+        f'<circle cx="50" cy="50" r="50" fill="#05080c" mask="url(#{mask_id})"/>'
+        f'<circle cx="50" cy="50" r="49.25" fill="none" stroke="rgba(213,222,234,.5)" stroke-width="0.6"/>'
+        f'</svg></div>'
+    )
+
+
+def crop_svg(slug, label):
+    """Inline drawing. The accessible name is the crop’s name in this language."""
+    label = esc(label)
+    return (
+        f'<svg class="crop-svg" viewBox="0 0 80 80" role="img" aria-label="{label}">'
+        f'<title>{label}</title>{ART[slug]}</svg>'
     )
 
 
@@ -355,7 +419,7 @@ def promo(c, lang):
 <p>{esc(c["moonplanBody"])} <a href="{MOONPLAN}{lang}/">{esc(c["moonplanLink"])}</a></p>
 <div class="promo-links"><a href="{APP}"><img src="/assets/app-store-{lang}.svg" width="135" height="45" alt="{esc(c["appAlt"])}"></a>
 <a class="qr" href="{APP}"><img src="/assets/moonplan/app-qr.svg" width="72" height="72" alt="{esc(c["appAlt"])}"></a></div></div>
-<div class="moon-stage" aria-hidden="true">{moon_svg(180)}</div></aside>'''
+<div class="promo-art"><div class="moon-stage">{moon_photo(180, None, "moon-mask-promo")}</div></div></aside>'''
 
 
 def contextual(c, lang):
@@ -371,7 +435,7 @@ def nav_html(c, path, items, cls):
     return f'<nav class="{cls}">' + ''.join(parts) + '</nav>'
 
 
-def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None):
+def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None, extra_head=''):
     route = f'/{lang}/{path}'
     title_e, desc_e = esc(title), esc(desc)
     nav = nav_html(c, path, NAV, 'nav').replace('{lang}', lang)
@@ -416,7 +480,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
 <meta property="og:type" content="{'article' if kind == 'Article' else 'website'}"><meta property="og:image" content="{ORIGIN}/assets/night-garden.webp">
 <meta property="og:locale" content="{OG_LOCALE[lang]}"><meta property="og:site_name" content="{esc(c["brand"])}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eef2ec">
-<meta name="apple-itunes-app" content="app-id=6830957447"><link rel="icon" href="/assets/mark.svg">{fonts}
+<meta name="apple-itunes-app" content="app-id=6830957447"><link rel="icon" href="/assets/mark.svg">{fonts}{extra_head}
 <link rel="stylesheet" href="{STATIC["css"]}"><script type="application/ld+json">{payload}</script></head>
 <body><a class="skip" href="#main">{esc(c["skip"])}</a>
 <header><div class="bar"><a class="brand" href="/{lang}/">{logo}</a>{nav}
@@ -487,7 +551,7 @@ def hero(lang, c):
 <div class="actions"><a class="btn" href="/{lang}/2027/">{esc(c["open"])}</a>
 <a class="btn ghost" data-this-month href="{this_month}">{esc(c["thisMonth"])}</a></div></div>
 <div class="hero-moon" data-moon data-phases="{esc(c["phaseEight"])}" data-wax="{esc(c["growth"].split("|")[0])}" data-wane="{esc(c["growth"].split("|")[1])}" data-next="{esc(c["nextPhase"])}" data-local="{esc(c["localTime"])}">
-<div class="moon-stage" data-moon-stage>{moon_svg(angle, phase)}</div>
+<div class="moon-stage" data-moon-stage>{moon_photo(angle, phase, "moon-mask-hero", eager=True)}</div>
 <p class="kicker">{esc(c["moonNow"])}</p>
 <p class="moon-phase" data-moon-phase>{esc(phase)}</p>
 <p class="moon-illum" data-moon-illum>{illum_pct(angle)}%</p>
@@ -517,16 +581,18 @@ def home(lang, c):
 <section class="section split"><article><p class="kicker">{esc(c["news"])}</p><h2>{esc(c["story"])}</h2><p>{esc(c["newsBody"].split("|")[0])}</p><p><a href="/{lang}/news/2027-edition/">{esc(c["read"])}</a></p></article>
 <article><p class="kicker">2026 / 2027</p><h2>{esc(c["archive"])}</h2><p>{esc(c["archiveNote"])}</p><p><a href="/{lang}/archive/">{esc(c["archive"])}</a></p></article></section>
 {promo(c, lang)}'''
-    write_page(lang, c, '', c['title'], c['intro'], body)
+    write_page(lang, c, '', c['title'], c['intro'], body, extra_head=moon_preload())
 
 
 def crop_card(lang, c, crop):
     slug, cat, tradition = crop['head'][0], crop['head'][1], crop['head'][2]
     text = crop['i18n'][lang]
+    name_id = f'crop-{slug}'
     return (
-        f'<a class="card" href="/{lang}/crops/{slug}/">{badge(c, tradition)}'
+        f'<a class="card" href="/{lang}/crops/{slug}/" aria-labelledby="{name_id}">'
+        f'<span class="crop-art">{crop_svg(slug, text["name"])}</span>{badge(c, tradition)}'
         f'<span class="kicker">{esc(cat_label(c, cat))}</span>'
-        f'<span class="name">{esc(text["name"])}</span><p class="sum">{esc(text["summary"])}</p></a>'
+        f'<span class="name" id="{name_id}">{esc(text["name"])}</span><p class="sum">{esc(text["summary"])}</p></a>'
     )
 
 
@@ -561,9 +627,10 @@ def crop_page(lang, c, crop):
     )
     related_html = f'<p class="note">{esc(c["related"])}: {guide_links}</p>' if guide_links else ''
     body = (
-        f'<header class="lead"><p class="kicker">{esc(cat_label(c, cat))}</p><h1>{esc(text["title"])}</h1>'
+        f'<header class="lead crop-lead"><div class="crop-hero">{crop_svg(slug, text["name"])}</div><div>'
+        f'<p class="kicker">{esc(cat_label(c, cat))}</p><h1>{esc(text["title"])}</h1>'
         f'<p class="lede">{esc(text["summary"])}</p>{badge(c, tradition)}'
-        f'<p class="note">{esc(c["climate"])}</p></header><div class="advice">{sections}</div>'
+        f'<p class="note">{esc(c["climate"])}</p></div></header><div class="advice">{sections}</div>'
         f'<section class="section"><h2>{esc(c["calendar"])} · 2027</h2><p>{esc(c["yearIntro"])}</p>{month_links(lang, c, 2027)}</section>'
         f'{related_html}{sources_aside(c, source_keys.split(",") + ["study"])}{contextual(c, lang)}'
     )

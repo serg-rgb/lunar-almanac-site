@@ -57,14 +57,10 @@
     var waxing = angle % 360 < 180;
     var cycle = waxing ? node.getAttribute("data-wax") : node.getAttribute("data-wane");
     var stage = node.querySelector("[data-moon-stage]");
-    if (stage) {
-      stage.innerHTML = moonSvg(angle);
-      var svg = stage.querySelector("svg");
-      if (svg) {
-        svg.setAttribute("role", "img");
-        svg.setAttribute("aria-label", name);
-      }
-    }
+    var shade = stage && stage.querySelector("[data-moon-lit]");
+    if (shade) shade.setAttribute("d", litPath(angle));
+    var photo = stage && stage.querySelector(".moon-photo");
+    if (photo && name) photo.setAttribute("aria-label", name);
     setText(node, "[data-moon-phase]", name);
     setText(node, "[data-moon-illum]", Math.round(lit * 100) + "%");
     setText(node, "[data-moon-cycle]", cycle || "");
@@ -120,11 +116,11 @@
     return 7;
   }
 
-  function moonSvg(angle) {
+  function litPath(angle) {
     angle = ((angle % 360) + 360) % 360;
     var mirror = angle > 180;
     var phi = (mirror ? 360 - angle : angle) * Math.PI / 180;
-    var R = 46, cx = 50, cy = 50, steps = 48;
+    var R = 50, cx = 50, cy = 50, steps = 48;
     var right = [], term = [], i, y, h, x1, x2;
     for (i = 0; i <= steps; i++) {
       y = -R + (2 * R * i) / steps;
@@ -136,7 +132,6 @@
       term.push(x2.toFixed(2) + " " + (cy + y).toFixed(2));
     }
     term.reverse();
-    var d = "M " + right.concat(term).join(" L ") + " Z";
-    return '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#1c2633" stroke="#d5deea" stroke-width="1.25"/><path fill="#f4f0e4" d="' + d + '"/></svg>';
+    return "M " + right.concat(term).join(" L ") + " Z";
   }
 })();
