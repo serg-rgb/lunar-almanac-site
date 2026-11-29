@@ -74,21 +74,30 @@ def main():
         lang = parts[0]
         tail = '/'.join(parts[1:])
         tail = f'{tail}/' if tail else ''
+        present = []
         for code in langs:
             folder = 'pt-br' if code == 'pt-BR' else code
             expect = f'/{folder}/{tail}'
+            if expect in by_route:
+                present.append((code, expect))
+        for code, expect in present:
             href = alts.get(code)
             if href is None or not href.endswith(expect):
                 errors.append(f'{route} hreflang {code} -> {href} expected *{expect}')
                 break
             other = by_route.get(expect)
-            if other is None:
-                errors.append(f'{route} hreflang target missing {expect}')
-                break
             back = dict(HREFLANG.findall(other))
             tag = 'pt-BR' if lang == 'pt-br' else lang
             if not back.get(tag, '').endswith(route):
                 errors.append(f'{route} not reciprocated from {expect}')
+                break
+        for code, href in alts.items():
+            if code in ('x-default',):
+                continue
+            folder = 'pt-br' if code == 'pt-BR' else code
+            expect = f'/{folder}/{tail}'
+            if expect not in by_route:
+                errors.append(f'{route} hreflang points at missing {expect}')
                 break
     print(f'{len(pages)} pages, {len(errors)} errors')
     for line in errors[:40]:

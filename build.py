@@ -5,9 +5,10 @@ from crop_art import ART
 import json
 import math
 import os
+import re
 import shutil
 from bisect import bisect_right
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -31,6 +32,7 @@ STATIC = {}
 CROPS = []
 MONTHS = {}
 GUIDES = []
+ARTICLES = []
 FAQS = []
 GLOSSARY = []
 TRADITIONS = []
@@ -204,6 +206,14 @@ def load_content():
     if set(MONTHS) != set(range(1, 13)):
         raise SystemExit('months.txt must define months 1–12')
     require_fields(list(MONTHS.values()), ('north', 'south', 'northCrops', 'southCrops'), 'month')
+    global ARTICLES
+    ARTICLES = load_records(ROOT / 'content/articles.txt')
+    for record in ARTICLES:
+        record['langs'] = ('en', 'ru')
+        for lang in record['langs']:
+            text = record['i18n'][lang]
+            if not text.get('title') or not text.get('desc') or not text.get('s1') or not text.get('faqs'):
+                raise SystemExit(f'article {record["head"][0]} {lang} is incomplete')
     GUIDES = load_records(ROOT / 'content/guides.txt')
     require_fields(GUIDES, ('title', 'desc', 's1h', 's1', 's2h', 's2', 's3h', 's3', 's4h', 's4'), 'guide')
     FAQS = load_records(ROOT / 'content/faq.txt')
@@ -435,20 +445,21 @@ def nav_html(c, path, items, cls):
     return f'<nav class="{cls}">' + ''.join(parts) + '</nav>'
 
 
-def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None, extra_head=''):
+def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, article=None, extra_head='', langs=None, faq=None):
     route = f'/{lang}/{path}'
     title_e, desc_e = esc(title), esc(desc)
     nav = nav_html(c, path, NAV, 'nav').replace('{lang}', lang)
     sub = nav_html(c, path, NAV, 'subnav').replace('{lang}', lang)
     foot_items = NAV + (('archive/', 'archive'), ('faq/', 'faq'), ('glossary/', 'glossary'))
     foot = nav_html(c, path, foot_items, 'footnav').replace('{lang}', lang)
+    codes = langs or LANGS
     switches = ''.join(
         f'<a href="/{code}/{path}"{" aria-current=\"true\"" if code == lang else ""}>{esc(NAMES[code])}</a>'
-        for code in LANGS
+        for code in codes
     )
     alts = ''.join(
         f'<link rel="alternate" hreflang="{tag(code)}" href="{ORIGIN}/{code}/{path}">'
-        for code in LANGS
+        for code in codes
     )
     default = '/en/' + path if path else '/'
     crumb_bits = []
@@ -460,7 +471,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
             crumb_bits.append(f'<a href="{esc(href)}">{esc(name)}</a>')
         crumb_bits.append(f'<span>{esc(crumbs[-1][1])}</span>')
     crumb = '' if not crumb_bits else '<nav class="crumb" aria-label="Breadcrumb">' + ' / '.join(crumb_bits) + '</nav>'
-    graph = schema_graph(lang, route, title, desc, [(f'/{lang}/', c['brand']), *[(href, name) for href, name in (crumbs or [])]], kind, article)
+    graph = schema_graph(lang, route, title, desc, [(f'/{lang}/', c['brand']), *[(href, name) for href, name in (crumbs or [])]], kind, article, faq)
     payload = json.dumps(graph, ensure_ascii=False).replace('<', '\\u003c')
     fonts = f'<link rel="preload" href="{STATIC["latin"]}" as="font" type="font/woff2" crossorigin>'
     if lang == 'ru':
@@ -495,7 +506,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
     SITEMAP.append((route, CONTENT_DATE if not (article and article.get('datePublished') == '2026-11-18') else '2026-11-18'))
 
 
-def schema_graph(lang, route, title, desc, crumbs, kind, article):
+def schema_graph(lang, route, title, desc, crumbs, kind, article, faq=None):
     org = ORIGIN + '/#organization'
     site = ORIGIN + '/#website'
     url = ORIGIN + route
@@ -525,6 +536,19 @@ def schema_graph(lang, route, title, desc, crumbs, kind, article):
             'itemListElement': [
                 {'@type': 'ListItem', 'position': index, 'name': name, 'item': ORIGIN + href}
                 for index, (href, name) in enumerate(crumbs, 1)
+            ],
+        })
+    if faq:
+        graph.append({
+            '@type': 'FAQPage',
+            '@id': url + '#faq',
+            'mainEntity': [
+                {
+                    '@type': 'Question',
+                    'name': question,
+                    'acceptedAnswer': {'@type': 'Answer', 'text': answer},
+                }
+                for question, answer in faq
             ],
         })
     return {'@context': 'https://schema.org', '@graph': graph}
@@ -632,7 +656,7 @@ def crop_page(lang, c, crop):
         f'<p class="lede">{esc(text["summary"])}</p>{badge(c, tradition)}'
         f'<p class="note">{esc(c["climate"])}</p></div></header><div class="advice">{sections}</div>'
         f'<section class="section"><h2>{esc(c["calendar"])} · 2027</h2><p>{esc(c["yearIntro"])}</p>{month_links(lang, c, 2027)}</section>'
-        f'{related_html}{sources_aside(c, source_keys.split(",") + ["study"])}{contextual(c, lang)}'
+        f'{related_html}{article_note(lang, c, slug)}{sources_aside(c, source_keys.split(",") + ["study"])}{contextual(c, lang)}'
     )
     crumbs = [(f'/{lang}/crops/', c['crops']), (f'/{lang}/crops/{slug}/', text['name'])]
     write_page(lang, c, f'crops/{slug}/', text['title'], text['summary'], body, 'WebPage', crumbs)
@@ -643,7 +667,15 @@ def guides_page(lang, c):
         f'<a class="guide-card" href="/{lang}/guides/{guide["head"][0]}/"><h2>{esc(guide["i18n"][lang]["title"])}</h2><p>{esc(guide["i18n"][lang]["desc"])}</p></a>'
         for guide in GUIDES
     )
-    body = f'<header class="lead"><p class="kicker">{esc(c["edition"])}</p><h1>{esc(c["guides"])}</h1><p class="lede">{esc(c["guidesIntro"])}</p></header><div class="card-grid">{cards}</div>{contextual(c, lang)}'
+    extra = ''
+    featured = [item for item in ARTICLES if lang in item['langs']]
+    if featured:
+        more = ''.join(
+            f'<a class="guide-card" href="/{lang}/guides/{item["head"][0]}/"><h2>{esc(item["i18n"][lang]["title"])}</h2><p>{esc(item["i18n"][lang]["desc"])}</p></a>'
+            for item in featured
+        )
+        extra = f'<div class="card-grid">{more}</div>'
+    body = f'<header class="lead"><p class="kicker">{esc(c["edition"])}</p><h1>{esc(c["guides"])}</h1><p class="lede">{esc(c["guidesIntro"])}</p></header><div class="card-grid">{cards}</div>{extra}{contextual(c, lang)}'
     write_page(lang, c, 'guides/', c['guides'], c['guidesIntro'], body, 'CollectionPage', [(f'/{lang}/guides/', c['guides'])])
 
 
@@ -708,7 +740,7 @@ def traditions_page(lang, c):
         f'<header class="lead"><p class="kicker">{esc(c["edition"])}</p><h1>{esc(c["trad"])}</h1></header>'
         f'<div class="prose">{paras(c["tradBody"].replace("|", "||"))}</div>'
         f'<div class="table-wrap">{table}</div><div class="prose">{extra}</div>'
-        f'<div class="phase-grid">{cards}</div>{sources_aside(c, ("lore", "roots", "roman", "flowers", "study", "illinois", "wsu", "astro"))}{promo(c, lang)}'
+        f'<div class="phase-grid">{cards}</div>{article_note(lang, c, "traditions")}{sources_aside(c, ("lore", "roots", "roman", "flowers", "study", "illinois", "wsu", "astro"))}{promo(c, lang)}'
     )
     write_page(lang, c, 'traditions/', c['trad'], c['tradBody'].split('|')[0], body, 'WebPage', [(f'/{lang}/traditions/', c['trad'])])
 
@@ -854,6 +886,191 @@ def month_page(lang, c, year, month):
     ])
 
 
+TOKEN = re.compile(r'\{([a-z0-9:-]+)\}')
+TABLE_HEAD = {
+    'en': ('Month', 'Waning days, excluding new moon and full moon'),
+    'ru': ('Месяц', 'Убывающая Луна, без новолуния и полнолуния'),
+}
+QUARTER_HEAD = {
+    'en': ('Quarter', 'UTC'),
+    'ru': ('Четверть', 'UTC'),
+}
+
+
+def waning_days(year, month):
+    """UTC dates when the Moon is waning and the day is not new or full."""
+    found = []
+    day = datetime(year, month, 1, 12, tzinfo=timezone.utc)
+    while day.month == month:
+        pause = any(moment.date() == day.date() and quarter in (0, 2) for moment, quarter in EVENTS)
+        if angle_at(day) >= 180 and not pause:
+            found.append(day.day)
+        day += timedelta(days=1)
+    return found
+
+
+def month_link(lang, c, year, month):
+    name = c['months'].split('|')[month - 1]
+    label = f'{year}年{month}月' if lang == 'ja' else f'{name} {year}'
+    return f'<a href="/{lang}/{year}/{month:02}/">{esc(label)}</a>'
+
+
+def token_label(key, lang, c):
+    if key.startswith('crop:'):
+        return crop_map()[key.split(':', 1)[1]]['i18n'][lang]['name']
+    if key.startswith('month:'):
+        year, month = key.split(':')[1].split('-')
+        name = c['months'].split('|')[int(month) - 1]
+        return f'{name} {year}'
+    if key == 'traditions':
+        return c['trad']
+    if key.startswith('guide:'):
+        slug = key.split(':', 1)[1]
+        return next(g['i18n'][lang]['title'] for g in GUIDES if g['head'][0] == slug)
+    if key.startswith('article:'):
+        slug = key.split(':', 1)[1]
+        return next(a['i18n'][lang]['title'] for a in ARTICLES if a['head'][0] == slug)
+    return key
+
+
+def token_html(key, lang, c):
+    label = esc(token_label(key, lang, c))
+    if key.startswith('crop:'):
+        return f'<a href="/{lang}/crops/{key.split(":", 1)[1]}/">{label}</a>'
+    if key.startswith('month:'):
+        year, month = key.split(':')[1].split('-')
+        return f'<a href="/{lang}/{year}/{int(month):02}/">{label}</a>'
+    if key == 'traditions':
+        return f'<a href="/{lang}/traditions/">{label}</a>'
+    if key.startswith('guide:'):
+        return f'<a href="/{lang}/guides/{key.split(":", 1)[1]}/">{label}</a>'
+    if key.startswith('article:'):
+        return f'<a href="/{lang}/guides/{key.split(":", 1)[1]}/">{label}</a>'
+    return label
+
+
+def expand_inline(text, lang, c):
+    parts, pos = [], 0
+    for match in TOKEN.finditer(text):
+        parts.append(esc(text[pos:match.start()]))
+        parts.append(token_html(match.group(1), lang, c))
+        pos = match.end()
+    parts.append(esc(text[pos:]))
+    return ''.join(parts)
+
+
+def expand_plain(text, lang, c):
+    parts, pos = [], 0
+    for match in TOKEN.finditer(text):
+        parts.append(text[pos:match.start()])
+        parts.append(token_label(match.group(1), lang, c))
+        pos = match.end()
+    parts.append(text[pos:])
+    return ''.join(parts)
+
+
+def quarter_table(year, month, lang, c):
+    names = c['phaseEight'].split('|')
+    heads = QUARTER_HEAD[lang]
+    rows = []
+    for moment, quarter in EVENTS:
+        if moment.year == year and moment.month == month and quarter in (0, 1, 2, 3):
+            phase = names[quarter * 2]
+            rows.append(
+                f'<tr><th scope="row">{esc(phase)}</th><td>{moment:%Y-%m-%d %H:%M} UTC</td></tr>'
+            )
+    head = ''.join(f'<th scope="col">{esc(item)}</th>' for item in heads)
+    caption = month_link(lang, c, year, month)
+    return f'<div class="table-wrap"><table><caption>{caption}</caption><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+
+def phase_day_table(months, lang, c, year=2027):
+    heads = TABLE_HEAD[lang]
+    rows = []
+    for month in months:
+        days = ', '.join(str(day) for day in waning_days(year, month))
+        rows.append(f'<tr><th scope="row">{month_link(lang, c, year, month)}</th><td>{esc(days)}</td></tr>')
+    head = ''.join(f'<th scope="col">{esc(item)}</th>' for item in heads)
+    return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+
+
+def rich_blocks(text, lang, c):
+    blocks = []
+    for part in text.split('||'):
+        part = part.strip()
+        if part == '{potato-north}':
+            blocks.append(phase_day_table((3, 4, 5, 6), lang, c))
+        elif part == '{potato-south}':
+            blocks.append(phase_day_table((8, 9, 10, 11), lang, c))
+        elif part.startswith('{quarters:') and part.endswith('}'):
+            year, month = part[len('{quarters:'):-1].split('-')
+            blocks.append(quarter_table(int(year), int(month), lang, c))
+        else:
+            blocks.append(f'<p>{expand_inline(part, lang, c)}</p>')
+    return ''.join(blocks)
+
+
+def article_note(lang, c, slug):
+    if lang not in ('en', 'ru'):
+        return ''
+    if slug == 'potato':
+        if lang == 'ru':
+            return (
+                '<p class="note">Отдельный разбор, помогает ли посадка по Луне, и даты 2027 года для картофеля, '
+                f'если хотите держать традицию рядом с почвой: <a href="/ru/guides/does-planting-by-the-moon-work/">помогает ли сажать по Луне</a> · '
+                f'<a href="/ru/guides/potatoes-by-the-moon-2027/">картофель по Луне в 2027</a>.</p>'
+            )
+        return (
+            '<p class="note">A longer look at whether planting by the moon works, and the 2027 potato dates if you want the tradition beside the soil: '
+            f'<a href="/en/guides/does-planting-by-the-moon-work/">does planting by the moon work?</a> · '
+            f'<a href="/en/guides/potatoes-by-the-moon-2027/">potatoes by the moon in 2027</a>.</p>'
+        )
+    if slug == 'traditions':
+        if lang == 'ru':
+            return '<p class="note">Короткий ответ на вопрос, есть ли у этого основания, собран на странице <a href="/ru/guides/does-planting-by-the-moon-work/">помогает ли сажать по Луне</a>.</p>'
+        return '<p class="note">The direct answer, with the sources, is <a href="/en/guides/does-planting-by-the-moon-work/">does planting by the moon work?</a></p>'
+    return ''
+
+
+def article_pages(lang, c):
+    for article in ARTICLES:
+        if lang not in article['langs']:
+            continue
+        text = article['i18n'][lang]
+        sections = []
+        index = 1
+        while text.get(f's{index}h') and text.get(f's{index}'):
+            sections.append(
+                f'<section><h2>{esc(text[f"s{index}h"])}</h2>{rich_blocks(text[f"s{index}"], lang, c)}</section>'
+            )
+            index += 1
+        pairs = [part.strip() for part in text['faqs'].split('||')]
+        faq = list(zip(pairs[0::2], pairs[1::2]))
+        questions = ''.join(
+            f'<article><h3>{expand_inline(question, lang, c)}</h3><p>{expand_inline(answer, lang, c)}</p></article>'
+            for question, answer in faq
+        )
+        plain_faq = [(expand_plain(q, lang, c), expand_plain(a, lang, c)) for q, a in faq]
+        when = published_label(lang, c, (2026, 11, 29))
+        body = (
+            f'<article class="prose"><header class="lead"><p class="kicker">{esc(c["guides"])}</p>'
+            f'<h1>{esc(text["title"])}</h1><p><time datetime="2026-11-29">{esc(when)}</time></p>'
+            f'<p class="lede">{esc(text["desc"])}</p></header>{"".join(sections)}'
+            f'<section class="faq" id="faq"><h2>{esc(text["faqh"])}</h2>{questions}</section></article>'
+            f'{sources_aside(c, article["head"][1].split(","))}{contextual(c, lang)}'
+        )
+        meta = {
+            'headline': text['title'], 'datePublished': '2026-11-29', 'dateModified': '2026-11-29',
+            'author': {'@id': ORIGIN + '/#organization'},
+            'image': ORIGIN + '/assets/night-garden.webp',
+        }
+        crumbs = [(f'/{lang}/guides/', c['guides']), (f'/{lang}/guides/{article["head"][0]}/', text['title'])]
+        write_page(
+            lang, c, f'guides/{article["head"][0]}/', text['title'], text['desc'], body,
+            'Article', crumbs, meta, langs=article['langs'], faq=plain_faq,
+        )
+
+
 def edition(lang, c):
     if len(c['phaseEight'].split('|')) != 8 or len(c['cats'].split('|')) != 6 or len(c['phases'].split('|')) != 4:
         raise SystemExit(f'{lang}: phase or category lists have the wrong length')
@@ -864,6 +1081,7 @@ def edition(lang, c):
     guides_page(lang, c)
     for guide in GUIDES:
         guide_page(lang, c, guide)
+    article_pages(lang, c)
     faq_page(lang, c)
     glossary_page(lang, c)
     traditions_page(lang, c)
