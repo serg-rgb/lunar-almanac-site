@@ -1,0 +1,292 @@
+@@ blueberry | berry | wane | rhs-blueberry,lore | pruning
+en name | Blueberries
+en title | When to plant blueberries
+en summary | Blueberries need acid soil, about pH 4.5–5.5, and many cultivars set more fruit with a second variety nearby. In alkaline soil, grow them in a container of ericaceous mix rather than fighting the bed.
+en sow | Buy named plants. Seed is not the practical start. Match the chill requirement to your winter.
+en transplant | Plant dormant, at the same depth, and mulch with a material that does not lime the soil. Water with rainwater if your tap water is hard.
+en harvest | Pick when the berry is fully blue and comes off easily. A berry that is only partly coloured is sour. Do not strip the bush in one day.
+en tips | Do not add lime // Prune in late winter, removing old weak wood, once you know the bush // Birds will take a ripe crop; netting is the usual answer
+en region | They fail in chalky soil unless container-grown. Southern-hemisphere dormancy is the local winter. Low-chill types exist for mild winters.
+en lore | Almanacs often plant shrubs on the waning moon. Soil pH decides whether they live.
+ru name | Голубика
+ru title | Когда сажать голубику
+ru summary | Голубике нужна кислая почва, примерно pH 4,5–5,5, и многие сорта лучше завязывают ягоду, если рядом второй сорт. На щелочной почве растите её в контейнере с вересковой смесью, а не спорьте с грядкой.
+ru sow | Берите именные растения. Семя — не практичный старт. Потребность в холоде подберите к своей зиме.
+ru transplant | Сажайте в покое, на ту же глубину, и мульчируйте материалом, который не известкует почву. Если вода из крана жёсткая, поливайте дождевой.
+ru harvest | Снимайте, когда ягода полностью синяя и легко отделяется. Частично окрашенная кислая. Не обирайте куст за один день.
+ru tips | Не вносите известь // Обрезайте в конце зимы, убирая старую слабую древесину, когда уже понимаете куст // Птицы снимут спелый урожай; обычный ответ — сетка
+ru region | На меловой почве без контейнера она гибнет. Покой в южном полушарии — местная зима. Для мягких зим есть сорта с малой потребностью в холоде.
+ru lore | Альманахи часто сажают кустарники на убывающей Луне. Живёт ли куст, решает pH.
+de name | Heidelbeeren
+de title | Wann Heidelbeeren pflanzen
+de summary | Heidelbeeren brauchen sauren Boden, etwa pH 4,5–5,5, und viele Sorten tragen besser mit einer zweiten Sorte in der Nähe. In alkalischem Boden im Kübel mit Moorbeeterde ziehen, statt das Beet zu bekämpfen.
+de sow | Benannte Pflanzen kaufen. Saat ist kein praktischer Start. Den Kältebedarf an den Winter anpassen.
+de transplant | In der Ruhe pflanzen, gleich tief, und mit einem Material mulchen, das den Boden nicht kalkt. Bei hartem Leitungswasser mit Regenwasser gießen.
+de harvest | Pflücken, wenn die Beere voll blau ist und sich leicht löst. Eine nur teils gefärbte ist sauer. Den Busch nicht an einem Tag leer pflücken.
+de tips | Keinen Kalk geben // Im Spätwinter schneiden, altes schwaches Holz entfernen, wenn Sie den Busch kennen // Vögel nehmen die reife Ernte; ein Netz ist die übliche Antwort
+de region | Auf Kreideboden scheitern sie ohne Kübel. Die Ruhe der Südhalbkugel ist der dortige Winter. Für milde Winter gibt es Sorten mit wenig Kältebedarf.
+de lore | Almanache pflanzen Sträucher oft am abnehmenden Mond. Ob sie leben, entscheidet der pH.
+es name | Arándanos
+es title | Cuándo plantar arándanos
+es summary | El arándano necesita suelo ácido, hacia pH 4,5–5,5, y muchos cultivares cuajan más con otra variedad cerca. En suelo alcalino, cultívalo en un contenedor de mezcla para acidófilas en vez de pelear con el bancal.
+es sow | Compra plantas con nombre. La semilla no es el inicio práctico. Ajusta el frío al invierno.
+es transplant | Planta en reposo, a la misma profundidad, y acolcha con un material que no encaleche el suelo. Si el agua del grifo es dura, riega con lluvia.
+es harvest | Coge cuando la baya esté del todo azul y se suelte fácil. Una baya a medias es ácida. No desnudes el arbusto en un día.
+es tips | No eches cal // Poda a finales de invierno, quitando madera vieja y débil, cuando ya conozcas el arbusto // Los pájaros se llevan la cosecha madura; la malla es la respuesta habitual
+es region | En suelo calcáreo fracasan si no van en contenedor. El reposo del sur es el invierno de allí. Hay variedades de poco frío para inviernos suaves.
+es lore | Los almanaques suelen plantar arbustos en menguante. Si viven lo decide el pH.
+fr name | Myrtilles
+fr title | Quand planter des myrtilles
+fr summary | La myrtille veut un sol acide, vers pH 4,5–5,5, et beaucoup de cultivars fructifient mieux avec une seconde variété proche. En sol alcalin, cultivez-la en bac de terre de bruyère plutôt que de lutter contre la plate-bande.
+fr sow | Achetez des plants nommés. La graine n’est pas le départ pratique. Accordez le besoin de froid à votre hiver.
+fr transplant | Plantez au repos, à la même profondeur, et paillez avec un matériau qui ne chaule pas le sol. Si l’eau du robinet est dure, arrosez à l’eau de pluie.
+fr harvest | Cueillez quand la baie est entièrement bleue et se détache facilement. Une baie à demi colorée est acide. Ne dépouillez pas le buisson en un jour.
+fr tips | N’apportez pas de chaux // Taillez en fin d’hiver, en ôtant le vieux bois faible, une fois que vous connaissez le buisson // Les oiseaux prennent la récolte mûre ; un filet est la réponse habituelle
+fr region | En sol crayeux elles échouent hors bac. Le repos du sud est l’hiver de là-bas. Il existe des variétés peu exigeantes en froid pour les hivers doux.
+fr lore | Les almanachs plantent souvent les arbustes en lune décroissante. Le pH décide s’ils vivent.
+it name | Mirtilli
+it title | Quando piantare i mirtilli
+it summary | Il mirtillo vuole un suolo acido, verso pH 4,5–5,5, e molti cultivar allegiano meglio con una seconda varietà vicina. In suolo alcalino, coltivalo in un vaso di terriccio per acidofile invece di lottare con l’aiuola.
+it sow | Compra piante con nome. Il seme non è l’inizio pratico. Accordi il fabbisogno di freddo all’inverno.
+it transplant | Pianta in riposo, alla stessa profondità, e pacciama con un materiale che non calcitizzi il suolo. Se l’acqua del rubinetto è dura, annaffia con pioggia.
+it harvest | Cogli quando la bacca è del tutto blu e si stacca facile. Una bacca colorata a metà è acida. Non spogliare il cespuglio in un giorno.
+it tips | Non dare calce // Pota a fine inverno, togliendo il legno vecchio e debole, quando conosci il cespuglio // Gli uccelli prendono il raccolto maturo; la rete è la risposta usuale
+it region | In suolo calcareo falliscono fuori vaso. Il riposo del sud è l’inverno di là. Esistono varietà da poco freddo per inverni miti.
+it lore | Gli almanacchi piantano spesso gli arbusti in luna calante. Il pH decide se vivono.
+pt-br name | Mirtilos
+pt-br title | Quando plantar mirtilos
+pt-br summary | O mirtilo precisa de solo ácido, cerca de pH 4,5–5,5, e muitos cultivares frutificam mais com uma segunda variedade perto. Em solo alcalino, cultive num vaso de mistura para acidófilas em vez de brigar com o canteiro.
+pt-br sow | Compre plantas com nome. A semente não é o começo prático. Ajuste o frio ao inverno.
+pt-br transplant | Plante em repouso, na mesma profundidade, e cubra com um material que não calcarie o solo. Se a água da torneira for dura, regue com chuva.
+pt-br harvest | Colha quando a fruta estiver toda azul e sair fácil. Uma fruta só em parte colorida é azeda. Não desnude o arbusto num dia.
+pt-br tips | Não ponha cal // Pode no fim do inverno, tirando madeira velha e fraca, quando já conhecer o arbusto // Os pássaros levam a safra madura; a tela é a resposta usual
+pt-br region | Em solo calcário falham fora do vaso. O repouso do sul é o inverno de lá. Há variedades de pouco frio para invernos amenos.
+pt-br lore | Os almanaques costumam plantar arbustos na minguante. O pH decide se vivem.
+ja name | ブルーベリー
+ja title | ブルーベリーをいつ植えるか
+ja summary | ブルーベリーには酸性の土、およそpH 4.5〜5.5が必要で、多くの品種は近くに別品種があると実付きが良くなります。アルカリ性の土では、畝と争わず、酸性用土の鉢で育てます。
+ja sow | 名前のある苗を買います。種は実用的な始め方ではありません。低温要求を冬に合わせます。
+ja transplant | 休眠中に同じ深さで植え、土を石灰化しない材料でマルチします。水道水が硬水なら、雨水で水をやります。
+ja harvest | 実が完全に青く、簡単に取れるとき採ります。半分だけ色づいた実は酸っぱいです。一日で株を裸にしないでください。
+ja tips | 石灰は入れない // 株を理解してから、晩冬に古い弱い枝を剪定する // 熟した実は鳥が取ります。普通の答えはネットです
+ja region | 石灰質の土では鉢でなければ失敗します。南半球の休眠はそこの冬です。穏やかな冬には低温要求の少ない品種があります。
+ja lore | 農事暦は低木を欠けていく月に植えることが多いです。生きるかはpHが決めます。
+@@ sunflower | flower | wax | rhs-sunflower,lore
+en name | Sunflowers
+en title | When to sow sunflowers
+en summary | Sow sunflowers directly after the last frost, in full sun. They have a taproot and dislike a long spell in a small pot.
+en sow | Sow 2 cm deep once the soil is warm. If you start them in pots, do it only two or three weeks ahead and move them before they are root-bound.
+en transplant | Plant at the same depth and water in. Tall varieties need space and, in wind, a stake.
+en harvest | Cut flowers when the petals have opened if that is the crop. For seed, leave the head until the back turns brown, and protect it from birds.
+en tips | Do not start them in January in a tiny pot // A shaded plant leans and flowers poorly // Birds eat the seed; that is normal
+en region | A warm-season annual. Southern-hemisphere sowings follow the local last frost. They are a poor choice for deep shade.
+en lore | Almanacs group them with above-ground flowers and the waxing moon. Sun and a direct sowing matter more.
+ru name | Подсолнечник
+ru title | Когда сеять подсолнечник
+ru summary | Сейте подсолнечник в грунт после последнего заморозка, на полном солнце. У него стержневой корень, и долгую жизнь в маленьком горшке он не любит.
+ru sow | Сейте на 2 см в тёплую почву. Если начинаете в горшке, только за две–три недели и пересаживайте, пока корни не сплелись.
+ru transplant | Сажайте на ту же глубину и полейте. Высоким сортам нужно место и, на ветру, опора.
+ru harvest | На срезку снимайте, когда лепестки раскрылись. На семена оставьте корзинку, пока её спинка не побуреет, и защитите от птиц.
+ru tips | Не сейте в январе в крошечный горшок // В тени растение клонится и плохо цветёт // Птицы едят семена: это обычное дело
+ru region | Однолетник тёплого сезона. Посев южного полушария следует за местным заморозком. Глубокая тень ему не подходит.
+ru lore | Альманахи относят его к надземным цветам и к растущей Луне. Важнее солнце и прямой посев.
+de name | Sonnenblumen
+de title | Wann Sonnenblumen säen
+de summary | Sonnenblumen nach dem letzten Frost direkt säen, in voller Sonne. Sie haben eine Pfahlwurzel und mögen kein langes Dasein im kleinen Topf.
+de sow | 2 cm tief säen, wenn der Boden warm ist. Im Topf nur zwei bis drei Wochen vorher beginnen und setzen, bevor die Wurzeln kreisen.
+de transplant | Gleich tief setzen und angießen. Hohe Sorten brauchen Platz und bei Wind einen Stab.
+de harvest | Für die Vase schneiden, wenn die Blütenblätter offen sind. Für Samen den Kopf lassen, bis die Rückseite braun wird, und vor Vögeln schützen.
+de tips | Nicht im Januar im winzigen Topf beginnen // Im Schatten neigt sich die Pflanze und blüht schlecht // Vögel fressen die Samen; das ist normal
+de region | Eine Annuelle der warmen Saison. Die Südhalbkugel folgt dem dortigen letzten Frost. Tiefer Schatten taugt nicht.
+de lore | Almanache stellen sie zu den oberirdischen Blumen und zum zunehmenden Mond. Sonne und Direktsaat wiegen mehr.
+es name | Girasoles
+es title | Cuándo sembrar girasoles
+es summary | Siembra el girasol directo después de la última helada, a pleno sol. Tiene raíz pivotante y no quiere una larga estancia en una maceta pequeña.
+es sow | Siembra a 2 cm cuando el suelo esté templado. Si empiezas en maceta, solo dos o tres semanas antes y trasplanta antes de que las raíces se enrollen.
+es transplant | Planta a la misma profundidad y riega. Las variedades altas necesitan sitio y, con viento, un tutor.
+es harvest | Para flor cortada, corta cuando los pétalos se hayan abierto. Para semilla, deja el capítulo hasta que el dorso se ponga marrón y protégelo de los pájaros.
+es tips | No lo empieces en enero en una maceta minúscula // A la sombra la planta se tumba y florece mal // Los pájaros comen la semilla; es lo normal
+es region | Anual de estación cálida. El sur sigue su última helada. La sombra profunda no le vale.
+es lore | Los almanaques lo agrupan con las flores de superficie y la creciente. Pesan más el sol y la siembra directa.
+fr name | Tournesols
+fr title | Quand semer les tournesols
+fr summary | Semez le tournesol en place après la dernière gelée, en plein soleil. Il a une racine pivotante et n’aime pas un long séjour en petit pot.
+fr sow | Semez à 2 cm quand le sol est chaud. En pot, seulement deux ou trois semaines avant, et repiquez avant que les racines tournent.
+fr transplant | Plantez à la même profondeur et arrosez. Les grandes variétés ont besoin de place et, au vent, d’un tuteur.
+fr harvest | Pour la fleur coupée, coupez quand les pétales sont ouverts. Pour la graine, laissez la tête jusqu’à ce que le dos brunisse, et protégez-la des oiseaux.
+fr tips | Ne le démarrez pas en janvier dans un pot minuscule // À l’ombre la plante penche et fleurit mal // Les oiseaux mangent la graine ; c’est normal
+fr region | Une annuelle de saison chaude. L’hémisphère sud suit sa dernière gelée. L’ombre profonde ne lui convient pas.
+fr lore | Les almanachs le rangent parmi les fleurs aériennes et la lune croissante. Le soleil et le semis en place comptent plus.
+it name | Girasoli
+it title | Quando seminare i girasoli
+it summary | Semina il girasole in piena terra dopo l’ultima gelata, in pieno sole. Ha una radice fittonante e non ama una lunga vita in un vaso piccolo.
+it sow | Semina a 2 cm quando il suolo è caldo. In vaso, solo due o tre settimane prima, e trapianta prima che le radici girino.
+it transplant | Metti alla stessa profondità e annaffia. Le varietà alte hanno bisogno di spazio e, al vento, di un tutore.
+it harvest | Per il fiore reciso, taglia quando i petali sono aperti. Per il seme, lascia la testa finché il dorso imbrunisce e proteggila dagli uccelli.
+it tips | Non iniziarlo a gennaio in un vaso minuscolo // All’ombra la pianta pende e fiorisce male // Gli uccelli mangiano il seme; è normale
+it region | Annuale da stagione calda. Il sud segue la propria ultima gelata. L’ombra profonda non gli si addice.
+it lore | Gli almanacchi lo mettono tra i fiori fuori terra e la luna crescente. Contano di più il sole e la semina diretta.
+pt-br name | Girassóis
+pt-br title | Quando semear girassóis
+pt-br summary | Semeie o girassol direto depois da última geada, em sol pleno. Ele tem raiz pivotante e não gosta de muito tempo num vaso pequeno.
+pt-br sow | Semeie a 2 cm quando o solo estiver morno. Se começar em vaso, só duas ou três semanas antes, e transplante antes de as raízes enrolarem.
+pt-br transplant | Plante na mesma profundidade e regue. Variedades altas precisam de espaço e, no vento, de uma estaca.
+pt-br harvest | Para flor de corte, corte quando as pétalas abrirem. Para semente, deixe a cabeça até o verso ficar marrom e proteja dos pássaros.
+pt-br tips | Não comece em janeiro num vaso minúsculo // Na sombra a planta tomba e floresce mal // Os pássaros comem a semente; é normal
+pt-br region | Anual de estação quente. O sul segue a própria última geada. Sombra funda não serve.
+pt-br lore | Os almanaques o agrupam com as flores de superfície e a crescente. Sol e semeadura direta pesam mais.
+ja name | ヒマワリ
+ja title | ヒマワリをいつまくか
+ja summary | ヒマワリは終霜のあと、全日光に直まきします。直根があり、小さな鉢での長居を嫌います。
+ja sow | 土が温まったら深さ2 cmでまきます。鉢で始めるなら二〜三週前だけにし、根が回る前に植えます。
+ja transplant | 同じ深さに植えて水をやります。高い品種には場所が必要で、風の場所では支柱も要ります。
+ja harvest | 切り花なら花弁が開いたとき切ります。種なら、頭の裏側が褐色になるまで置き、鳥から守ります。
+ja tips | 一月に極小の鉢で始めない // 日陰では傾き、花が悪い // 鳥が種を食べるのは普通です
+ja region | 暖かい季節の一年草です。南半球は、その土地の終霜に従います。深い日陰には向きません。
+ja lore | 農事暦は地上の花と満ちていく月に分類します。日光と直まきの方が重要です。
+@@ marigold | flower | wax | lore
+en name | Marigolds
+en title | When to sow marigolds
+en summary | Sow marigolds after the last frost, or start them indoors only a few weeks ahead. A few flowers among vegetables are not a general pest barrier.
+en sow | Sow shallowly in warmth, or direct sow once the soil is warm. French and African types differ in size; read the packet.
+en transplant | Plant after frost at the same depth, in sun. They tolerate ordinary soil if it drains.
+en harvest | Deadhead if you want more flowers. Leave a few heads if you want seed from an open-pollinated type, not from a hybrid.
+en tips | Do not expect a scattering of marigolds to protect a vegetable bed // Research on root-knot nematodes concerns specific French marigold varieties grown as a dense cover, not a few plants in a row // They are a flower crop, not a pesticide
+en region | A warm-season annual. Southern-hemisphere sowings follow local frost. They fail in deep shade.
+en lore | Almanacs group them with flowers and the waxing moon. That does not make them a pest control.
+ru name | Бархатцы
+ru title | Когда сеять бархатцы
+ru summary | Сейте бархатцы после последнего заморозка или начинайте в помещении всего за несколько недель. Несколько цветков среди овощей — не универсальная защита от вредителей.
+ru sow | Сейте мелко в тепле или в грунт, когда почва тёплая. Отклонённые и прямостоячие различаются размером; читайте пакет.
+ru transplant | Высаживайте после заморозков на ту же глубину, на солнце. Обычную почву переносят, если она дренирует.
+ru harvest | Отцветающие головки удаляйте, если нужны новые цветки. На семена оставьте несколько головок у негибридного сорта.
+ru tips | Не ждите, что россыпь бархатцев защитит овощную грядку // Работы о галловых нематодах касаются отдельных сортов французских бархатцев, выращенных плотным покровом, а не нескольких растений в ряду // Это цветок, а не пестицид
+ru region | Однолетник тёплого сезона. Посев южного полушария следует за местным заморозком. В глубокой тени они плохи.
+ru lore | Альманахи относят их к цветам и к растущей Луне. Это не делает их средством от вредителей.
+de name | Tagetes
+de title | Wann Tagetes säen
+de summary | Tagetes nach dem letzten Frost säen oder nur wenige Wochen im Haus vorziehen. Ein paar Blüten zwischen Gemüse sind keine allgemeine Schädlingsbarriere.
+de sow | Flach und warm säen, oder direkt, wenn der Boden warm ist. Niedrige und hohe Typen unterscheiden sich in der Größe; die Tüte lesen.
+de transplant | Nach dem Frost gleich tief setzen, in die Sonne. Gewöhnlichen Boden vertragen sie, wenn er abzieht.
+de harvest | Verblühtes ausputzen, wenn Sie mehr Blüten wollen. Für Samen ein paar Köpfe an einer samenfesten Sorte lassen, nicht an einer Hybride.
+de tips | Erwarten Sie nicht, dass eine Handvoll Tagetes ein Gemüsebeet schützt // Arbeiten zu Wurzelgallennematoden betreffen bestimmte französische Sorten als dichte Gründüngung, nicht ein paar Pflanzen in der Reihe // Es ist eine Blume, kein Pestizid
+de region | Eine Annuelle der warmen Saison. Die Südhalbkugel folgt dem dortigen Frost. Im tiefen Schatten versagen sie.
+de lore | Almanache stellen sie zu den Blumen und zum zunehmenden Mond. Das macht sie nicht zur Schädlingsabwehr.
+es name | Tagetes
+es title | Cuándo sembrar tagetes
+es summary | Siembra los tagetes después de la última helada, o empiézalos dentro solo unas semanas antes. Unas flores entre las hortalizas no son una barrera general contra plagas.
+es sow | Siembra superficial en calor, o directa cuando el suelo esté templado. Los tipos francés y africano difieren en tamaño; lee el sobre.
+es transplant | Planta tras la helada a la misma profundidad, al sol. Aguantan un suelo corriente si drena.
+es harvest | Quita las flores pasadas si quieres más flor. Deja unas cabezas si quieres semilla de un tipo de polinización abierta, no de un híbrido.
+es tips | No esperes que un puñado de tagetes proteja un bancal // Lo estudiado sobre nematodos agalladores trata de ciertas variedades francesas como cubierta densa, no de unas plantas en la hilera // Es una flor, no un plaguicida
+es region | Anual de estación cálida. El sur sigue su helada. En sombra profunda fallan.
+es lore | Los almanaques los agrupan con las flores y la creciente. Eso no los convierte en un control de plagas.
+fr name | Œillets d’Inde
+fr title | Quand semer les œillets d’Inde
+fr summary | Semez les œillets d’Inde après la dernière gelée, ou ne les démarrez à l’abri que quelques semaines avant. Quelques fleurs parmi les légumes ne sont pas une barrière générale contre les ravageurs.
+fr sow | Semez en surface au chaud, ou en place quand le sol est chaud. Les types nains et élevés diffèrent de taille ; lisez le sachet.
+fr transplant | Plantez après la gelée à la même profondeur, au soleil. Ils acceptent un sol ordinaire s’il draine.
+fr harvest | Ôtez les fleurs fanées si vous voulez plus de fleurs. Laissez quelques têtes pour la graine d’un type non hybride.
+fr tips | N’attendez pas qu’une poignée d’œillets protège une planche // Les travaux sur les nématodes à galles concernent certaines variétés françaises en couvert dense, pas quelques plants dans le rang // C’est une fleur, pas un pesticide
+fr region | Une annuelle de saison chaude. L’hémisphère sud suit son gel. À l’ombre profonde, ils échouent.
+fr lore | Les almanachs les rangent parmi les fleurs et la lune croissante. Cela n’en fait pas une protection contre les ravageurs.
+it name | Tagete
+it title | Quando seminare i tagete
+it summary | Semina i tagete dopo l’ultima gelata, o avviali al riparo solo qualche settimana prima. Qualche fiore tra gli ortaggi non è una barriera generale contro i parassiti.
+it sow | Semina in superficie al caldo, o in piena terra quando il suolo è caldo. I tipi francese e africano differiscono di misura; leggi la busta.
+it transplant | Metti a dimora dopo la gelata alla stessa profondità, al sole. Accettano un suolo ordinario se drena.
+it harvest | Togli i fiori appassiti se vuoi più fiori. Lascia qualche testa per il seme di un tipo non ibrido.
+it tips | Non aspettarti che una manciata di tagete protegga un’aiuola // I lavori sui nematodi galligeni riguardano certe varietà francesi come copertura fitta, non qualche pianta nel filare // È un fiore, non un pesticida
+it region | Annuale da stagione calda. Il sud segue il proprio gelo. In ombra profonda falliscono.
+it lore | Gli almanacchi li mettono tra i fiori e la luna crescente. Questo non ne fa un controllo dei parassiti.
+pt-br name | Cravos-de-defunto
+pt-br title | Quando semear cravo-de-defunto
+pt-br summary | Semeie o cravo-de-defunto depois da última geada, ou comece sob abrigo só algumas semanas antes. Umas flores entre as hortaliças não são uma barreira geral contra pragas.
+pt-br sow | Semeie raso no calor, ou direto quando o solo estiver morno. Os tipos francês e africano diferem de tamanho; leia o pacote.
+pt-br transplant | Plante depois da geada na mesma profundidade, no sol. Aceitam um solo comum se drenar.
+pt-br harvest | Tire as flores passadas se quiser mais flor. Deixe algumas cabeças se quiser semente de um tipo não híbrido.
+pt-br tips | Não espere que um punhado proteja um canteiro // O que se estudou sobre nematoides de galha trata de certas variedades francesas como cobertura densa, não de algumas plantas na linha // É uma flor, não um pesticida
+pt-br region | Anual de estação quente. O sul segue a própria geada. Em sombra funda falham.
+pt-br lore | Os almanaques os agrupam com as flores e a crescente. Isso não os torna um controle de pragas.
+ja name | マリーゴールド
+ja title | マリーゴールドをいつまくか
+ja summary | マリーゴールドは終霜のあとにまくか、室内では数週前だけ始めます。野菜の間の数輪は、害虫への万能な壁ではありません。
+ja sow | 暖かさの中で浅くまきます。土が温まったら直まきでも構いません。フレンチとアフリカンは大きさが違います。袋を読んでください。
+ja transplant | 霜のあと、同じ深さに、日向へ植えます。水が抜ければ普通の土で育ちます。
+ja harvest | 花を続けたいなら、終わった花を摘みます。種を採るなら、固定種の頭をいくつか残し、交配種からは期待しません。
+ja tips | 数株ばらまいただけで野菜の畝が守られるとは思わない // ネコブセンチュウの研究は、特定のフレンチマリーゴールドを密な被覆として育てた話で、列に数株置く話ではない // これは花であり、農薬ではない
+ja region | 暖かい季節の一年草です。南半球は、その土地の霜に従います。深い日陰では失敗します。
+ja lore | 農事暦は花と満ちていく月に分類します。それで害虫防除にはなりません。
+@@ lavender | flower | wane | rhs-lavender,lore | pruning
+en name | Lavender
+en title | When to plant lavender
+en summary | Lavender wants full sun and sharp drainage, and it prefers a neutral to slightly alkaline soil. English lavender is hardier than French or Spanish types. Wet soil kills it.
+en sow | Cuttings from named plants are more reliable than seed, which is slow and may not come true. Do not take cuttings from a plant you cannot name.
+en transplant | Plant in spring as the soil warms, crown at soil level, in a gritty spot. In cold winters, choose a hardy type or a pot you can shelter.
+en harvest | Cut flower stems as the flowers open if you want them for drying. Prune lightly after flowering. Do not cut into old bare wood; it often will not reshoot.
+en tips | A wet winter in heavy clay is the usual cause of death // Poor scent is often shade or a rich, wet soil // Shear the soft growth, not the woody base
+en region | A Mediterranean plant. Humid summers can bring fungal trouble. Southern-hemisphere planting follows the local spring.
+en lore | Some almanacs plant it on the waning moon to favour roots. Drainage decides.
+ru name | Лаванда
+ru title | Когда сажать лаванду
+ru summary | Лаванде нужны полное солнце и резкий дренаж, почва ближе к нейтральной или слегка щелочной. Английская лаванда зимостойче французской и испанской. Мокрая почва её убивает.
+ru sow | Черенки с именных растений надёжнее семян: семена всходят медленно и могут не повторить сорт. Не берите черенок с растения, которое не можете назвать.
+ru transplant | Сажайте весной, когда почва теплеет, точку роста на уровне почвы, на место с крупным песком. В холодную зиму берите зимостойкий тип или горшок, который можно укрыть.
+ru harvest | Цветоносы срезайте, когда цветки раскрываются, если сушите. После цветения слегка подрежьте. В старую голую древесину не режьте: часто не отрастёт.
+ru tips | Мокрая зима в тяжёлой глине — обычная причина гибели // Слабый запах — часто тень или богатая мокрая почва // Стригите мягкий прирост, не деревянистое основание
+ru region | Средиземноморское растение. Влажное лето может принести грибные проблемы. Посадка в южном полушарии следует за местной весной.
+ru lore | Некоторые альманахи сажают её на убывающей Луне, чтобы помочь корням. Решает дренаж.
+de name | Lavendel
+de title | Wann Lavendel pflanzen
+de summary | Lavendel will volle Sonne und scharfen Abzug und lieber neutralen bis leicht alkalischen Boden. Echter Lavendel ist winterhärter als französischer oder spanischer. Nasser Boden tötet ihn.
+de sow | Stecklinge von benannten Pflanzen sind sicherer als Saat, die langsam ist und nicht sortenecht kommen muss. Keinen Steckling von einer Pflanze, die Sie nicht benennen können.
+de transplant | Im Frühjahr pflanzen, wenn der Boden warm wird, das Herz auf Bodenhöhe, an einen grusigen Platz. In kalten Wintern eine harte Sorte oder einen Topf, den Sie schützen können.
+de harvest | Blütenstiele schneiden, wenn die Blüten aufgehen, zum Trocknen. Nach der Blüte leicht zurückschneiden. Nicht ins alte kahle Holz; oft kommt kein Austrieb.
+de tips | Ein nasser Winter in schwerem Ton ist die übliche Todesursache // Schwacher Duft ist oft Schatten oder reicher, nasser Boden // Den weichen Trieb scheren, nicht den holzigen Fuß
+de region | Eine mediterrane Pflanze. Feuchte Sommer können Pilz bringen. Die Südhalbkugel folgt dem dortigen Frühling.
+de lore | Manche Almanache pflanzen sie am abnehmenden Mond, um die Wurzel zu fördern. Der Abzug entscheidet.
+es name | Lavanda
+es title | Cuándo plantar lavanda
+es summary | La lavanda quiere pleno sol y un drenaje seco, y prefiere un suelo neutro o algo alcalino. La inglesa es más rústica que la francesa o la española. El suelo mojado la mata.
+es sow | Los esquejes de plantas con nombre son más fiables que la semilla, lenta y que puede no salir fiel. No tomes esquejes de una planta que no sepas nombrar.
+es transplant | Plántala en primavera cuando el suelo temple, corona a ras, en un sitio con grava. En inviernos fríos, elige un tipo rústico o una maceta que puedas resguardar.
+es harvest | Corta los tallos cuando las flores se abran, si las quieres secar. Poda ligera después de la flor. No cortes hasta la madera vieja y pelada; a menudo no rebrota.
+es tips | Un invierno húmedo en arcilla pesada es la causa habitual de muerte // Un olor pobre suele ser sombra o un suelo rico y húmedo // Recorta el crecimiento tierno, no la base leñosa
+es region | Planta mediterránea. Los veranos húmedos pueden traer hongos. El sur sigue su primavera local.
+es lore | Algunos almanaques la plantan en menguante para favorecer la raíz. El drenaje decide.
+fr name | Lavande
+fr title | Quand planter la lavande
+fr summary | La lavande veut le plein soleil et un drainage sec, et préfère un sol neutre à légèrement alcalin. La lavande vraie est plus rustique que la française ou l’espagnole. Le sol mouillé la tue.
+fr sow | Les boutures de plants nommés sont plus sûres que le semis, lent et pas toujours fidèle. Ne prélevez pas de bouture sur une plante que vous ne savez pas nommer.
+fr transplant | Plantez au printemps quand le sol se réchauffe, collet au niveau du sol, dans un endroit graveleux. Dans les hivers froids, choisissez un type rustique ou un pot que vous pouvez abriter.
+fr harvest | Coupez les tiges quand les fleurs s’ouvrent, pour les sécher. Taille légère après la floraison. Ne coupez pas dans le vieux bois nu ; souvent il ne repart pas.
+fr tips | Un hiver humide dans une argile lourde est la cause habituelle de mort // Un parfum pauvre est souvent l’ombre ou un sol riche et mouillé // Taillez la pousse tendre, pas le pied ligneux
+fr region | Une plante méditerranéenne. Les étés humides peuvent amener des champignons. L’hémisphère sud suit son printemps local.
+fr lore | Certains almanachs la plantent en lune décroissante pour favoriser les racines. Le drainage décide.
+it name | Lavanda
+it title | Quando piantare la lavanda
+it summary | La lavanda vuole pieno sole e un drenaggio secco, e preferisce un suolo neutro o leggermente alcalino. La lavanda vera è più rustica di quella francese o spagnola. Il suolo bagnato la uccide.
+it sow | Le talee di piante con nome sono più affidabili del seme, lento e non sempre fedele. Non prendere talee da una pianta che non sai nominare.
+it transplant | Pianta in primavera quando il suolo si scalda, colletto a livello del suolo, in un posto ghiaioso. Negli inverni freddi scegli un tipo rustico o un vaso che puoi riparare.
+it harvest | Taglia gli steli quando i fiori si aprono, se li vuoi seccare. Potatura leggera dopo la fioritura. Non tagliare nel legno vecchio e nudo; spesso non ributta.
+it tips | Un inverno umido in argilla pesante è la causa usuale di morte // Un profumo scarso spesso è ombra o un suolo ricco e bagnato // Tosa la crescita tenera, non la base legnosa
+it region | Pianta mediterranea. Le estati umide possono portare funghi. Il sud segue la sua primavera locale.
+it lore | Alcuni almanacchi la piantano in luna calante per favorire le radici. Il drenaggio decide.
+pt-br name | Lavanda
+pt-br title | Quando plantar lavanda
+pt-br summary | A lavanda quer sol pleno e drenagem seca, e prefere solo neutro a levemente alcalino. A lavanda-inglesa é mais rústica que a francesa ou a espanhola. Solo molhado a mata.
+pt-br sow | Estacas de plantas com nome são mais confiáveis que a semente, lenta e nem sempre fiel. Não tire estaca de uma planta que você não saiba nomear.
+pt-br transplant | Plante na primavera quando o solo aquecer, coroa no nível do solo, num lugar com pedrisco. Em invernos frios, escolha um tipo rústico ou um vaso que possa abrigar.
+pt-br harvest | Corte as hastes quando as flores abrirem, se quiser secar. Pode leve depois da floração. Não corte na madeira velha e nua; muitas vezes não rebrota.
+pt-br tips | Um inverno úmido em argila pesada é a causa usual de morte // Perfume fraco muitas vezes é sombra ou solo rico e molhado // Apare o crescimento macio, não a base lenhosa
+pt-br region | Planta mediterrânea. Verões úmidos podem trazer fungos. O sul segue a primavera local.
+pt-br lore | Alguns almanaques a plantam na minguante para favorecer a raiz. A drenagem decide.
+ja name | ラベンダー
+ja title | ラベンダーをいつ植えるか
+ja summary | ラベンダーは全日光と水はけ、中性からややアルカリの土を好みます。イングリッシュラベンダーはフレンチやスパニッシュより耐寒性があります。湿った土は枯らします。
+ja sow | 名前のある株の挿し木の方が、遅くて性質の戻りにくい種より確実です。名前の分からない株からは挿し木を取りません。
+ja transplant | 土が温まる春に、成長点を地際にして、砂利のある場所へ植えます。寒い冬には耐寒性のある型か、取り込める鉢を選びます。
+ja harvest | 乾かすなら、花が開いた花茎を切ります。花後に軽く剪定します。葉のない古い木部までは切らないでください。出ないことが多いです。
+ja tips | 重い粘土の湿った冬が、枯れる普通の原因です // 香りが弱いのは、たいてい日陰か肥えて湿った土です // 柔らかい伸びを刈り、木質の基部は刈りません
+ja region | 地中海の植物です。湿った夏は菌の問題を招くことがあります。南半球の植え時は、そこの春に従います。
+ja lore | 根を助けるため欠けていく月に植える、とする暦もあります。決めるのは水はけです。

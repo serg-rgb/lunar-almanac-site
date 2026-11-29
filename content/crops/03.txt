@@ -1,0 +1,219 @@
+@@ bean | vegetable | wax | umn-bean,lore | watering
+en name | Beans
+en title | When to sow beans
+en summary | Sow beans only after the soil has warmed to about 15 °C. Cold, wet soil rots the seed. Bush beans finish in a short burst; pole beans crop for longer if you keep picking.
+en sow | Direct sow after the last frost, 2–3 cm deep, once the soil is warm. An indoor start is rarely worth it, and only for a week or two.
+en transplant | If you did raise them in pots, plant the whole root ball and do not disturb it. They dislike root damage.
+en harvest | Pick snap and French beans while the pods snap cleanly. For dry beans, leave the pods to rattle, then finish drying under cover before storage.
+en tips | Do not sow into cold mud // A simple inoculant can help on ground that has never grown beans, but it is optional // Keep picking snap beans or the plants stop
+en region | They need warmth. In cool wet springs, wait. In the tropics, sow at the start of a season that will not drown the seed. Southern sowings follow local frost, not May.
+en lore | Almanacs put beans with above-ground crops and the waxing moon. Soil warmth decides the week.
+ru name | Фасоль
+ru title | Когда сеять фасоль
+ru summary | Сейте фасоль, только когда почва прогреется примерно до 15 °C. В холодной мокрой земле семя сгнивает. Кустовая отдаёт урожай коротко, вьющаяся — дольше, если собирать стручки.
+ru sow | Сейте в грунт после заморозков на глубину 2–3 см в тёплую почву. Рассада редко окупается и только на неделю-две.
+ru transplant | Если всё же растили в горшке, высаживайте ком целиком и не тревожьте корни. Повреждения корня фасоль не любит.
+ru harvest | Спаржевую и стручковую снимайте, пока стручок ломается хрустко. На зерно оставьте стручки высохнуть до шуршания и досушите под крышей.
+ru tips | Не сейте в холодную грязь // На земле, где бобовых не было, клубеньковые бактерии могут помочь, но это необязательно // Стручковую собирайте, иначе куст останавливается
+ru region | Нужно тепло. В холодную мокрую весну подождите. В тропиках сейте в начале сезона, который не утопит семя. В южном полушарии срок задаёт местный заморозок, а не май.
+ru lore | Альманахи относят фасоль к надземным культурам и к растущей Луне. Неделю выбирает тепло почвы.
+de name | Bohnen
+de title | Wann Bohnen säen
+de summary | Bohnen erst säen, wenn der Boden etwa 15 °C warm ist. Kalte Nässe lässt das Saatgut faulen. Buschbohnen tragen kurz, Stangenbohnen länger, wenn Sie pflücken.
+de sow | Nach dem letzten Frost 2–3 cm tief in warmen Boden direkt säen. Vorziehen lohnt selten und nur für ein bis zwei Wochen.
+de transplant | Falls doch im Topf: den ganzen Ballen setzen und die Wurzeln nicht stören. Wurzelbruch vertragen sie schlecht.
+de harvest | Garten- und Fisolen pflücken, solange die Hülse knackt. Für Trockenbohnen die Hülsen klappern lassen und unter Dach nachtrocknen.
+de tips | Nicht in kalten Schlamm säen // Auf Boden ohne Bohne zuvor kann ein Impfmittel helfen, muss aber nicht // Pflückt man nicht, hört die Pflanze auf
+de region | Sie brauchen Wärme. In kaltnassen Frühlingen warten. In den Tropen zu Beginn einer Zeit säen, die das Saatgut nicht ersäuft. Auf der Südhalbkugel gilt der dortige Frost, nicht der Mai.
+de lore | Almanache stellen Bohnen zu den oberirdischen Kulturen und zum zunehmenden Mond. Die Bodenwärme wählt die Woche.
+es name | Judías
+es title | Cuándo sembrar judías
+es summary | Siembra las judías solo cuando el suelo ronde los 15 °C. La tierra fría y mojada pudre la semilla. Las de mata dan una cosecha corta; las de enrame, más larga si vas cogiendo.
+es sow | Siembra directa tras la helada, a 2–3 cm, en suelo ya cálido. Criarlas dentro rara vez compensa, y solo una semana o dos.
+es transplant | Si aun así las hiciste en maceta, planta el cepellón entero y no toques las raíces. No les gusta el daño en la raíz.
+es harvest | Coge las vainas tiernas mientras parten con un chasquido. Para grano seco, deja que las vainas suenen y termina de secarlas a cubierto.
+es tips | No siembres en barro frío // En tierra que nunca llevó legumbres, un inoculante puede ayudar, pero no es obligatorio // Si no cosechas las tiernas, la mata se para
+es region | Necesitan calor. En primaveras frías y húmedas, espera. En el trópico, siembra al inicio de una estación que no ahogue la semilla. En el sur manda la helada local, no mayo.
+es lore | Los almanaques las ponen con lo que crece sobre la tierra y la luna creciente. El calor del suelo elige la semana.
+fr name | Haricots
+fr title | Quand semer les haricots
+fr summary | Ne semez les haricots que lorsque le sol atteint environ 15 °C. La terre froide et mouillée fait pourrir la graine. Les nains produisent en une fois courte; les rames, plus longtemps si vous cueillez.
+fr sow | Semez en place après la dernière gelée, à 2–3 cm, en sol chaud. Un semis en godet se justifie rarement, et pour une semaine ou deux seulement.
+fr transplant | Si vous les avez quand même élevés en pot, plantez la motte entière sans déranger les racines. Ils supportent mal qu’on les abîme.
+fr harvest | Cueillez les filets tant que la gousse casse net. Pour le grain sec, laissez les gousses cliqueter, puis finissez le séchage à l’abri.
+fr tips | Ne semez pas dans une boue froide // Sur un sol jamais cultivé en haricot, un inoculum peut aider, sans être obligatoire // Si vous ne cueillez pas les filets, le pied s’arrête
+fr region | Il leur faut de la chaleur. Dans un printemps froid et humide, attendez. Sous les tropiques, semez au début d’une saison qui ne noiera pas la graine. Dans l’hémisphère sud, c’est le gel local qui compte, pas le mois de mai.
+fr lore | Les almanachs les rangent parmi les cultures aériennes et la lune croissante. La chaleur du sol choisit la semaine.
+it name | Fagioli
+it title | Quando seminare i fagioli
+it summary | Semina i fagioli solo quando il suolo arriva a circa 15 °C. La terra fredda e bagnata fa marcire il seme. I nani danno un raccolto breve; i rampicanti, più lungo se cogli.
+it sow | Semina diretta dopo l’ultima gelata, a 2–3 cm, in terra calda. Allevarli in vaso conviene di rado, e solo per una settimana o due.
+it transplant | Se li hai comunque fatti in vaso, metti a dimora la zolla intera senza toccare le radici. Non amano il danno alle radici.
+it harvest | Cogli i mangiatutto finché il baccello si spezza netto. Per il secco, lascia che i baccelli fruscino e finisci l’essiccazione al coperto.
+it tips | Non seminare nel fango freddo // Su un terreno mai usato a legumi, un inoculo può aiutare, ma non è obbligatorio // Se non cogli i mangiatutto, la pianta si ferma
+it region | Vogliono calore. Nelle primavere fredde e umide, aspetta. Ai tropici semina all’inizio di una stagione che non annega il seme. A sud conta il gelo locale, non maggio.
+it lore | Gli almanacchi li mettono tra le colture fuori terra e la luna crescente. Il calore del suolo sceglie la settimana.
+pt-br name | Feijões
+pt-br title | Quando semear feijão-vagem
+pt-br summary | Semeie o feijão só quando o solo chegar a uns 15 °C. Terra fria e molhada apodrece a semente. O de moita produz numa leva curta; o de vara, por mais tempo se você colher.
+pt-br sow | Semeie direto depois da última geada, a 2–3 cm, em solo quente. Começar em vaso raramente vale, e só por uma semana ou duas.
+pt-br transplant | Se mesmo assim fez em vaso, plante o torrão inteiro sem mexer nas raízes. Elas não gostam de dano na raiz.
+pt-br harvest | Colha as vagens tenras enquanto quebram com estalo. Para grão seco, deixe as vagens chocalharem e termine a secagem abrigada.
+pt-br tips | Não semeie em lama fria // Em terra que nunca teve leguminosa, um inoculante pode ajudar, mas não é obrigatório // Se não colher as vagens, a planta para
+pt-br region | Precisam de calor. Em primaveras frias e úmidas, espere. Nos trópicos, semeie no início de uma estação que não afogue a semente. No sul, manda a geada local, não maio.
+pt-br lore | Os almanaques os põem com as culturas de superfície e a lua crescente. O calor do solo escolhe a semana.
+ja name | インゲン
+ja title | インゲンをいつまくか
+ja summary | インゲンは地温がおよそ15 °Cになってからまきます。冷たく湿った土では種が腐ります。つるなしは短期間に実り、つるありは採り続ければ長く取れます。
+ja sow | 終霜のあと、温かい土に深さ2〜3 cmで直まきします。鉢上げはたいてい見合わず、するなら一〜二週だけです。
+ja transplant | それでも鉢で育てた場合は、根鉢を崩さず植えます。根を痛めるのを嫌います。
+ja harvest | サヤがパリッと折れるうちにサヤインゲンを採ります。乾燥豆はサヤがカラカラ鳴るまで置き、屋根の下で乾かしてから貯蔵します。
+ja tips | 冷たい泥にはまかない // マメ科を植えたことのない土では根粒菌が助けになることがあるが、必須ではない // サヤを採らないと株が止まる
+ja region | 暖かさが必要です。冷たく湿った春は待ちます。熱帯では、種を溺れさせない季節の初めにまきます。南半球では五月ではなく、その土地の霜が基準です。
+ja lore | 農事暦は地上の作物と満ちていく月に入れます。週を決めるのは地温です。
+@@ pea | vegetable | wax | umn-pea,lore | seedlings
+en name | Peas
+en title | When to sow peas
+en summary | Peas are a cool-season crop. Sow them as soon as the soil can be worked, even when it is only about 4–7 °C, and stop before summer heat makes them fail.
+en sow | Direct sow 2–3 cm deep in soil that is moist but not a puddle. They tolerate a light frost. An indoor start is unnecessary for most gardens.
+en transplant | They dislike transplanting. If you must move them, do it small, with the roots intact.
+en harvest | Pick shelling peas when the pods are plump. Pick snap and snow peas while the pod is still tender. The sugar turns to starch if you wait.
+en tips | A trellis keeps the pods clean and easy to find // Sow a second row two weeks later rather than one huge sowing // In hot summers, an early and a late crop beat a midsummer one
+en region | Classic spring crop in cool climates, and an autumn or winter crop where summers are hot. In the southern hemisphere the cool window falls in different months. Peas are a poor crop in lowland tropics.
+en lore | Almanacs group peas with above-ground crops and the waxing moon. The cool soil is the real signal.
+ru name | Горох
+ru title | Когда сеять горох
+ru summary | Горох — культура прохлады. Сейте, как только почва поддаётся обработке, даже при 4–7 °C, и прекращайте, пока летняя жара его не остановит.
+ru sow | Сейте в грунт на 2–3 см во влажную, но не залитую почву. Лёгкий заморозок переносит. Рассада большинству огородов не нужна.
+ru transplant | Пересадку не любит. Если всё же переносите, делайте это маленьким и с целыми корнями.
+ru harvest | Лущильный снимайте, когда стручок налит. Сахарный и лопатки — пока стручок нежный. Сахар переходит в крахмал, если опоздать.
+ru tips | Опора держит стручки чистыми и заметными // Второй ряд через две недели лучше одного огромного посева // В жаркое лето ранний и осенний посев удачнее середины лета
+ru region | В прохладном климате это весенняя культура, в жарком — осенняя или зимняя. В южном полушарии прохладное окно в другие месяцы. В низинных тропиках горох плох.
+ru lore | Альманахи относят горох к надземным культурам и к растущей Луне. Настоящий сигнал — прохладная почва.
+de name | Erbsen
+de title | Wann Erbsen säen
+de summary | Erbsen sind eine Kühlesaison. Säen Sie, sobald der Boden begehbar ist, auch bei nur etwa 4–7 °C, und hören Sie auf, bevor Sommerhitze sie scheitern lässt.
+de sow | Direkt 2–3 cm tief in feuchten, aber nicht stehenden Boden. Leichten Frost vertragen sie. Vorziehen ist in den meisten Gärten unnötig.
+de transplant | Umpflanzen mögen sie nicht. Wenn es sein muss, dann klein und mit heilen Wurzeln.
+de harvest | Palerbsen pflücken, wenn die Hülse prall ist. Zuckererbsen, solange die Hülse zart ist. Der Zucker wird zu Stärke, wenn Sie warten.
+de tips | Ein Rankgerüst hält die Hülsen sauber // Eine zweite Reihe zwei Wochen später ist besser als eine Riesensaat // In heißen Sommern schlagen Früh- und Herbstsaat die Hochsommersaat
+de region | Im kühlen Klima eine Frühjahrskultur, wo der Sommer heiß ist eine Herbst- oder Winterkultur. Auf der Südhalbkugel liegt das kühle Fenster in anderen Monaten. Im tropischen Tiefland taugen Erbsen schlecht.
+de lore | Almanache stellen Erbsen zu den oberirdischen Kulturen und zum zunehmenden Mond. Das Signal ist der kühle Boden.
+es name | Guisantes
+es title | Cuándo sembrar guisantes
+es summary | El guisante es de temporada fresca. Siémbralo en cuanto se pueda trabajar la tierra, aunque solo esté a unos 4–7 °C, y para antes de que el calor del verano lo eche a perder.
+es sow | Siembra directa a 2–3 cm, en suelo húmedo pero no encharcado. Aguanta una helada ligera. Criarlo dentro no hace falta en la mayoría de los huertos.
+es transplant | No le gusta el trasplante. Si tienes que moverlo, hazlo pequeño y con las raíces enteras.
+es harvest | Coge los de desgranar cuando la vaina esté llena. Los tirabeques y los cometodo, mientras la vaina siga tierna. El azúcar pasa a almidón si esperas.
+es tips | Un enrejado mantiene las vainas limpias // Una segunda hilera dos semanas después vale más que una siembra enorme // En veranos calurosos, una cosecha temprana y otra tardía ganan a la de pleno verano
+es region | En clima fresco es de primavera; donde el verano quema, de otoño o invierno. En el sur, la ventana fresca cae en otros meses. En el trópico bajo va mal.
+es lore | Los almanaques lo agrupan con lo de superficie y la luna creciente. La señal real es el suelo fresco.
+fr name | Pois
+fr title | Quand semer les pois
+fr summary | Le pois est une culture de saison fraîche. Semez dès que la terre se travaille, même vers 4–7 °C seulement, et arrêtez avant que la chaleur d’été ne le fasse échouer.
+fr sow | Semez en place à 2–3 cm, en sol humide mais pas détrempé. Il supporte une gelée légère. Un semis en godet est inutile dans la plupart des jardins.
+fr transplant | Il n’aime pas être repiqué. S’il le faut, faites-le petit, racines intactes.
+fr harvest | Cueillez les pois à écosser quand la gousse est pleine. Les mange-tout, tant que la gousse est tendre. Le sucre devient de l’amidon si vous attendez.
+fr tips | Un grillage garde les gousses propres // Un second rang deux semaines plus tard vaut mieux qu’un énorme semis // En été chaud, un semis tôt et un tard battent celui du plein été
+fr region | Culture de printemps en climat frais, d’automne ou d’hiver là où l’été brûle. Dans l’hémisphère sud, la fenêtre fraîche tombe à d’autres mois. En plaine tropicale, le pois va mal.
+fr lore | Les almanachs le rangent parmi les cultures aériennes et la lune croissante. Le vrai signal est le sol frais.
+it name | Piselli
+it title | Quando seminare i piselli
+it summary | Il pisello è una coltura da stagione fresca. Seminalo appena la terra si lavora, anche a soli 4–7 °C circa, e fermati prima che il caldo estivo lo faccia fallire.
+it sow | Semina diretta a 2–3 cm, in terra umida ma non acquitrinosa. Sopporta una gelata leggera. Allevarlo in vaso non serve nella maggior parte degli orti.
+it transplant | Non ama il trapianto. Se devi spostarlo, fallo piccolo, con le radici intere.
+it harvest | Cogli da sgranare quando il baccello è pieno. I mangiatutto, finché il baccello è tenero. Lo zucchero diventa amido se aspetti.
+it tips | Un graticcio tiene i baccelli puliti // Una seconda fila due settimane dopo vale più di una semina enorme // Nelle estati calde, una coltura precoce e una tardiva battono quella di piena estate
+it region | In clima fresco è di primavera; dove l’estate brucia, di autunno o d’inverno. A sud la finestra fresca cade in altri mesi. In pianura tropicale va male.
+it lore | Gli almanacchi lo mettono tra le colture fuori terra e la luna crescente. Il segnale vero è il suolo fresco.
+pt-br name | Ervilhas
+pt-br title | Quando semear ervilhas
+pt-br summary | A ervilha é cultura de estação fresca. Semeie assim que der para trabalhar a terra, mesmo a uns 4–7 °C, e pare antes que o calor do verão a faça falhar.
+pt-br sow | Semeie direto a 2–3 cm, em solo úmido mas não encharcado. Aguenta uma geada leve. Começar em vaso não é preciso na maioria das hortas.
+pt-br transplant | Não gosta de transplante. Se tiver de mudar, faça pequena, com as raízes inteiras.
+pt-br harvest | Colha as de debulhar quando a vagem estiver cheia. As tortas e as de vagem, enquanto a vagem ainda estiver tenra. O açúcar vira amido se você esperar.
+pt-br tips | Uma treliça mantém as vagens limpas // Uma segunda fileira duas semanas depois vale mais que uma semeadura enorme // Em verões quentes, uma leva cedo e outra tarde ganham da do auge do calor
+pt-br region | Em clima fresco é de primavera; onde o verão queima, de outono ou inverno. No sul, a janela fresca cai em outros meses. No trópico de baixada vai mal.
+pt-br lore | Os almanaques a põem com as culturas de superfície e a lua crescente. O sinal real é o solo fresco.
+ja name | エンドウ
+ja title | エンドウをいつまくか
+ja summary | エンドウは涼しい季節の作物です。土が耕せるようになれば、およそ4〜7 °Cでもまき、夏の暑さで失敗する前に終わります。
+ja sow | 湿っているが水たまりではない土に、深さ2〜3 cmで直まきします。軽い霜には耐えます。ほとんどの畑で鉢まきは不要です。
+ja transplant | 植え替えを嫌います。どうしても移すなら、小さいうちに根を崩さず行います。
+ja harvest | 実取りはサヤがふくらんだら採ります。スナップとサヤエンドウは、サヤがまだ柔らかいうちに。遅れると糖がデンプンに変わります。
+ja tips | 支柱があるとサヤがきれいです // 二週遅れの二列目の方が、一度の大量まきより良い // 暑い夏は、盛夏より早い作と遅い作が勝ちます
+ja region | 涼しい気候では春作、夏が暑い土地では秋か冬の作です。南半球の涼しい窓は別の月です。低地の熱帯では向きません。
+ja lore | 農事暦は地上の作物と満ちていく月に入れます。本当の合図は、涼しい土です。
+@@ lettuce | vegetable | wax | umn-lettuce,lore | watering
+en name | Lettuce
+en title | When to sow lettuce
+en summary | Lettuce is a cool-season leaf. Sow it in early spring and again for autumn, and do not expect good germination once the soil is hotter than about 25 °C.
+en sow | Sow shallowly, barely covered, into moist soil. In heat, sow in the evening and shade the row, or start it indoors where it is cooler. Thin so each plant has room; crowding invites rot.
+en transplant | Transplants work if they are small. Plant them at the same depth, not buried, and water them in. Large, checked transplants bolt.
+en harvest | Cut whole heads when they are firm, or pick outer leaves and leave the plant. A bitter taste and a rising stem mean it has bolted.
+en tips | Sow a short row every two weeks instead of one long row // Summer lettuce needs shade and steady water // Bitter leaves are a heat response, not a moon phase
+en region | In hot climates the useful seasons are the cool ends of the year. In the southern hemisphere that is not March to May. Loose-leaf types tolerate imperfect weather better than crispheads.
+en lore | Almanacs put leaf crops on the waxing moon. Cool soil and a sowing you can actually keep moist matter more.
+ru name | Салат
+ru title | Когда сеять салат
+ru summary | Салат — листовая культура прохлады. Сейте ранней весной и снова к осени. При почве жарче примерно 25 °C хороших всходов не ждите.
+ru sow | Сейте мелко, едва прикрывая, во влажную почву. В жару сейте вечером и притеняйте ряд или начинайте в помещении, где прохладнее. Прореживайте: теснота зовёт гниль.
+ru transplant | Рассада удаётся, если она невелика. Сажайте на ту же глубину, не заглубляя, и полейте. Крупная заторможенная рассада уходит в стрелку.
+ru harvest | Срезайте кочан, когда он плотный, или снимайте внешние листья и оставляйте растение. Горечь и поднимающийся стебель значат, что салат зацвёл.
+ru tips | Короткая борозда каждые две недели лучше одной длинной // Летнему салату нужны тень и ровный полив // Горечь — ответ на жару, а не на фазу Луны
+ru region | В жарком климате годны прохладные края года. В южном полушарии это не март–май. Листовые сорта прощают погоду лучше кочанных.
+ru lore | Альманахи ставят листовые на растущую Луну. Важнее прохладная почва и посев, который вы реально можете держать влажным.
+de name | Salat
+de title | Wann Salat säen
+de summary | Salat ist ein Blattgemüse der kühlen Zeit. Frühjahr und noch einmal zum Herbst säen. Über etwa 25 °C Bodentemperatur keimt er schlecht.
+de sow | Flach säen, kaum bedeckt, in feuchten Boden. Bei Hitze abends säen und die Reihe schattieren, oder kühler im Haus beginnen. Vereinzeln, Enge lädt Fäulnis ein.
+de transplant | Jungpflanzen gehen, solange sie klein sind. Gleich tief setzen, nicht eingraben, und angießen. Große, stockende Pflanzen schossen.
+de harvest | Ganze Köpfe schneiden, wenn sie fest sind, oder äußere Blätter pflücken und die Pflanze stehen lassen. Bitterkeit und ein steigender Stiel heißen: er schosst.
+de tips | Alle zwei Wochen eine kurze Reihe statt einer langen // Sommersalat braucht Schatten und gleichmäßiges Wasser // Bittere Blätter sind Hitze, keine Mondphase
+de region | In heißem Klima taugen die kühlen Enden des Jahres. Auf der Südhalbkugel ist das nicht März bis Mai. Pflücksalat verzeiht das Wetter besser als Kopfsalat.
+de lore | Almanache legen Blattgemüse auf den zunehmenden Mond. Kühler Boden und ein Saatbeet, das Sie feucht halten können, wiegen mehr.
+es name | Lechugas
+es title | Cuándo sembrar lechugas
+es summary | La lechuga es una hoja de temporada fresca. Siémbrala al inicio de la primavera y otra vez para el otoño. Por encima de unos 25 °C en el suelo, no esperes una buena nascencia.
+es sow | Siembra superficial, apenas cubierta, en suelo húmedo. Con calor, siembra al atardecer y sombrea el surco, o empieza dentro donde haga más fresco. Aclara: la aglomeración invita a la pudrición.
+es transplant | El trasplante vale si las plantas son pequeñas. Plántalas a la misma profundidad, sin enterrarlas, y riégalas. Un trasplante grande y frenado se espiga.
+es harvest | Corta la pieza cuando esté firme, o ve quitando hojas de fuera y deja la planta. El amargor y un tallo que sube quieren decir que se ha subido.
+es tips | Un surco corto cada dos semanas, mejor que uno largo // La lechuga de verano quiere sombra y riego estable // La hoja amarga es respuesta al calor, no a la fase
+es region | En clima cálido sirven los extremos frescos del año. En el sur eso no es de marzo a mayo. Las de hoja suelta perdonan más el tiempo que las acogolladas.
+es lore | Los almanaques ponen las de hoja en luna creciente. Pesan más el suelo fresco y una siembra que de verdad puedas mantener húmeda.
+fr name | Laitues
+fr title | Quand semer les laitues
+fr summary | La laitue est une feuille de saison fraîche. Semez-la au début du printemps et encore pour l’automne. Au-dessus d’environ 25 °C dans le sol, n’espérez pas une bonne levée.
+fr sow | Semez en surface, à peine couvert, en sol humide. Par chaleur, semez le soir et ombrez le rang, ou démarrez à l’abri plus frais. Éclaircissez : le tassement invite la pourriture.
+fr transplant | Le repiquage marche si les plants sont petits. Plantez à la même profondeur, sans enterrer, et arrosez. Un plant gros et bloqué monte à graine.
+fr harvest | Coupez la pomme quand elle est ferme, ou prélevez les feuilles du tour et laissez le pied. L’amertume et une tige qui monte veulent dire qu’elle est montée.
+fr tips | Un rang court toutes les deux semaines plutôt qu’un rang immense // La laitue d’été veut de l’ombre et une eau régulière // La feuille amère est une réponse à la chaleur, pas à la phase
+fr region | En climat chaud, les bouts frais de l’année sont utiles. Dans l’hémisphère sud, ce n’est pas de mars à mai. Les feuilles libres pardonnent mieux le temps que les pommées.
+fr lore | Les almanachs mettent les légumes-feuilles en lune croissante. Le sol frais et un semis que vous pouvez vraiment garder humide comptent plus.
+it name | Lattughe
+it title | Quando seminare le lattughe
+it summary | La lattuga è una foglia da stagione fresca. Seminala a inizio primavera e di nuovo per l’autunno. Sopra i 25 °C circa nel suolo, non aspettarti una buona nascita.
+it sow | Semina in superficie, appena coperta, in terra umida. Col caldo, semina la sera e ombreggia la fila, oppure inizia al riparo più fresco. Dirada: l’affollamento invita il marciume.
+it transplant | Il trapianto funziona se le piante sono piccole. Metti alla stessa profondità, senza interrare, e annaffia. Un trapianto grosso e bloccato va a seme.
+it harvest | Taglia il cespo quando è sodo, oppure cogli le foglie esterne e lascia la pianta. L’amaro e uno stelo che sale vogliono dire che è montata.
+it tips | Una fila corta ogni due settimane, meglio di una lunga // La lattuga estiva vuole ombra e acqua costante // La foglia amara è risposta al caldo, non alla fase
+it region | In clima caldo servono i capi freschi dell’anno. A sud non è da marzo a maggio. Le da taglio perdonano il tempo meglio delle cappucce.
+it lore | Gli almanacchi mettono le foglie in luna crescente. Contano di più il suolo fresco e una semina che riesci davvero a tenere umida.
+pt-br name | Alfaces
+pt-br title | Quando semear alface
+pt-br summary | A alface é folha de estação fresca. Semeie no começo da primavera e de novo para o outono. Acima de uns 25 °C no solo, não espere uma boa emergência.
+pt-br sow | Semeie raso, mal coberta, em solo úmido. No calor, semeie à tarde e sombreie a linha, ou comece dentro, onde é mais fresco. Desbaste: o aperto convida podridão.
+pt-br transplant | O transplante funciona se as mudas forem pequenas. Plante na mesma profundidade, sem enterrar, e regue. Uma muda grande e travada espiga.
+pt-br harvest | Corte a cabeça quando estiver firme, ou vá tirando as folhas de fora e deixe a planta. Amargor e um caule que sobe querem dizer que espigou.
+pt-br tips | Uma linha curta a cada duas semanas, melhor que uma comprida // Alface de verão quer sombra e água estável // Folha amarga é resposta ao calor, não à fase
+pt-br region | Em clima quente servem as pontas frescas do ano. No sul isso não é de março a maio. As de folha solta perdoam o tempo melhor que as repolhudas.
+pt-br lore | Os almanaques põem as de folha na lua crescente. Pesam mais o solo fresco e uma semeadura que você consiga manter úmida de verdade.
+ja name | レタス
+ja title | レタスをいつまくか
+ja summary | レタスは涼しい季節の葉ものです。早春と、秋に向けてもう一度まきます。地温がおよそ25 °Cを超えると、良い発芽は期待できません。
+ja sow | 湿った土にごく浅く、ほとんど隠れる程度にまきます。暑さのときは夕方にまいて列を遮光するか、涼しい室内で始めます。間引きます。混み合いは腐敗を呼びます。
+ja transplant | 苗は小さいうちなら使えます。同じ深さに植え、埋めすぎず、水をやります。大きくなって止まった苗はトウが立ちます。
+ja harvest | 結球が締まったら株を切るか、外葉だけ採って株を残します。苦みと伸びる茎は、トウ立ちの合図です。
+ja tips | 長い一列より、二週ごとの短い列 // 夏のレタスには日陰と安定した水 // 苦い葉は暑さへの反応で、月相ではありません
+ja region | 暑い気候で使えるのは、一年の涼しい端です。南半球ではそれは三月から五月ではありません。葉レタスは、結球種より天気の乱れに耐えます。
+ja lore | 農事暦は葉ものを満ちていく月に置きます。涼しい土と、本当に湿らせ続けられる種まきの方が重要です。

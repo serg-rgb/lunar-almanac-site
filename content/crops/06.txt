@@ -1,0 +1,292 @@
+@@ carrot | vegetable | wane | umn-carrot,lore | harvest
+en name | Carrots
+en title | When to sow carrots and lift them
+en summary | Sow carrots directly into loose, stone-free soil. They fork if you transplant them, and the seed is slow, so keep the surface moist until it germinates.
+en sow | Sow shallowly in a fine tilth from early spring onward, and again for a later crop if your season allows. Thin the seedlings so each root has room. Do not let the row dry out during the two or three weeks of germination.
+en transplant | Do not transplant. A moved carrot makes a forked root. If you must start them, use a deep cell and plant the whole plug without disturbing it, which is rarely worth the trouble.
+en harvest | Check the shoulder at the soil surface and pull one root. Size and flavour depend on the variety. Lift the rest before the ground freezes hard, or mulch them in mild winters.
+en tips | Stones and fresh manure make forked roots // Thinning is not optional if you want roots rather than a mat // Cover the shoulders if they poke out, or they turn green
+en region | A cool season crop. In hot climates, sow for the cool months. Southern-hemisphere sowings are not tied to a northern April. Heavy clay needs more loosening than sand.
+en lore | Carrots are the classic waning-moon root. Some almanacs also choose that phase for lifting roots to store.
+ru name | Морковь
+ru title | Когда сеять морковь и убирать корнеплоды
+ru summary | Сейте морковь сразу в рыхлую почву без камней. После пересадки она ветвится, а семя всходит медленно, поэтому поверхность держите влажной до всходов.
+ru sow | Сейте мелко в мелкую разделку с ранней весны и, если сезон позволяет, ещё раз на поздний урожай. Проредите, чтобы каждому корнеплоду было место. Две–три недели прорастания ряд не должен пересыхать.
+ru transplant | Не пересаживайте. Перенесённая морковь ветвится. Если всё же начинаете в ячейке, сажайте ком целиком, не тревожа корни, но это редко стоит труда.
+ru harvest | Проверьте плечики у поверхности и выдерните один корнеплод. Размер и вкус зависят от сорта. Остальное уберите до сильного промерзания земли или замульчируйте в мягкую зиму.
+ru tips | Камни и свежий навоз дают ветвистые корни // Без прореживания будет ковёр ботвы, а не корнеплоды // Торчащие плечики прикройте, иначе они зеленеют
+ru region | Культура прохладного сезона. В жаре сейте на прохладные месяцы. Посев южного полушария не привязан к северному апрелю. Тяжёлую глину рыхлят сильнее, чем песок.
+ru lore | В посевных календарях морковь — классический корнеплод убывающей Луны. Некоторые альманахи ту же фазу выбирают для уборки на хранение.
+de name | Möhren
+de title | Wann Möhren säen und roden
+de summary | Möhren direkt in lockere, steinfreie Erde säen. Umpflanzen macht sie beinig, und die Saat ist langsam, also die Oberfläche bis zur Keimung feucht halten.
+de sow | Flach in feine Krume ab dem Frühjahr säen und, wenn die Saison reicht, noch einmal für eine späte Ernte. Vereinzeln, damit jede Wurzel Platz hat. In den zwei bis drei Wochen Keimung die Reihe nicht austrocknen lassen.
+de transplant | Nicht verpflanzen. Eine bewegte Möhre wird beinig. Wenn Sie doch in der Zelle beginnen, den ganzen Plug setzen, ohne ihn zu stören; es lohnt selten.
+de harvest | Die Schulter an der Oberfläche prüfen und eine Wurzel ziehen. Größe und Geschmack hängen von der Sorte ab. Den Rest roden, bevor der Boden hart friert, oder in milden Wintern mulchen.
+de tips | Steine und frischer Mist machen beinige Wurzeln // Ohne Vereinzeln gibt es einen Teppich, keine Rüben // Freiliegende Schultern abdecken, sonst werden sie grün
+de region | Eine Kultur der kühlen Saison. In der Hitze für die kühlen Monate säen. Die Südhalbkugel hängt nicht am nördlichen April. Schwerer Ton braucht mehr Lockerung als Sand.
+de lore | Möhren sind die klassische Wurzel für den abnehmenden Mond. Manche Almanache wählen dieselbe Phase zum Roden fürs Lager.
+es name | Zanahorias
+es title | Cuándo sembrar zanahorias y sacarlas
+es summary | Siembra la zanahoria directa en tierra suelta y sin piedras. Si la trasplantas se horquilla, y la semilla es lenta, así que mantén húmeda la superficie hasta que nazca.
+es sow | Siembra superficial en un lecho fino desde el inicio de la primavera y, si la temporada da, otra vez para una cosecha tardía. Aclara para que cada raíz tenga sitio. En las dos o tres semanas de germinación el surco no debe secarse.
+es transplant | No trasplantes. Una zanahoria movida se horquilla. Si aun así empiezas en una celda, planta el cepellón entero sin tocarlo; rara vez compensa.
+es harvest | Mira el hombro en la superficie y saca una raíz. Tamaño y sabor dependen de la variedad. Saca el resto antes de que el suelo se hiele de verdad, o acolcha en inviernos suaves.
+es tips | Las piedras y el estiércol fresco horquillan la raíz // Sin aclareo hay una mata, no raíces // Tapa los hombros si asoman, o se ponen verdes
+es region | Cultivo de estación fresca. En clima cálido, siembra para los meses frescos. El sur no está atado a un abril del norte. La arcilla pesada pide más laboreo que la arena.
+es lore | La zanahoria es la raíz clásica de luna menguante. Algunos almanaques eligen esa fase también para sacar raíces que se van a guardar.
+fr name | Carottes
+fr title | Quand semer les carottes et les arracher
+fr summary | Semez les carottes en place, dans une terre meuble et sans cailloux. Un repiquage les fait fourcher, et la graine est lente : gardez la surface humide jusqu’à la levée.
+fr sow | Semez en surface dans une terre fine dès le début du printemps et, si la saison le permet, une autre fois pour une récolte tardive. Éclaircissez pour que chaque racine ait sa place. Pendant les deux ou trois semaines de germination, le rang ne doit pas sécher.
+fr transplant | Ne repiquez pas. Une carotte déplacée fourche. Si vous démarrez quand même en cellule, plantez la motte entière sans la déranger ; cela vaut rarement la peine.
+fr harvest | Regardez le collet en surface et arrachez une racine. Calibre et saveur dépendent de la variété. Sortez le reste avant que le sol gèle dur, ou paillez dans les hivers doux.
+fr tips | Cailloux et fumier frais font fourcher // Sans éclaircissage, vous avez un tapis, pas des racines // Couvrez les collets qui dépassent, sinon ils verdissent
+fr region | Culture de saison fraîche. En climat chaud, semez pour les mois frais. L’hémisphère sud n’est pas lié à un avril du nord. Une argile lourde demande plus de travail que le sable.
+fr lore | La carotte est la racine classique de la lune décroissante. Certains almanachs choisissent aussi cette phase pour arracher les racines à conserver.
+it name | Carote
+it title | Quando seminare le carote e raccoglierle
+it summary | Semina le carote direttamente in terra sciolta e senza sassi. Se le trapianti si biforcano, e il seme è lento: tieni umida la superficie fino alla nascita.
+it sow | Semina in superficie in una terra fine dall’inizio della primavera e, se la stagione lo consente, un’altra volta per un raccolto tardivo. Dirada perché ogni radice abbia posto. Nelle due o tre settimane di germinazione la fila non deve seccare.
+it transplant | Non trapiantare. Una carota spostata si biforca. Se comunque inizi in una cella, metti la zolla intera senza disturbarla; raramente ne vale la pena.
+it harvest | Guarda la spalla in superficie e tira una radice. Misura e sapore dipendono dalla varietà. Togli il resto prima che il suolo geli duro, oppure pacciama negli inverni miti.
+it tips | Sassi e letame fresco fanno biforcare // Senza diradamento hai un tappeto, non radici // Copri le spalle che spuntano, altrimenti diventano verdi
+it region | Coltura da stagione fresca. In clima caldo, semina per i mesi freschi. Il sud non è legato a un aprile del nord. L’argilla pesante chiede più lavoro della sabbia.
+it lore | La carota è la radice classica della luna calante. Alcuni almanacchi scelgono la stessa fase per levare le radici da conservare.
+pt-br name | Cenouras
+pt-br title | Quando semear cenouras e colhê-las
+pt-br summary | Semeie a cenoura direto em terra solta e sem pedras. Se transplantar, ela bifurca, e a semente é lenta: mantenha a superfície úmida até nascer.
+pt-br sow | Semeie raso numa terra fina desde o começo da primavera e, se a estação permitir, outra vez para uma colheita tardia. Desbaste para cada raiz ter espaço. Nas duas ou três semanas de germinação a linha não pode secar.
+pt-br transplant | Não transplante. Uma cenoura mexida bifurca. Se mesmo assim começar numa célula, plante o torrão inteiro sem desmanchar; raramente vale a pena.
+pt-br harvest | Olhe o ombro na superfície e puxe uma raiz. Tamanho e sabor dependem da variedade. Tire o resto antes de o solo congelar de verdade, ou cubra em invernos amenos.
+pt-br tips | Pedras e esterco fresco fazem a raiz bifurcar // Sem desbaste você tem um tapete, não raízes // Cubra os ombros que aparecem, senão ficam verdes
+pt-br region | Cultura de estação fresca. Em clima quente, semeie para os meses frescos. O sul não está preso a um abril do norte. Argila pesada pede mais afofo que areia.
+pt-br lore | A cenoura é a raiz clássica da lua minguante. Alguns almanaques escolhem a mesma fase para arrancar raízes que vão para a despensa.
+ja name | ニンジン
+ja title | ニンジンをいつまき、いつ掘るか
+ja summary | ニンジンは石のない軟らかい土に直まきします。移植すると又根になり、種の発芽は遅いので、芽が出るまで表面を湿らせます。
+ja sow | 春先から細かく整えた土に浅くまき、季節が許せば遅まきもします。各根に場所ができるよう間引きます。発芽までの二〜三週、列を乾かさないでください。
+ja transplant | 移植しません。動かしたニンジンは又根になります。それでもセルトレイで始めるなら、根を崩さずプラグごと植えますが、手間に見合うことは少ないです。
+ja harvest | 地表の肩を見て、一本抜いて確かめます。大きさと味は品種によります。残りは土が硬く凍る前に掘るか、穏やかな冬ならマルチで残します。
+ja tips | 石と未熟な堆肥は又根を作る // 間引かないと葉のじゅうたんになり、根にならない // 飛び出した肩は覆う。そのままでは緑になる
+ja region | 涼しい季節の作物です。暑い気候では涼しい月にまきます。南半球の種まきは、北の四月に縛られません。重い粘土は砂よりよくほぐします。
+ja lore | ニンジンは欠けていく月の典型的な根菜です。保存用に掘るのも同じ相、とする暦もあります。
+@@ beet | vegetable | wane | msu-beet,lore | harvest
+en name | Beets
+en title | When to sow beets
+en summary | Sow beets directly in cool weather. Each “seed” is a cluster, so you will thin. The leaves are edible, and the roots are best before they turn woody.
+en sow | Sow about 1 cm deep in workable soil from early spring, and again in midsummer for autumn where summers are not too short. Thin to roughly 5–8 cm. Keep the seedbed moist until emergence.
+en transplant | Young transplants can work, but direct sowing is the usual method. Do not bury the crown.
+en harvest | Pull roots from golf-ball size up to the size the variety holds without getting woody, often around 5–8 cm. Twist the leaves off rather than cutting into the root if you are storing them.
+en tips | A soil that is very acid grows poorly; beets like a near-neutral bed // Eat the thinnings // In heat they get stringy, so sow for the cool ends of the season
+en region | Spring and autumn in temperate gardens. In hot climates, the cool season. Southern-hemisphere timing follows that cool season, not a northern month.
+en lore | Almanacs class beets with roots and the waning moon. A cool sowing and enough space matter more.
+ru name | Свёкла
+ru title | Когда сеять свёклу
+ru summary | Сейте свёклу прямо в грунт в прохладную погоду. Каждое «семя» — соплодие, поэтому всходы прореживают. Листья съедобны, а корнеплод хорош, пока не загрубеет.
+ru sow | Сейте примерно на 1 см в рабочую почву с ранней весны и, если лето не слишком короткое, ещё раз в середине лета к осени. Проредите примерно до 5–8 см. До всходов грядку держите влажной.
+ru transplant | Молодая рассада возможна, но обычен прямой посев. Точку роста не заглубляйте.
+ru harvest | Выдёргивайте от размера шарика для гольфа до того размера, при котором сорт ещё не деревянеет, часто около 5–8 см. Для хранения листья скручивайте, а не режьте в сам корнеплод.
+ru tips | На очень кислой почве растёт плохо: свёкле ближе нейтральная грядка // Прореживания можно есть // В жару корнеплод деревенеет, поэтому сейте к прохладным краям сезона
+ru region | В умеренном климате весна и осень. В жарком — прохладный сезон. Срок южного полушария следует за этой прохладой, а не за северным месяцем.
+ru lore | Альманахи относят свёклу к корнеплодам и к убывающей Луне. Важнее прохладный посев и место.
+de name | Rote Bete
+de title | Wann Rote Bete säen
+de summary | Rote Bete direkt bei kühlem Wetter säen. Jedes „Samenkorn“ ist ein Knäuel, also vereinzeln Sie. Die Blätter sind essbar, die Rüben am besten, bevor sie holzig werden.
+de sow | Etwa 1 cm tief in begehbaren Boden ab dem Frühjahr, und wo der Sommer nicht zu kurz ist noch einmal im Hochsommer für den Herbst. Auf etwa 5–8 cm vereinzeln. Das Saatbeet bis zum Auflaufen feucht halten.
+de transplant | Junge Pflanzen gehen, üblich ist Direktsaat. Das Herz nicht eingraben.
+de harvest | Rüben ab Golfballgröße ziehen, bis die Sorte noch nicht holzig ist, oft um 5–8 cm. Zum Lagern die Blätter drehen, nicht in die Rübe schneiden.
+de tips | In sehr saurem Boden wächst sie schlecht; sie mag ein nahezu neutrales Beet // Die ausgedünnten Pflänzchen essen // In der Hitze wird sie faserig, also zu den kühlen Enden der Saison säen
+de region | Frühjahr und Herbst im gemäßigten Garten. In heißem Klima die kühle Saison. Die Südhalbkugel folgt dieser Kühle, nicht einem nördlichen Monat.
+de lore | Almanache zählen Rote Bete zu den Wurzeln und zum abnehmenden Mond. Eine kühle Saat und genug Platz wiegen mehr.
+es name | Remolachas
+es title | Cuándo sembrar remolachas
+es summary | Siembra la remolacha directa con tiempo fresco. Cada «semilla» es un glomérulo, así que aclararás. Las hojas se comen, y la raíz está mejor antes de volverse leñosa.
+es sow | Siembra a cerca de 1 cm en suelo trabajable desde el inicio de la primavera y, si el verano no es demasiado corto, otra vez en pleno verano para el otoño. Aclara a unos 5–8 cm. Mantén húmedo el surco hasta que nazca.
+es transplant | Un plantón joven puede valer, pero lo habitual es la siembra directa. No entierres la corona.
+es harvest | Saca raíces desde el tamaño de una pelota de golf hasta el que la variedad aguante sin ponerse leñosa, a menudo unos 5–8 cm. Para guardar, retuerce las hojas en vez de cortar la raíz.
+es tips | En un suelo muy ácido crece mal; le gusta un bancal casi neutro // Las plantas del aclareo se comen // Con calor se vuelven fibrosas, así que siembra hacia los extremos frescos
+es region | Primavera y otoño en huertos templados. En clima cálido, la estación fresca. El sur sigue esa estación fresca, no un mes del norte.
+es lore | Los almanaques la clasifican con las raíces y la menguante. Pesan más una siembra fresca y el espacio.
+fr name | Betteraves
+fr title | Quand semer les betteraves
+fr summary | Semez la betterave en place par temps frais. Chaque « graine » est une glomérule, donc vous éclaircirez. Les feuilles se mangent, et la racine est meilleure avant de devenir ligneuse.
+fr sow | Semez à environ 1 cm en sol travaillable dès le début du printemps et, si l’été n’est pas trop court, encore en plein été pour l’automne. Éclaircissez vers 5–8 cm. Gardez le lit humide jusqu’à la levée.
+fr transplant | Un jeune plant peut aller, mais le semis en place est l’usage. N’enterrez pas le collet.
+fr harvest | Arrachez depuis la taille d’une balle de golf jusqu’à celle que la variété tient sans devenir ligneuse, souvent vers 5–8 cm. Pour conserver, tordez les feuilles au lieu de couper dans la racine.
+fr tips | En sol très acide elle pousse mal ; elle aime un carré presque neutre // Les plants éclaircis se mangent // À la chaleur elle devient fibreuse, donc semez vers les bouts frais de la saison
+fr region | Printemps et automne au jardin tempéré. En climat chaud, la saison fraîche. L’hémisphère sud suit cette saison fraîche, pas un mois du nord.
+fr lore | Les almanachs la classent avec les racines et la lune décroissante. Un semis au frais et assez de place comptent plus.
+it name | Barbabietole
+it title | Quando seminare le barbabietole
+it summary | Semina la barbabietola direttamente con tempo fresco. Ogni «seme» è un glomerulo, quindi diraderai. Le foglie si mangiano, e la radice è migliore prima di diventare legnosa.
+it sow | Semina a circa 1 cm in terra lavorabile dall’inizio della primavera e, se l’estate non è troppo corta, di nuovo in piena estate per l’autunno. Dirada verso 5–8 cm. Tieni umido il letto fino alla nascita.
+it transplant | Una piantina giovane può andare, ma l’uso è la semina diretta. Non interrare il colletto.
+it harvest | Tira radici dalla misura di una pallina da golf fino a quella che la varietà regge senza diventare legnosa, spesso verso 5–8 cm. Per conservare, torci le foglie invece di tagliare nella radice.
+it tips | In un suolo molto acido cresce male; le piace un’aiuola quasi neutra // I diradamenti si mangiano // Col caldo diventa fibrosa, quindi semina verso i capi freschi della stagione
+it region | Primavera e autunno negli orti temperati. In clima caldo, la stagione fresca. Il sud segue quella stagione fresca, non un mese del nord.
+it lore | Gli almanacchi la classificano con le radici e la luna calante. Contano di più una semina al fresco e lo spazio.
+pt-br name | Beterrabas
+pt-br title | Quando semear beterrabas
+pt-br summary | Semeie a beterraba direto com tempo fresco. Cada «semente» é um glomérulo, então você vai desbastar. As folhas se comem, e a raiz é melhor antes de ficar lenhosa.
+pt-br sow | Semeie a cerca de 1 cm em solo trabalhável desde o começo da primavera e, se o verão não for curto demais, de novo no meio do verão para o outono. Desbaste para uns 5–8 cm. Mantenha o leito úmido até nascer.
+pt-br transplant | Uma muda jovem pode funcionar, mas o usual é a semeadura direta. Não enterre a coroa.
+pt-br harvest | Puxe raízes do tamanho de uma bola de golfe até o que a variedade aguenta sem ficar lenhosa, muitas vezes uns 5–8 cm. Para guardar, torça as folhas em vez de cortar a raiz.
+pt-br tips | Em solo muito ácido cresce mal; ela gosta de um canteiro quase neutro // Os desbastes se comem // No calor fica fibrosa, então semeie para as pontas frescas da estação
+pt-br region | Primavera e outono em hortas temperadas. Em clima quente, a estação fresca. O sul segue essa estação fresca, não um mês do norte.
+pt-br lore | Os almanaques a classificam com as raízes e a lua minguante. Uma semeadura fresca e espaço bastante pesam mais.
+ja name | ビーツ
+ja title | ビーツをいつまくか
+ja summary | ビーツは涼しい天気に直まきします。「種」は複数の実の塊なので、間引きます。葉は食べられ、根は木質化する前が良いです。
+ja sow | 耕せる土に、春先から深さおよそ1 cmでまきます。夏が短すぎなければ、秋に向けて盛夏にもう一度。およそ5〜8 cmに間引きます。発芽まで種床を湿らせます。
+ja transplant | 若い苗は使えますが、普通は直まきです。成長点は埋めません。
+ja harvest | ゴルフボール大から、品種が木質化しない大きさ、多くはおよそ5〜8 cmまで抜きます。保存するなら、根を切らずに葉をねじって外します。
+ja tips | 強酸性の土では育ちが悪い。中性に近い畝を好む // 間引き菜は食べられる // 暑さで筋っぽくなるので、季節の涼しい端にまく
+ja region | 温帯の畑では春と秋です。暑い気候では涼しい季節に。南半球はその涼しい季節に合わせ、北の月には合わせません。
+ja lore | 農事暦はビーツを根菜と欠けていく月に分類します。涼しい種まきと間隔の方が重要です。
+@@ radish | vegetable | wane | umn-radish,lore | watering
+en name | Radishes
+en title | When to sow radishes
+en summary | Radishes are a quick cool-season root, often ready in three to five weeks. Heat and a late harvest make them pithy and hot.
+en sow | Sow directly, shallowly, in workable soil, and sow a short row every week or two rather than one large sowing. Thin so the roots can swell. Keep them moist.
+en transplant | Do not transplant. They are too fast to be worth moving.
+en harvest | Pull them as soon as the shoulder shows a usable size. A radish left in a hot bed turns spongy.
+en tips | Shade and moisture matter more in summer than the calendar date // A second sowing beats trying to hold the first // They are a good row marker between slower seeds such as carrots, but they still need thinning
+en region | Early spring and autumn in temperate gardens. In hot climates, only the cool weeks. Southern-hemisphere gardeners use their cool season.
+en lore | Almanacs group radishes with roots and the waning moon. A cool, moist row matters more.
+ru name | Редис
+ru title | Когда сеять редис
+ru summary | Редис — быстрый корнеплод прохладного сезона, часто готов за три–пять недель. Жара и поздняя уборка делают его дряблым и острым.
+ru sow | Сейте сразу и неглубоко в рабочую почву, короткими бороздами каждую неделю или две, а не одним большим посевом. Проредите, чтобы корнеплоды налились. Держите влажным.
+ru transplant | Не пересаживайте. Он слишком быстрый, чтобы это имело смысл.
+ru harvest | Выдёргивайте, как только плечики достигнут съедобного размера. Редис, оставленный на жаркой грядке, становится ватным.
+ru tips | Летом тень и влага важнее даты в календаре // Второй посев лучше, чем попытка удержать первый // Им можно пометить ряд медленных семян, например моркови, но прореживать всё равно нужно
+ru region | В умеренном климате ранняя весна и осень. В жаре — только прохладные недели. Сады южного полушария используют свой прохладный сезон.
+ru lore | Альманахи относят редис к корнеплодам и к убывающей Луне. Важнее прохладный влажный ряд.
+de name | Radieschen
+de title | Wann Radieschen säen
+de summary | Radieschen sind eine schnelle Wurzel der kühlen Saison, oft in drei bis fünf Wochen fertig. Hitze und zu spätes Ernten machen sie schwammig und scharf.
+de sow | Direkt und flach in begehbaren Boden säen, lieber jede Woche oder zwei eine kurze Reihe als eine große Saat. Vereinzeln, damit die Knollen anschwellen. Feucht halten.
+de transplant | Nicht verpflanzen. Sie sind zu schnell, als dass es sich lohnte.
+de harvest | Ziehen, sobald die Schulter eine brauchbare Größe zeigt. Ein Radieschen, das in der Hitze stehen bleibt, wird wattig.
+de tips | Im Sommer wiegen Schatten und Feuchte mehr als das Kalenderdatum // Eine zweite Saat schlägt den Versuch, die erste zu halten // Sie markieren eine Reihe langsamer Samen wie Möhren, müssen aber trotzdem vereinzelt werden
+de region | Frühes Frühjahr und Herbst im gemäßigten Garten. In der Hitze nur die kühlen Wochen. Gärten der Südhalbkugel nutzen ihre kühle Saison.
+de lore | Almanache stellen Radieschen zu den Wurzeln und zum abnehmenden Mond. Eine kühle, feuchte Reihe wiegt mehr.
+es name | Rábanos
+es title | Cuándo sembrar rábanos
+es summary | El rábano es una raíz rápida de temporada fresca, a menudo lista en tres o cinco semanas. El calor y una cosecha tardía lo vuelven esponjoso y picante.
+es sow | Siembra directa y superficial en suelo trabajable, y un surco corto cada semana o dos en vez de una siembra grande. Aclara para que las raíces engorden. Mantenlos húmedos.
+es transplant | No trasplantes. Van tan rápido que no merece moverlos.
+es harvest | Sácalos en cuanto el hombro tenga un tamaño útil. Un rábano dejado en un bancal caliente se vuelve algodonoso.
+es tips | En verano la sombra y la humedad pesan más que la fecha // Una segunda siembra gana a intentar guardar la primera // Sirven para marcar un surco de semillas lentas, como la zanahoria, pero también hay que aclararlos
+es region | Inicio de primavera y otoño en huertos templados. En clima cálido, solo las semanas frescas. Los huertos del sur usan su estación fresca.
+es lore | Los almanaques los agrupan con las raíces y la menguante. Pesa más un surco fresco y húmedo.
+fr name | Radis
+fr title | Quand semer les radis
+fr summary | Le radis est une racine rapide de saison fraîche, souvent prête en trois à cinq semaines. La chaleur et une récolte tardive le rendent spongieux et piquant.
+fr sow | Semez en place, en surface, en sol travaillable, plutôt un rang court chaque semaine ou deux qu’un grand semis. Éclaircissez pour que les racines grossissent. Gardez-les humides.
+fr transplant | Ne repiquez pas. Ils sont trop rapides pour que le déplacement vaille la peine.
+fr harvest | Arrachez dès que le collet a une taille utile. Un radis laissé dans une planche chaude devient cotonneux.
+fr tips | En été, l’ombre et l’humidité pèsent plus que la date // Un second semis vaut mieux que de vouloir garder le premier // Ils marquent un rang de graines lentes, comme la carotte, mais il faut quand même les éclaircir
+fr region | Début de printemps et automne au jardin tempéré. En climat chaud, seulement les semaines fraîches. Les jardins du sud utilisent leur saison fraîche.
+fr lore | Les almanachs les rangent parmi les racines et la lune décroissante. Un rang frais et humide compte plus.
+it name | Ravanelli
+it title | Quando seminare i ravanelli
+it summary | Il ravanello è una radice rapida da stagione fresca, spesso pronta in tre–cinque settimane. Il caldo e una raccolta tardiva lo rendono spugnoso e piccante.
+it sow | Semina diretta e in superficie, in terra lavorabile, e una fila corta ogni settimana o due invece di una grande semina. Dirada perché le radici ingrossino. Tienili umidi.
+it transplant | Non trapiantare. Sono troppo veloci perché valga spostarli.
+it harvest | Tirali appena la spalla ha una misura utile. Un ravanello lasciato in un’aiuola calda diventa spugnoso.
+it tips | D’estate ombra e umidità pesano più della data // Una seconda semina batte il tentativo di tenere la prima // Segnano una fila di semi lenti, come la carota, ma vanno comunque diradati
+it region | Inizio primavera e autunno negli orti temperati. In clima caldo, solo le settimane fresche. Gli orti del sud usano la loro stagione fresca.
+it lore | Gli almanacchi li mettono tra le radici e la luna calante. Conta di più una fila fresca e umida.
+pt-br name | Rabanetes
+pt-br title | Quando semear rabanetes
+pt-br summary | O rabanete é uma raiz rápida de estação fresca, muitas vezes pronta em três a cinco semanas. O calor e uma colheita tardia o deixam esponjoso e ardido.
+pt-br sow | Semeie direto e raso, em solo trabalhável, e uma linha curta a cada semana ou duas em vez de uma semeadura grande. Desbaste para as raízes engrossarem. Mantenha úmido.
+pt-br transplant | Não transplante. É rápido demais para valer a mudança.
+pt-br harvest | Puxe assim que o ombro tiver um tamanho útil. Um rabanete deixado num canteiro quente fica esponjoso.
+pt-br tips | No verão, sombra e umidade pesam mais que a data // Uma segunda semeadura ganha de tentar segurar a primeira // Marcam uma linha de sementes lentas, como a cenoura, mas também precisam de desbaste
+pt-br region | Começo da primavera e outono em hortas temperadas. Em clima quente, só as semanas frescas. As hortas do sul usam a estação fresca delas.
+pt-br lore | Os almanaques os agrupam com as raízes e a lua minguante. Uma linha fresca e úmida pesa mais.
+ja name | ハツカダイコン
+ja title | ハツカダイコンをいつまくか
+ja summary | ハツカダイコンは涼しい季節の速い根菜で、三〜五週で採れることが多いです。暑さと取り遅れは、ス入りと辛さを招きます。
+ja sow | 耕せる土に浅く直まきし、一度にたくさんではなく、一〜二週ごとに短い列をまきます。根が太れるよう間引き、湿らせておきます。
+ja transplant | 移植しません。速すぎて、移す意味がありません。
+ja harvest | 肩が食べられる大きさになったらすぐに抜きます。暑い畝に置いたままではスが入ります。
+ja tips | 夏は暦の日付より、日陰と湿りが効く // 最初の列を無理に持たせるより、二度目をまく // ニンジンのような遅い種の目印にもなりますが、間引きは必要です
+ja region | 温帯の畑では早春と秋です。暑い気候では涼しい週だけ。南半球の畑は、そこの涼しい季節を使います。
+ja lore | 農事暦は根菜と欠けていく月に分類します。涼しく湿った列の方が重要です。
+@@ apple | fruit | wane | rhs-apple,feast,lore | pruning,harvest
+en name | Apple trees
+en title | When to plant an apple tree and pick the fruit
+en summary | Plant a bare-root apple while it is dormant and the soil is workable and free-draining. Most trees need a second variety nearby that flowers at the same time. Keep the graft union above the soil.
+en sow | Apples are not sown as a garden crop. Buy a named tree on a rootstock that suits your space. A seedling from a supermarket apple will not repeat that fruit.
+en transplant | Plant in the dormant season, spread the roots, and do not bury the graft. Water in, stake if the site is windy, and keep grass away from the trunk for the first years.
+en harvest | Cup an apple, lift and twist gently. Ripe fruit comes away with its stalk. Pick in several passes. Store only sound, unbruised apples, cool and slightly humid, and not next to potatoes.
+en tips | Chill requirement and a pollination partner matter more than the planting week // Summer pruning and winter pruning do different jobs; learn the tree before you cut // The Eastern Slavic Apple Feast blessed early apples on a fixed date. It is a cultural landmark, not the picking date of your cultivar
+en region | Match chill and disease resistance to your climate. Low-chill types exist for mild winters. Southern-hemisphere dormancy falls in the local winter, not in November. Fire blight is a local problem in some regions; ask a local adviser before choosing a variety.
+en lore | Almanacs often place the planting of trees on the waning moon, as root work, and fruit picking toward the waxing moon. Dormancy and ripeness decide.
+ru name | Яблоня
+ru title | Когда сажать яблоню и снимать яблоки
+ru summary | Саженец с открытыми корнями сажают в период покоя, в рабочую почву, которая отводит воду. Большинству деревьев нужен рядом второй сорт, цветущий в то же время. Место прививки оставляют над землёй.
+ru sow | Яблоню как огородную культуру не сеют. Берите именной саженец на подвое под ваш участок. Сеянец из магазинного яблока не повторит этот плод.
+ru transplant | Сажайте в покое, расправьте корни и не заглубляйте прививку. Полейте, на ветру подвяжите и первые годы не давайте траве подступать к стволу.
+ru harvest | Приподнимите яблоко на ладони и слегка поверните. Спелый плод отделяется с плодоножкой. Собирайте в несколько заходов. На хранение кладите только целые, без ушибов, в прохладу и лёгкую влажность, не рядом с картофелем.
+ru tips | Потребность в холоде и опылитель важнее недели посадки // Летняя и зимняя обрезка делают разную работу; сначала поймите дерево // Яблочный Спас благословлял ранние яблоки в календарный день. Это культурная веха, а не срок съёма вашего сорта
+ru region | Холод и устойчивость к болезням подбирайте под свой климат. Для мягких зим есть сорта с малой потребностью в холоде. Покой в южном полушарии приходится на тамошнюю зиму, а не на ноябрь. Бактериальный ожог в некоторых краях реален: сорт лучше сверить с местным советом.
+ru lore | Альманахи часто сажают деревья на убывающей Луне, как работу с корнями, а съём плодов относят к растущей. Решают покой и спелость.
+de name | Apfelbäume
+de title | Wann einen Apfelbaum pflanzen und Äpfel pflücken
+de summary | Einen wurzelnackten Apfel in der Winterruhe pflanzen, in begehbaren, durchlässigen Boden. Die meisten Bäume brauchen in der Nähe eine zweite Sorte, die zur selben Zeit blüht. Die Veredelung bleibt über der Erde.
+de sow | Äpfel sät man nicht als Gartenkultur. Kaufen Sie einen benannten Baum auf einer Unterlage, die zu Ihrem Platz passt. Ein Sämling aus einem Supermarktapfel wiederholt diese Frucht nicht.
+de transplant | In der Ruhe pflanzen, Wurzeln ausbreiten, die Veredelung nicht eingraben. Angießen, bei Wind anbinden und in den ersten Jahren Gras vom Stamm fernhalten.
+de harvest | Den Apfel in die Hand nehmen, heben und leicht drehen. Pflückreif löst er sich mit Stiel. In mehreren Durchgängen pflücken. Nur ganze, unverletzte Äpfel lagern, kühl und leicht feucht, nicht neben Kartoffeln.
+de tips | Kältebedarf und ein Befruchtersorte wiegen mehr als die Pflanzwoche // Sommer- und Winterschnitt tun Verschiedenes; verstehen Sie den Baum, bevor Sie schneiden // Das ostslawische Apfelfest segnete frühe Äpfel an einem festen Tag. Das ist ein kulturelles Datum, nicht der Pflücktermin Ihrer Sorte
+de region | Kältebedarf und Krankheitsresistenz zum Klima passen. Für milde Winter gibt es Sorten mit wenig Kältebedarf. Die Ruhe auf der Südhalbkugel fällt in den dortigen Winter, nicht in den November. Feuerbrand ist in manchen Regionen ein echtes Problem; die Sorte mit örtlicher Beratung abstimmen.
+de lore | Almanache legen das Pflanzen von Bäumen oft auf den abnehmenden Mond, als Wurzelarbeit, und das Pflücken auf den zunehmenden. Ruhe und Reife entscheiden.
+es name | Manzanos
+es title | Cuándo plantar un manzano y recoger las manzanas
+es summary | Planta un manzano a raíz desnuda en reposo, en suelo trabajable y que drene. La mayoría necesita cerca otra variedad que florezca a la vez. Deja el punto de injerto por encima del suelo.
+es sow | El manzano no se siembra como una hortaliza. Compra un árbol con nombre, sobre un patrón que quepa en tu sitio. Una semilla de una manzana de tienda no repetirá esa fruta.
+es transplant | Planta en el reposo, extiende las raíces y no entierres el injerto. Riega, entutora si hay viento y, los primeros años, aparta la hierba del tronco.
+es harvest | Sostén la manzana, levántala y gírala con suavidad. La fruta lista se suelta con el pedúnculo. Recoge en varias pasadas. Guarda solo piezas sanas, sin golpes, en fresco y algo de humedad, y no junto a las patatas.
+es tips | Las horas de frío y un polinizador pesan más que la semana de plantación // La poda de verano y la de invierno hacen trabajos distintos; entiende el árbol antes de cortar // La fiesta eslava de las manzanas bendecía las primeras en una fecha fija. Es un hito cultural, no el día de recolección de tu variedad
+es region | Ajusta el frío y la resistencia a enfermedades a tu clima. Hay variedades de poco frío para inviernos suaves. El reposo del sur cae en el invierno de allí, no en noviembre. El fuego bacteriano es un problema real en algunas regiones; contrasta la variedad con un asesor local.
+es lore | Los almanaques suelen plantar los árboles en menguante, como trabajo de raíz, y la recolección hacia la creciente. Deciden el reposo y la madurez.
+fr name | Pommiers
+fr title | Quand planter un pommier et cueillir les pommes
+fr summary | Plantez un pommier à racines nues pendant le repos, dans un sol travaillable et drainant. La plupart ont besoin d’une seconde variété proche, qui fleurit en même temps. Laissez le point de greffe au-dessus du sol.
+fr sow | Le pommier ne se sème pas comme un légume. Achetez un arbre nommé, sur un porte-greffe adapté à votre place. Un semis d’une pomme de magasin ne refera pas ce fruit.
+fr transplant | Plantez au repos, étalez les racines et n’enterrez pas la greffe. Arrosez, tuteurez si le site est venté, et pendant les premières années tenez l’herbe loin du tronc.
+fr harvest | Prenez la pomme dans la paume, soulevez et tournez doucement. Un fruit mûr se détache avec son pédoncule. Cueillez en plusieurs passages. Ne conservez que des fruits sains, sans meurtrissure, au frais et un peu humide, pas à côté des pommes de terre.
+fr tips | Le besoin de froid et un pollinisateur pèsent plus que la semaine de plantation // La taille d’été et celle d’hiver ne font pas le même travail ; comprenez l’arbre avant de couper // La fête slave des pommes bénissait les premières à une date fixe. C’est un repère culturel, pas la date de cueillette de votre variété
+fr region | Accordez le froid et la résistance aux maladies à votre climat. Il existe des variétés peu exigeantes en froid pour les hivers doux. Le repos du sud tombe dans l’hiver de là-bas, pas en novembre. Le feu bactérien est un vrai problème dans certaines régions ; vérifiez la variété avec un conseil local.
+fr lore | Les almanachs plantent souvent les arbres en lune décroissante, comme un travail de racines, et la cueillette vers la lune croissante. Le repos et la maturité décident.
+it name | Meli
+it title | Quando piantare un melo e cogliere le mele
+it summary | Pianta un melo a radice nuda nel riposo, in terra lavorabile e che dreni. La maggior parte ha bisogno di una seconda varietà vicina che fiorisca insieme. Lascia il punto d’innesto sopra il suolo.
+it sow | Il melo non si semina come un ortaggio. Compra un albero con nome, su un portinnesto adatto al tuo spazio. Un seme di una mela del supermercato non ripeterà quel frutto.
+it transplant | Pianta nel riposo, allarga le radici e non interrare l’innesto. Annaffia, tutora se c’è vento e, i primi anni, tieni l’erba lontana dal tronco.
+it harvest | Prendi la mela nel palmo, sollevala e girala piano. Il frutto pronto si stacca con il picciolo. Raccogli in più passate. Conserva solo frutti sani, senza ammaccature, al fresco e un po’ umidi, non accanto alle patate.
+it tips | Il fabbisogno di freddo e un impollinatore pesano più della settimana d’impianto // La potatura estiva e quella invernale fanno lavori diversi; capisci l’albero prima di tagliare // La festa slava delle mele benediceva le prime in una data fissa. È un segno culturale, non il giorno di raccolta della tua varietà
+it region | Accordi freddo e resistenza alle malattie al tuo clima. Esistono varietà da poco freddo per inverni miti. Il riposo del sud cade nell’inverno di là, non a novembre. Il colpo di fuoco è un problema reale in alcune regioni; verifica la varietà con un consiglio locale.
+it lore | Gli almanacchi piantano spesso gli alberi in luna calante, come lavoro di radici, e la raccolta verso la crescente. Decidono il riposo e la maturità.
+pt-br name | Macieiras
+pt-br title | Quando plantar uma macieira e colher as maçãs
+pt-br summary | Plante uma macieira de raiz nua no repouso, em solo trabalhável e que drene. A maioria precisa de uma segunda variedade perto, que floresça ao mesmo tempo. Deixe o ponto de enxerto acima do solo.
+pt-br sow | A macieira não se semeia como hortaliça. Compre uma árvore com nome, num porta-enxerto que caiba no seu espaço. Uma semente de maçã de mercado não repete essa fruta.
+pt-br transplant | Plante no repouso, espalhe as raízes e não enterre o enxerto. Regue, estaca se venta, e nos primeiros anos afaste a grama do tronco.
+pt-br harvest | Apoie a maçã na palma, levante e gire de leve. A fruta pronta solta com o cabinho. Colha em várias passadas. Guarde só frutas sãs, sem amassado, no fresco e com um pouco de umidade, e não junto das batatas.
+pt-br tips | A necessidade de frio e um polinizador pesam mais que a semana do plantio // A poda de verão e a de inverno fazem trabalhos diferentes; entenda a árvore antes de cortar // A festa eslava das maçãs abençoava as primeiras numa data fixa. É um marco cultural, não o dia de colheita da sua cultivar
+pt-br region | Ajuste frio e resistência a doenças ao seu clima. Há variedades de pouco frio para invernos amenos. O repouso do sul cai no inverno de lá, não em novembro. O fogo bacteriano é um problema real em algumas regiões; confira a variedade com um conselho local.
+pt-br lore | Os almanaques costumam plantar árvores na minguante, como trabalho de raiz, e a colheita rumo à crescente. O repouso e o ponto de colheita decidem.
+ja name | リンゴ
+ja title | リンゴの木をいつ植え、いつ採るか
+ja summary | 裸根のリンゴは休眠中に、耕せて水はけのよい土へ植えます。多くの木は、同じ頃に咲く別品種が近くに必要です。接ぎ木の位置は地面より上に残します。
+ja sow | リンゴは畑の野菜のようにはまきません。場所に合う台木の、名前のある木を買います。店のリンゴの種からは、その実は返りません。
+ja transplant | 休眠期に植え、根を広げ、接ぎ目は埋めません。水をやり、風の場所では支え、最初の数年は幹に草を寄せません。
+ja harvest | 実を掌に載せ、持ち上げて軽くひねります。採り頃の実は軸ごと離れます。数回に分けて採ります。保存するのは傷のない実だけで、涼しく少し湿った場所に置き、ジャガイモのそばには置きません。
+ja tips | 低温要求と受粉相手の方が、植える週より重要です // 夏の剪定と冬の剪定は仕事が違います。切る前に木を理解してください // 東スラヴのリンゴの祭りは、決まった日に初物を祝う文化の目印です。あなたの品種の収穫日ではありません
+ja region | 低温要求と病気への強さを気候に合わせます。穏やかな冬には低温要求の少ない品種があります。南半球の休眠は十一月ではなく、そこの冬です。火傷病が問題の地域があります。品種は現地の助言で確かめてください。
+ja lore | 農事暦は木の植え付けを、根の仕事として欠けていく月に置き、実の収穫は満ちていく月に寄せることが多いです。決めるのは休眠と熟し方です。

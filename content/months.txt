@@ -1,0 +1,397 @@
+# Seasonal jobs by hemisphere. Bullets split with //. Crop slugs must exist.
+@@ 1
+en north | Order seed and note what failed last year // Check stored apples, onions and squash and throw out anything rotten // Where winter is long, onion seed can start indoors near the end of the month
+en south | This is midsummer: keep picking beans, tomatoes and courgettes so they keep flowering // Water in the morning when the soil is dry below the surface // Mulch to slow evaporation
+en northCrops | onion
+en southCrops | tomato,bean,zucchini
+ru north | Закажите семена и запишите, что не удалось в прошлом году // Проверьте хранящиеся яблоки, лук и тыквы и уберите гниль // Где зима длинная, семена лука можно начать в помещении к концу месяца
+ru south | Это середина лета: собирайте фасоль, томаты и кабачки, чтобы они продолжали цвести // Поливайте утром, если почва сухая ниже поверхности // Мульчируйте, чтобы замедлить испарение
+ru northCrops | onion
+ru southCrops | tomato,bean,zucchini
+de north | Saatgut bestellen und notieren, was im Vorjahr scheiterte // Gelagerte Äpfel, Zwiebeln und Kürbis prüfen und Faules entfernen // Wo der Winter lang ist, Zwiebelsaat gegen Monatsende im Haus beginnen
+de south | Hochsommer: Bohnen, Tomaten und Zucchini weiter pflücken, damit sie blühen // Morgens gießen, wenn der Boden unter der Oberfläche trocken ist // Mulchen, um Verdunstung zu bremsen
+de northCrops | onion
+de southCrops | tomato,bean,zucchini
+es north | Pide semilla y anota lo que falló el año pasado // Revisa manzanas, cebollas y calabazas guardadas y tira lo podrido // Donde el invierno es largo, la semilla de cebolla puede empezar dentro hacia fin de mes
+es south | Es pleno verano: sigue cogiendo judías, tomates y calabacines para que sigan floreciendo // Riega por la mañana si el suelo está seco bajo la superficie // Acolcha para frenar la evaporación
+es northCrops | onion
+es southCrops | tomato,bean,zucchini
+fr north | Commandez la graine et notez ce qui a échoué l’an passé // Vérifiez pommes, oignons et courges entreposés et jetez le pourri // Là où l’hiver est long, le semis d’oignon peut commencer à l’abri vers la fin du mois
+fr south | C’est le plein été : continuez de cueillir haricots, tomates et courgettes pour qu’ils fleurissent // Arrosez le matin si le sol est sec sous la surface // Paillez pour ralentir l’évaporation
+fr northCrops | onion
+fr southCrops | tomato,bean,zucchini
+it north | Ordina il seme e annota che cosa è fallito l’anno scorso // Controlla mele, cipolle e zucche in conserva e butta il marcio // Dove l’inverno è lungo, il seme di cipolla può iniziare al riparo verso fine mese
+it south | È piena estate: continua a cogliere fagioli, pomodori e zucchine perché fioriscano // Annaffia al mattino se il suolo è asciutto sotto la superficie // Pacciama per frenare l’evaporazione
+it northCrops | onion
+it southCrops | tomato,bean,zucchini
+pt-br north | Encomende semente e anote o que falhou no ano passado // Confira maçãs, cebolas e abóboras guardadas e jogue o podre // Onde o inverno é longo, a semente de cebola pode começar sob abrigo perto do fim do mês
+pt-br south | É pleno verão: continue colhendo feijão, tomate e abobrinha para que sigam florindo // Regue de manhã se o solo estiver seco abaixo da superfície // Cubra o solo para frear a evaporação
+pt-br northCrops | onion
+pt-br southCrops | tomato,bean,zucchini
+ja north | 種を注文し、昨年失敗したことをメモする // 貯蔵中のリンゴ、タマネギ、カボチャを見て、腐ったものを除く // 冬が長い土地では、月末にタマネギの種を室内で始められる
+ja south | 真夏です。インゲン、トマト、ズッキーニを採り続け、花を保つ // 地表の下まで乾いていたら朝に水をやる // 蒸発を遅らせるためマルチする
+ja northCrops | onion
+ja southCrops | tomato,bean,zucchini
+@@ 2
+en north | Start peppers and eggplant indoors if the last frost is still 8–10 weeks away // Sow peas when the soil can be worked and is not a puddle // Set seed potatoes to chit in a bright, frost-free place
+en south | Late summer: sow carrots and lettuce for autumn where you can shade the row // Plant garlic if your autumn window is opening and the soil is workable // Cure onions whose tops have fallen
+en northCrops | pepper,eggplant,pea
+en southCrops | garlic,carrot,lettuce
+ru north | Начните перец и баклажан в помещении, если до заморозка ещё 8–10 недель // Сейте горох, когда почва поддаётся обработке и не стоит лужа // Семенной картофель проращивайте в светлом безморозном месте
+ru south | Конец лета: сейте морковь и салат к осени там, где можете притенить ряд // Сажайте чеснок, если осеннее окно открывается и почва рабочая // Просушите лук, у которого полегло перо
+ru northCrops | pepper,eggplant,pea
+ru southCrops | garlic,carrot,lettuce
+de north | Paprika und Aubergine im Haus beginnen, wenn der letzte Frost noch 8–10 Wochen entfernt ist // Erbsen säen, sobald der Boden begehbar und keine Pfütze ist // Pflanzkartoffeln hell und frostfrei vorkeimen
+de south | Spätsommer: Möhren und Salat für den Herbst säen, wo Sie die Reihe schattieren können // Knoblauch stecken, wenn das Herbstfenster offen und der Boden begehbar ist // Zwiebeln dörren, deren Laub gefallen ist
+de northCrops | pepper,eggplant,pea
+de southCrops | garlic,carrot,lettuce
+es north | Empieza pimientos y berenjenas dentro si la última helada aún dista 8–10 semanas // Siembra guisantes cuando la tierra se trabaje y no haya charco // Pon a brotar la patata de siembra en un sitio luminoso y sin helada
+es south | Finales de verano: siembra zanahorias y lechugas para el otoño donde puedas sombrear el surco // Planta ajos si se abre tu ventana de otoño y el suelo se trabaja // Cura las cebollas cuyo tallo ya se tumbó
+es northCrops | pepper,eggplant,pea
+es southCrops | garlic,carrot,lettuce
+fr north | Démarrez poivrons et aubergines à l’abri si la dernière gelée est encore à 8–10 semaines // Semez les pois dès que la terre se travaille et n’est pas une flaque // Faites germer les plants de pomme de terre au clair et hors gel
+fr south | Fin d’été : semez carottes et laitues pour l’automne là où vous pouvez ombrer le rang // Plantez l’ail si la fenêtre d’automne s’ouvre et que le sol se travaille // Faites sécher les oignons dont les fanes sont tombées
+fr northCrops | pepper,eggplant,pea
+fr southCrops | garlic,carrot,lettuce
+it north | Avvia peperoni e melanzane al riparo se l’ultima gelata è ancora a 8–10 settimane // Semina i piselli quando la terra si lavora e non è una pozza // Fai pregermogliare le patate da seme al chiaro e al riparo dal gelo
+it south | Fine estate: semina carote e lattughe per l’autunno dove puoi ombreggiare la fila // Pianta l’aglio se la finestra d’autunno si apre e il suolo si lavora // Fai asciugare le cipolle le cui foglie sono cadute
+it northCrops | pepper,eggplant,pea
+it southCrops | garlic,carrot,lettuce
+pt-br north | Comece pimentão e berinjela sob abrigo se a última geada ainda está a 8–10 semanas // Semeie ervilhas quando der para trabalhar a terra e não houver poça // Deixe a batata-semente brotar num lugar claro e sem geada
+pt-br south | Fim de verão: semeie cenoura e alface para o outono onde puder sombrear a linha // Plante alho se a janela de outono estiver abrindo e o solo se trabalhar // Cure as cebolas cujas folhas já tombaram
+pt-br northCrops | pepper,eggplant,pea
+pt-br southCrops | garlic,carrot,lettuce
+ja north | 終霜までまだ8〜10週なら、ピーマンとナスを室内で始める // 土が耕せ、水たまりでなければエンドウをまく // 種いもは霜の当たらない明るい場所で芽を出させる
+ja south | 晩夏。列を遮光できるなら、秋に向けてニンジンとレタスをまく // 秋の窓が開き、土が耕せるならニンニクを植える // 葉が倒れたタマネギを乾かす
+ja northCrops | pepper,eggplant,pea
+ja southCrops | garlic,carrot,lettuce
+@@ 3
+en north | Start tomatoes indoors about 6–8 weeks before the last frost // Sow peas, spinach and radish outdoors when the soil is workable // Do not set tomatoes or basil outside yet
+en south | Early autumn: plant garlic and short-day onions // Transplant cabbage and broccoli for the cool season // Sow carrots and beetroot
+en northCrops | tomato,pea,spinach,radish
+en southCrops | garlic,cabbage,broccoli,carrot
+ru north | Начните томаты в помещении примерно за 6–8 недель до последнего заморозка // Сейте горох, шпинат и редис в грунт, когда почва рабочая // Томаты и базилик на улицу пока не выносите
+ru south | Начало осени: сажайте чеснок и короткодневный лук // Высаживайте капусту и брокколи к прохладному сезону // Сейте морковь и свёклу
+ru northCrops | tomato,pea,spinach,radish
+ru southCrops | garlic,cabbage,broccoli,carrot
+de north | Tomaten etwa 6–8 Wochen vor dem letzten Frost im Haus beginnen // Erbsen, Spinat und Radieschen säen, sobald der Boden begehbar ist // Tomaten und Basilikum noch nicht ins Freie
+de south | Frühherbst: Knoblauch und Kurztagzwiebeln stecken // Kohl und Brokkoli für die kühle Saison pflanzen // Möhren und Rote Bete säen
+de northCrops | tomato,pea,spinach,radish
+de southCrops | garlic,cabbage,broccoli,carrot
+es north | Empieza tomates dentro unas 6–8 semanas antes de la última helada // Siembra guisantes, espinacas y rábanos fuera cuando el suelo se trabaje // Todavía no saques tomates ni albahaca
+es south | Principios de otoño: planta ajos y cebollas de día corto // Trasplanta coles y brócoli para la estación fresca // Siembra zanahorias y remolachas
+es northCrops | tomato,pea,spinach,radish
+es southCrops | garlic,cabbage,broccoli,carrot
+fr north | Démarrez les tomates à l’abri environ 6 à 8 semaines avant la dernière gelée // Semez pois, épinards et radis dehors dès que le sol se travaille // Ne sortez pas encore tomates ni basilic
+fr south | Début d’automne : plantez l’ail et les oignons de jour court // Repiquez choux et brocolis pour la saison fraîche // Semez carottes et betteraves
+fr northCrops | tomato,pea,spinach,radish
+fr southCrops | garlic,cabbage,broccoli,carrot
+it north | Avvia i pomodori al riparo circa 6–8 settimane prima dell’ultima gelata // Semina piselli, spinaci e ravanelli fuori quando il suolo si lavora // Non portare ancora fuori pomodori né basilico
+it south | Inizio autunno: pianta aglio e cipolle a giorno corto // Trapianta cavoli e broccoli per la stagione fresca // Semina carote e barbabietole
+it northCrops | tomato,pea,spinach,radish
+it southCrops | garlic,cabbage,broccoli,carrot
+pt-br north | Comece tomates sob abrigo cerca de 6–8 semanas antes da última geada // Semeie ervilha, espinafre e rabanete fora quando o solo se trabalhar // Ainda não leve tomate nem manjericão para fora
+pt-br south | Começo do outono: plante alho e cebolas de dia curto // Transplante repolho e brócolis para a estação fresca // Semeie cenoura e beterraba
+pt-br northCrops | tomato,pea,spinach,radish
+pt-br southCrops | garlic,cabbage,broccoli,carrot
+ja north | 終霜のおよそ6〜8週前にトマトを室内で始める // 土が耕せるならエンドウ、ホウレンソウ、ハツカダイコンを外にまく // トマトとバジルはまだ外に出さない
+ja south | 初秋。ニンニクと短日タマネギを植える // 涼しい季節に向けてキャベツとブロッコリーを植える // ニンジンとビーツをまく
+ja northCrops | tomato,pea,spinach,radish
+ja southCrops | garlic,cabbage,broccoli,carrot
+@@ 4
+en north | Harden brassicas and lettuce and plant them out when hard frost is past // Sow carrots and beetroot in succession // Keep tomatoes indoors until nights stay above about 10 °C
+en south | Plant garlic if you have not, and strawberries while the soil is still warm // Sow carrots and beetroot // Ease watering on summer crops that are finishing
+en northCrops | lettuce,carrot,beet,cabbage
+en southCrops | garlic,strawberry,carrot
+ru north | Закалите капустные и салат и высадите, когда сильные заморозки прошли // Сейте морковь и свёклу повторно // Томаты держите в помещении, пока ночи не станут теплее примерно 10 °C
+ru south | Посадите чеснок, если ещё не сажали, и землянику, пока почва тёплая // Сейте морковь и свёклу // Сократите полив летних культур, которые заканчиваются
+ru northCrops | lettuce,carrot,beet,cabbage
+ru southCrops | garlic,strawberry,carrot
+de north | Kohlgewächse und Salat abhärten und auspflanzen, wenn harter Frost vorbei ist // Möhren und Rote Bete in Sätzen säen // Tomaten im Haus lassen, bis die Nächte über etwa 10 °C bleiben
+de south | Knoblauch stecken, falls noch nicht geschehen, und Erdbeeren, solange der Boden warm ist // Möhren und Rote Bete säen // Gießen bei ausklingenden Sommerkulturen zurücknehmen
+de northCrops | lettuce,carrot,beet,cabbage
+de southCrops | garlic,strawberry,carrot
+es north | Aclimata coles y lechugas y plántalas cuando pase la helada fuerte // Siembra zanahorias y remolachas en tandas // Deja los tomates dentro hasta que las noches se queden sobre unos 10 °C
+es south | Planta ajos si no lo hiciste, y fresas mientras el suelo siga templado // Siembra zanahorias y remolachas // Afloja el riego de los cultivos de verano que terminan
+es northCrops | lettuce,carrot,beet,cabbage
+es southCrops | garlic,strawberry,carrot
+fr north | Endurcissez choux et laitues et plantez-les quand le gel dur est passé // Semez carottes et betteraves en décalé // Gardez les tomates à l’abri tant que les nuits ne restent pas au-dessus d’environ 10 °C
+fr south | Plantez l’ail si ce n’est pas fait, et les fraisiers tant que le sol est chaud // Semez carottes et betteraves // Réduisez l’arrosage des cultures d’été qui finissent
+fr northCrops | lettuce,carrot,beet,cabbage
+fr southCrops | garlic,strawberry,carrot
+it north | Abitua cavoli e lattughe e mettili a dimora quando il gelo duro è passato // Semina carote e barbabietole a più riprese // Tieni i pomodori al riparo finché le notti non restano sopra i 10 °C circa
+it south | Pianta l’aglio se non l’hai fatto, e le fragole finché il suolo è caldo // Semina carote e barbabietole // Riduci l’acqua sulle colture estive che finiscono
+it northCrops | lettuce,carrot,beet,cabbage
+it southCrops | garlic,strawberry,carrot
+pt-br north | Acostume repolhos e alfaces e plante quando a geada forte passar // Semeie cenoura e beterraba em levas // Deixe os tomates sob abrigo até as noites ficarem acima de uns 10 °C
+pt-br south | Plante alho se ainda não plantou, e morangos enquanto o solo estiver quente // Semeie cenoura e beterraba // Afrouxe a rega das culturas de verão que estão acabando
+pt-br northCrops | lettuce,carrot,beet,cabbage
+pt-br southCrops | garlic,strawberry,carrot
+ja north | アブラナとレタスを慣らし、強い霜が過ぎたら植える // ニンジンとビーツをずらしてまく // 夜がおよそ10 °Cを下回らなくなるまで、トマトは室内に置く
+ja south | まだならニンニクを植え、土が暖かいうちにイチゴを植える // ニンジンとビーツをまく // 終わりかけの夏作物の水やりを控える
+ja northCrops | lettuce,carrot,beet,cabbage
+ja southCrops | garlic,strawberry,carrot
+@@ 5
+en north | After frost, plant tomatoes, then basil, peppers and courgettes once nights are warm // Direct-sow beans when the soil is about 15 °C // Hill potato stems as they grow
+en south | Late autumn: sow peas, and plant garlic in mild districts if that window is still open // Do not expect to plant bare-root apples until winter dormancy // In the subtropics, follow the rains rather than this frost list
+en northCrops | tomato,bean,basil,potato
+en southCrops | pea,garlic,apple
+ru north | После заморозков высадите томаты, а базилик, перец и кабачки — когда ночи станут тёплыми // Сейте фасоль, когда почва около 15 °C // Окучивайте стебли картофеля по мере роста
+ru south | Поздняя осень: сейте горох и в мягких краях сажайте чеснок, если окно ещё открыто // Не ждите посадки яблонь с открытыми корнями до зимнего покоя // В субтропиках ориентир — дожди, а не этот список заморозков
+ru northCrops | tomato,bean,basil,potato
+ru southCrops | pea,garlic,apple
+de north | Nach dem Frost Tomaten pflanzen, Basilikum, Paprika und Zucchini erst bei warmen Nächten // Bohnen direkt säen, wenn der Boden etwa 15 °C hat // Kartoffelstängel im Wachstum anhäufeln
+de south | Spätherbst: Erbsen säen und in milden Lagen Knoblauch stecken, wenn das Fenster noch offen ist // Wurzelnackte Äpfel erst in der Winterruhe erwarten // In den Subtropen den Regen folgen, nicht dieser Frostliste
+de northCrops | tomato,bean,basil,potato
+de southCrops | pea,garlic,apple
+es north | Tras la helada, planta tomates; albahaca, pimientos y calabacines cuando las noches sean cálidas // Siembra judías cuando el suelo ronde los 15 °C // Aporca los tallos de patata según crecen
+es south | Finales de otoño: siembra guisantes y, en zonas suaves, planta ajos si la ventana sigue abierta // No esperes plantar manzanos a raíz desnuda hasta el reposo de invierno // En el subtrópico, sigue las lluvias y no esta lista de heladas
+es northCrops | tomato,bean,basil,potato
+es southCrops | pea,garlic,apple
+fr north | Après le gel, plantez les tomates ; basilic, poivrons et courgettes quand les nuits sont douces // Semez les haricots quand le sol est vers 15 °C // Buttez les tiges de pomme de terre en cours de croissance
+fr south | Fin d’automne : semez les pois et, en climat doux, plantez l’ail si la fenêtre est encore ouverte // N’attendez pas de planter des pommiers à racines nues avant le repos d’hiver // Sous les tropiques humides, suivez les pluies, pas cette liste de gelées
+fr northCrops | tomato,bean,basil,potato
+fr southCrops | pea,garlic,apple
+it north | Dopo il gelo, pianta i pomodori; basilico, peperoni e zucchine quando le notti sono calde // Semina i fagioli quando il suolo è circa 15 °C // Rincalza i fusti delle patate mentre crescono
+it south | Fine autunno: semina i piselli e, in zone miti, pianta l’aglio se la finestra è ancora aperta // Non aspettarti di piantare meli a radice nuda prima del riposo invernale // Nel subtropico, segui le piogge e non questo elenco di gelate
+it northCrops | tomato,bean,basil,potato
+it southCrops | pea,garlic,apple
+pt-br north | Depois da geada, plante tomates; manjericão, pimentão e abobrinha quando as noites estiverem mornas // Semeie feijão quando o solo estiver perto de 15 °C // Amontoe os caules da batata conforme crescem
+pt-br south | Fim de outono: semeie ervilhas e, em zonas amenas, plante alho se a janela ainda estiver aberta // Não espere plantar macieiras de raiz nua antes do repouso de inverno // No subtrópico, siga as chuvas e não esta lista de geadas
+pt-br northCrops | tomato,bean,basil,potato
+pt-br southCrops | pea,garlic,apple
+ja north | 霜のあとトマトを植える。バジル、ピーマン、ズッキーニは夜が暖かくなってから // 地温がおよそ15 °Cならインゲンを直まき // ジャガイモの茎は伸びるにつれて土寄せする
+ja south | 晩秋。エンドウをまき、穏やかな土地で窓がまだ開いていればニンニクを植える // 裸根のリンゴは冬の休眠まで待った方がよい // 亜熱帯では、この霜の一覧ではなく雨季に合わせる
+ja northCrops | tomato,bean,basil,potato
+ja southCrops | pea,garlic,apple
+@@ 6
+en north | Sow another round of beans or courgettes // Tie in tomatoes and water the soil, not the leaves, where blight is common // Cut hardneck garlic scapes when they curl if you want larger bulbs
+en south | Early winter in much of the south: plant bare-root apples, pears and plums if they are dormant // Sow peas // In cold districts, cover tender crops before the first frost
+en northCrops | bean,zucchini,garlic
+en southCrops | apple,pear,plum,pea
+ru north | Посейте ещё фасоль или кабачки // Подвяжите томаты и, где обычен фитофтороз, поливайте почву, а не листья // Срезайте стрелки твёрдостебельного чеснока, когда они завьются, если хотите более крупные головки
+ru south | Начало зимы на большей части юга: сажайте яблони, груши и сливы с открытыми корнями, если они в покое // Сейте горох // В холодных районах укройте нежные культуры до первого заморозка
+ru northCrops | bean,zucchini,garlic
+ru southCrops | apple,pear,plum,pea
+de north | Eine weitere Runde Bohnen oder Zucchini säen // Tomaten aufbinden und, wo Krautfäule häufig ist, den Boden gießen, nicht das Laub // Blütentriebe des Harthals-Knoblauchs schneiden, wenn sie sich kringeln, für größere Knollen
+de south | Frühwinter in weiten Teilen des Südens: wurzelnackte Äpfel, Birnen und Pflaumen pflanzen, wenn sie ruhen // Erbsen säen // In kalten Lagen zarte Kulturen vor dem ersten Frost decken
+de northCrops | bean,zucchini,garlic
+de southCrops | apple,pear,plum,pea
+es north | Siembra otra tanda de judías o calabacines // Entutora los tomates y, donde el mildiu es habitual, riega el suelo y no las hojas // Corta los escapos del ajo duro cuando se ricen, si quieres cabezas mayores
+es south | Principios de invierno en gran parte del sur: planta manzanos, perales y ciruelos a raíz desnuda si están en reposo // Siembra guisantes // En zonas frías, cubre los cultivos tiernos antes de la primera helada
+es northCrops | bean,zucchini,garlic
+es southCrops | apple,pear,plum,pea
+fr north | Semez une autre série de haricots ou de courgettes // Tuteurez les tomates et, là où le mildiou est courant, arrosez le sol et non le feuillage // Coupez les hampes de l’ail dur quand elles frisent, si vous voulez de plus grosses têtes
+fr south | Début d’hiver dans une grande partie du sud : plantez pommiers, poiriers et pruniers à racines nues s’ils sont en repos // Semez les pois // En zone froide, couvrez les cultures tendres avant la première gelée
+fr northCrops | bean,zucchini,garlic
+fr southCrops | apple,pear,plum,pea
+it north | Semina un altro giro di fagioli o zucchine // Lega i pomodori e, dove la peronospora è comune, bagna il terreno e non le foglie // Taglia gli scapi dell’aglio duro quando si arricciano, se vuoi bulbi più grossi
+it south | Inizio inverno in gran parte del sud: pianta meli, peri e susini a radice nuda se sono in riposo // Semina i piselli // Nelle zone fredde, copri le colture tenere prima della prima gelata
+it northCrops | bean,zucchini,garlic
+it southCrops | apple,pear,plum,pea
+pt-br north | Semeie outra leva de feijão ou abobrinha // Amarre os tomates e, onde a requeima é comum, regue o solo e não as folhas // Corte os escapos do alho duro quando enrolarem, se quiser cabeças maiores
+pt-br south | Começo do inverno em boa parte do sul: plante macieiras, pereiras e ameixeiras de raiz nua se estiverem em repouso // Semeie ervilhas // Em zonas frias, cubra as culturas tenras antes da primeira geada
+pt-br northCrops | bean,zucchini,garlic
+pt-br southCrops | apple,pear,plum,pea
+ja north | インゲンかズッキーニをもう一度まく // トマトを誘引し、疫病が出やすい土地では葉ではなく土に水をやる // 大きな球が欲しい硬茎ニンニクは、花茎が巻いたら切る
+ja south | 南の多くの土地では初冬。休眠していれば裸根のリンゴ、ナシ、スモモを植える // エンドウをまく // 寒い地方では、最初の霜の前に弱い作物を覆う
+ja northCrops | bean,zucchini,garlic
+ja southCrops | apple,pear,plum,pea
+@@ 7
+en north | Keep picking beans, courgettes and tomatoes // Sow autumn lettuce and radish where you can shade them // Water established plants deeply rather than sprinkling every day
+en south | Midwinter: prune apples and pears on a dry day while they are fully dormant // Plant garlic where winter planting is the local custom // Order seed for the spring that is coming
+en northCrops | bean,lettuce,radish
+en southCrops | apple,garlic,pear
+ru north | Продолжайте собирать фасоль, кабачки и томаты // Сейте осенний салат и редис там, где можете притенить // Укоренившиеся растения поливайте глубоко, а не брызгайте каждый день
+ru south | Середина зимы: обрезайте яблони и груши в сухой день, пока они полностью спят // Сажайте чеснок там, где зимняя посадка — местный обычай // Закажите семена к наступающей весне
+ru northCrops | bean,lettuce,radish
+ru southCrops | apple,garlic,pear
+de north | Bohnen, Zucchini und Tomaten weiter pflücken // Herbstsalat und Radieschen säen, wo Sie schattieren können // Eingewachsene Pflanzen tief gießen statt täglich zu sprenkeln
+de south | Hochwinter: Äpfel und Birnen an einem trockenen Tag schneiden, solange sie voll ruhen // Knoblauch stecken, wo Winterpflanzung ortsüblich ist // Saatgut für den kommenden Frühling bestellen
+de northCrops | bean,lettuce,radish
+de southCrops | apple,garlic,pear
+es north | Sigue cogiendo judías, calabacines y tomates // Siembra lechugas y rábanos de otoño donde puedas sombrear // Riega hondo las plantas establecidas, no un riego superficial cada día
+es south | Pleno invierno: poda manzanos y perales en un día seco, en pleno reposo // Planta ajos donde la plantación de invierno sea la costumbre local // Pide semilla para la primavera que viene
+es northCrops | bean,lettuce,radish
+es southCrops | apple,garlic,pear
+fr north | Continuez de cueillir haricots, courgettes et tomates // Semez laitues et radis d’automne là où vous pouvez ombrer // Arrosez en profondeur les plantes installées, pas une aspersion chaque jour
+fr south | Plein hiver : taillez pommiers et poiriers un jour sec, en plein repos // Plantez l’ail là où la plantation d’hiver est l’usage local // Commandez la graine pour le printemps qui vient
+fr northCrops | bean,lettuce,radish
+fr southCrops | apple,garlic,pear
+it north | Continua a cogliere fagioli, zucchine e pomodori // Semina lattughe e ravanelli d’autunno dove puoi ombreggiare // Annaffia in profondità le piante assestate, non una spruzzata ogni giorno
+it south | Pieno inverno: pota meli e peri in un giorno asciutto, in pieno riposo // Pianta l’aglio dove l’impianto invernale è l’uso locale // Ordina il seme per la primavera che arriva
+it northCrops | bean,lettuce,radish
+it southCrops | apple,garlic,pear
+pt-br north | Continue colhendo feijão, abobrinha e tomate // Semeie alface e rabanete de outono onde puder sombrear // Regue fundo as plantas estabelecidas, não um borrifo todo dia
+pt-br south | Meio do inverno: pode macieiras e pereiras num dia seco, em pleno repouso // Plante alho onde o plantio de inverno for o costume local // Encomende semente para a primavera que vem
+pt-br northCrops | bean,lettuce,radish
+pt-br southCrops | apple,garlic,pear
+ja north | インゲン、ズッキーニ、トマトを採り続ける // 遮光できる場所に秋のレタスとハツカダイコンをまく // 根づいた株は、毎日の浅い水やりではなく、深く水をやる
+ja south | 真冬。完全に休眠した乾いた日に、リンゴとナシを剪定する // 冬植えが土地の習慣ならニンニクを植える // 来る春の種を注文する
+ja northCrops | bean,lettuce,radish
+ja southCrops | apple,garlic,pear
+@@ 8
+en north | Sow spinach and lettuce for autumn // Lift onions when the tops fall and cure them somewhere airy // Remove badly blighted tomato leaves and do not compost them if blight is the cause
+en south | Late winter: start tomatoes and peppers indoors in cool southern climates // Finish winter pruning of apples and pears // Sow peas as the soil begins to warm
+en northCrops | spinach,lettuce,onion
+en southCrops | tomato,pepper,pea
+ru north | Сейте шпинат и салат к осени // Уберите лук, когда полегло перо, и просушите его на воздухе // Снимите сильно поражённые фитофторой листья томата и не кладите их в компост, если причина — фитофтора
+ru south | Конец зимы: в прохладном южном климате начните томаты и перец в помещении // Закончите зимнюю обрезку яблонь и груш // Сейте горох, когда почва начинает теплеть
+ru northCrops | spinach,lettuce,onion
+ru southCrops | tomato,pepper,pea
+de north | Spinat und Salat für den Herbst säen // Zwiebeln roden, wenn das Laub fällt, und luftig dörren // Stark von Krautfäule befallene Tomatenblätter entfernen und nicht kompostieren, wenn Krautfäule die Ursache ist
+de south | Spätwinter: in kühlen südlichen Klimaten Tomaten und Paprika im Haus beginnen // Winterschnitt an Äpfeln und Birnen abschließen // Erbsen säen, wenn der Boden zu warmen beginnt
+de northCrops | spinach,lettuce,onion
+de southCrops | tomato,pepper,pea
+es north | Siembra espinacas y lechugas para el otoño // Arranca las cebollas cuando el tallo se tumbe y cúralas al aire // Quita las hojas de tomate muy afectadas por mildiu y no las compostes si esa es la causa
+es south | Finales de invierno: en climas frescos del sur, empieza tomates y pimientos dentro // Termina la poda de invierno de manzanos y perales // Siembra guisantes cuando el suelo empiece a templar
+es northCrops | spinach,lettuce,onion
+es southCrops | tomato,pepper,pea
+fr north | Semez épinards et laitues pour l’automne // Arrachez les oignons quand les fanes tombent et faites-les sécher à l’air // Ôtez les feuilles de tomate très atteintes de mildiou et ne les compostez pas si c’est la cause
+fr south | Fin d’hiver : en climat frais du sud, démarrez tomates et poivrons à l’abri // Finissez la taille d’hiver des pommiers et poiriers // Semez les pois quand le sol commence à tiédir
+fr northCrops | spinach,lettuce,onion
+fr southCrops | tomato,pepper,pea
+it north | Semina spinaci e lattughe per l’autunno // Raccogli le cipolle quando le foglie si adagiano e falle asciugare all’aria // Togli le foglie di pomodoro molto colpite dalla peronospora e non compostarle se quella è la causa
+it south | Fine inverno: nei climi freschi del sud, avvia pomodori e peperoni al riparo // Finisci la potatura invernale di meli e peri // Semina i piselli quando il suolo comincia a intiepidire
+it northCrops | spinach,lettuce,onion
+it southCrops | tomato,pepper,pea
+pt-br north | Semeie espinafre e alface para o outono // Arranque as cebolas quando as folhas tombarem e cure ao ar // Tire folhas de tomate muito tomadas pela requeima e não composte se essa for a causa
+pt-br south | Fim de inverno: em climas frescos do sul, comece tomate e pimentão sob abrigo // Termine a poda de inverno de macieiras e pereiras // Semeie ervilhas quando o solo começar a amornar
+pt-br northCrops | spinach,lettuce,onion
+pt-br southCrops | tomato,pepper,pea
+ja north | 秋に向けてホウレンソウとレタスをまく // 葉が倒れたタマネギを掘り、風通しで乾かす // 疫病でひどく傷んだトマトの葉は除き、原因が疫病なら堆肥にしない
+ja south | 晩冬。涼しい南の気候ではトマトとピーマンを室内で始める // リンゴとナシの冬の剪定を終える // 土が温まり始めたらエンドウをまく
+ja northCrops | spinach,lettuce,onion
+ja southCrops | tomato,pepper,pea
+@@ 9
+en north | Plant garlic in cold climates while the soil can still be worked // Dig storage potatoes after the tops die and the skins set // Pick each apple variety by the twist test, not all on one day
+en south | Spring: plant tomatoes after frost, sow beans and plant potatoes // Sow carrots and lettuce // Plant basil only after frost
+en northCrops | garlic,potato,apple
+en southCrops | tomato,bean,potato,basil
+ru north | В холодном климате сажайте чеснок, пока почва ещё поддаётся обработке // Копайте картофель на хранение после отмирания ботвы и опробковения кожуры // Каждую яблоню снимайте по тесту с поворотом, не все в один день
+ru south | Весна: высадите томаты после заморозков, посейте фасоль и посадите картофель // Сейте морковь и салат // Базилик — только после заморозков
+ru northCrops | garlic,potato,apple
+ru southCrops | tomato,bean,potato,basil
+de north | In kaltem Klima Knoblauch stecken, solange der Boden noch offen ist // Lagerkartoffeln roden, wenn das Kraut abgestorben ist und die Schale hält // Jede Apfelsorte nach der Drehprobe pflücken, nicht alle an einem Tag
+de south | Frühling: Tomaten nach dem Frost pflanzen, Bohnen säen und Kartoffeln legen // Möhren und Salat säen // Basilikum erst nach dem Frost
+de northCrops | garlic,potato,apple
+de southCrops | tomato,bean,potato,basil
+es north | En clima frío, planta ajos mientras la tierra aún se trabaje // Saca las patatas de guarda cuando la mata muera y la piel aguante // Recoge cada variedad de manzana con la prueba del giro, no todas el mismo día
+es south | Primavera: planta tomates tras la helada, siembra judías y planta patatas // Siembra zanahorias y lechugas // La albahaca, solo después de la helada
+es northCrops | garlic,potato,apple
+es southCrops | tomato,bean,potato,basil
+fr north | En climat froid, plantez l’ail tant que la terre se travaille encore // Arrachez les pommes de terre de conservation quand les fanes sont mortes et que la peau tient // Cueillez chaque variété de pomme à l’épreuve de la torsion, pas toutes le même jour
+fr south | Printemps : plantez les tomates après le gel, semez les haricots et plantez les pommes de terre // Semez carottes et laitues // Le basilic, seulement après le gel
+fr northCrops | garlic,potato,apple
+fr southCrops | tomato,bean,potato,basil
+it north | In clima freddo, pianta l’aglio finché la terra si lavora ancora // Scava le patate da conserva quando la vegetazione è morta e la buccia tiene // Cogli ogni varietà di mela con la prova della torsione, non tutte lo stesso giorno
+it south | Primavera: pianta i pomodori dopo il gelo, semina i fagioli e pianta le patate // Semina carote e lattughe // Il basilico, solo dopo il gelo
+it northCrops | garlic,potato,apple
+it southCrops | tomato,bean,potato,basil
+pt-br north | Em clima frio, plante alho enquanto a terra ainda se trabalhar // Cave as batatas de guarda quando a rama morrer e a casca segurar // Colha cada variedade de maçã pelo teste do giro, não todas no mesmo dia
+pt-br south | Primavera: plante tomates depois da geada, semeie feijão e plante batatas // Semeie cenoura e alface // Manjericão, só depois da geada
+pt-br northCrops | garlic,potato,apple
+pt-br southCrops | tomato,bean,potato,basil
+ja north | 寒い土地では、土がまだ耕せるうちにニンニクを植える // 茎葉が枯れ、皮が締まってから保存用ジャガイモを掘る // リンゴは品種ごとにひねり試験で採り、全部を一日にしない
+ja south | 春。霜のあとトマトを植え、インゲンをまき、ジャガイモを植える // ニンジンとレタスをまく // バジルは霜のあとだけ
+ja northCrops | garlic,potato,apple
+ja southCrops | tomato,bean,potato,basil
+@@ 10
+en north | Plant garlic, and bare-root apples once they are dormant // Lift carrots before a hard freeze, or mulch them in a mild winter // Clear blighted tomato leaves off the bed
+en south | Late spring: sow successions of beans and lettuce // Mulch as the days warm // Thin a heavy crop of apples only if that is local practice
+en northCrops | garlic,apple,carrot
+en southCrops | bean,lettuce,apple
+ru north | Сажайте чеснок и, когда они уснут, яблони с открытыми корнями // Выкопайте морковь до сильного промерзания или замульчируйте в мягкую зиму // Уберите с грядки поражённые фитофторой листья томата
+ru south | Поздняя весна: сейте фасоль и салат повторно // Мульчируйте, когда дни теплеют // Прореживайте обильный урожай яблок, только если так принято у вас
+ru northCrops | garlic,apple,carrot
+ru southCrops | bean,lettuce,apple
+de north | Knoblauch stecken und wurzelnackte Äpfel, sobald sie ruhen // Möhren vor hartem Frost roden oder in mildem Winter mulchen // Von Krautfäule befallene Tomatenblätter vom Beet nehmen
+de south | Spätfrühling: Bohnen und Salat in Sätzen säen // Mulchen, wenn die Tage wärmer werden // Einen schweren Apfelbehang nur ausdünnen, wenn das ortsüblich ist
+de northCrops | garlic,apple,carrot
+de southCrops | bean,lettuce,apple
+es north | Planta ajos y manzanos a raíz desnuda cuando estén en reposo // Saca las zanahorias antes de una helada dura, o acolcha en un invierno suave // Quita del bancal las hojas de tomate con mildiu
+es south | Finales de primavera: siembra tandas de judías y lechugas // Acolcha cuando los días calienten // Aclara una carga fuerte de manzanas solo si es la práctica local
+es northCrops | garlic,apple,carrot
+es southCrops | bean,lettuce,apple
+fr north | Plantez l’ail, et les pommiers à racines nues une fois en repos // Arrachez les carottes avant un gel dur, ou paillez dans un hiver doux // Ôtez du carré les feuilles de tomate mildiousées
+fr south | Fin de printemps : semez haricots et laitues en décalé // Paillez quand les jours se réchauffent // N’éclaircissez une forte charge de pommes que si c’est l’usage local
+fr northCrops | garlic,apple,carrot
+fr southCrops | bean,lettuce,apple
+it north | Pianta l’aglio e i meli a radice nuda quando sono in riposo // Leva le carote prima di un gelo duro, o pacciama in un inverno mite // Togli dal letto le foglie di pomodoro con peronospora
+it south | Fine primavera: semina fagioli e lattughe a più riprese // Pacciama quando i giorni si scaldano // Dirada un carico forte di mele solo se è la pratica locale
+it northCrops | garlic,apple,carrot
+it southCrops | bean,lettuce,apple
+pt-br north | Plante alho e macieiras de raiz nua quando estiverem em repouso // Tire as cenouras antes de uma geada forte, ou cubra num inverno ameno // Tire do canteiro as folhas de tomate com requeima
+pt-br south | Fim de primavera: semeie levas de feijão e alface // Cubra o solo quando os dias esquentarem // Rale uma carga forte de maçãs só se for a prática local
+pt-br northCrops | garlic,apple,carrot
+pt-br southCrops | bean,lettuce,apple
+ja north | ニンニクを植え、休眠したら裸根のリンゴも植える // 強い凍結の前にニンジンを掘るか、穏やかな冬ならマルチする // 疫病のトマトの葉を畝から除く
+ja south | 晩春。インゲンとレタスをずらしてまく // 日が暖かくなったらマルチする // リンゴの重い成りは、土地の習慣なら間引く
+ja northCrops | garlic,apple,carrot
+ja southCrops | bean,lettuce,apple
+@@ 11
+en north | Finish planting garlic and mulch it after the soil cools, so frost does not heave the cloves // Plant bare-root apples, pears and plums while dormant // Move rosemary pots under cover before a hard freeze
+en south | Early summer: keep tomatoes and beans picked // Sow another round of beans where the warm season is long // Water deeply and mulch
+en northCrops | garlic,apple,rosemary
+en southCrops | tomato,bean,zucchini
+ru north | Закончите посадку чеснока и замульчируйте, когда почва остынет, чтобы мороз не выпирал зубки // Сажайте спящие яблони, груши и сливы с открытыми корнями // Уберите горшки розмарина под укрытие до сильного мороза
+ru south | Начало лета: собирайте томаты и фасоль // Посейте ещё фасоль там, где тёплый сезон длинный // Поливайте глубоко и мульчируйте
+ru northCrops | garlic,apple,rosemary
+ru southCrops | tomato,bean,zucchini
+de north | Knoblauchpflanzung abschließen und mulchen, wenn der Boden abgekühlt ist, damit Frost die Zehen nicht hebt // Ruhende wurzelnackte Äpfel, Birnen und Pflaumen pflanzen // Rosmarintöpfe vor hartem Frost unter Dach stellen
+de south | Frühsommer: Tomaten und Bohnen weiter pflücken // Eine weitere Runde Bohnen säen, wo die warme Saison lang ist // Tief gießen und mulchen
+de northCrops | garlic,apple,rosemary
+de southCrops | tomato,bean,zucchini
+es north | Termina de plantar ajos y acolcha cuando el suelo enfríe, para que la helada no levante los dientes // Planta manzanos, perales y ciruelos a raíz desnuda en reposo // Mete las macetas de romero a cubierto antes de una helada fuerte
+es south | Principios de verano: sigue cogiendo tomates y judías // Siembra otra tanda de judías donde la estación cálida sea larga // Riega hondo y acolcha
+es northCrops | garlic,apple,rosemary
+es southCrops | tomato,bean,zucchini
+fr north | Finissez de planter l’ail et paillez quand le sol a refroidi, pour que le gel ne soulève pas les caïeux // Plantez pommiers, poiriers et pruniers à racines nues en repos // Rentrez les pots de romarin avant un gel dur
+fr south | Début d’été : continuez de cueillir tomates et haricots // Semez une autre série de haricots là où la saison chaude est longue // Arrosez en profondeur et paillez
+fr northCrops | garlic,apple,rosemary
+fr southCrops | tomato,bean,zucchini
+it north | Finisci di piantare l’aglio e pacciama quando il suolo si è raffreddato, perché il gelo non sollevi gli spicchi // Pianta meli, peri e susini a radice nuda in riposo // Porta i vasi di rosmarino al riparo prima di un gelo duro
+it south | Inizio estate: continua a cogliere pomodori e fagioli // Semina un altro giro di fagioli dove la stagione calda è lunga // Annaffia in profondità e pacciama
+it northCrops | garlic,apple,rosemary
+it southCrops | tomato,bean,zucchini
+pt-br north | Termine de plantar alho e cubra quando o solo esfriar, para a geada não erguer os dentes // Plante macieiras, pereiras e ameixeiras de raiz nua em repouso // Leve os vasos de alecrim para abrigo antes de uma geada forte
+pt-br south | Começo do verão: continue colhendo tomate e feijão // Semeie outra leva de feijão onde a estação quente for longa // Regue fundo e cubra o solo
+pt-br northCrops | garlic,apple,rosemary
+pt-br southCrops | tomato,bean,zucchini
+ja north | ニンニクの植え付けを終え、土が冷えてからマルチし、霜で鱗片が浮かないようにする // 休眠中の裸根のリンゴ、ナシ、スモモを植える // 強い霜の前にローズマリーの鉢を取り込む
+ja south | 初夏。トマトとインゲンを採り続ける // 暖かい季節が長い土地ではインゲンをもう一度まく // 深く水をやり、マルチする
+ja northCrops | garlic,apple,rosemary
+ja southCrops | tomato,bean,zucchini
+@@ 12
+en north | Check stores and use or discard damaged fruit // Plan the rotation so tomatoes do not follow potatoes // Do not dig soil that is frozen or waterlogged
+en south | Where autumn-planted garlic is sizing, lift a test bulb when the lower leaves brown // Keep picking summer crops // Sow lettuce in partial shade if the soil is not too hot to germinate
+en northCrops | apple,potato
+en southCrops | garlic,tomato,lettuce
+ru north | Проверьте хранилище и используйте или выбросьте повреждённые плоды // Спланируйте севооборот так, чтобы томаты не шли после картофеля // Не копайте мёрзлую или залитую почву
+ru south | Где осенний чеснок наливается, выкопайте пробную головку, когда побуреют нижние листья // Продолжайте собирать летние культуры // Сейте салат в полутени, если почва не слишком горячая для всходов
+ru northCrops | apple,potato
+ru southCrops | garlic,tomato,lettuce
+de north | Lager prüfen und beschädigtes Obst verbrauchen oder verwerfen // Die Fruchtfolge so planen, dass Tomaten nicht auf Kartoffeln folgen // Weder gefrorenen noch staunassen Boden umgraben
+de south | Wo im Herbst gesteckter Knoblauch wächst, eine Knolle prüfen, wenn die unteren Blätter braun werden // Sommerkulturen weiter pflücken // Salat im Halbschatten säen, wenn der Boden zum Keimen nicht zu heiß ist
+de northCrops | apple,potato
+de southCrops | garlic,tomato,lettuce
+es north | Revisa la despensa y usa o tira la fruta dañada // Planea la rotación para que los tomates no sigan a las patatas // No caves un suelo helado o encharcado
+es south | Donde el ajo de otoño está engordando, saca una cabeza de prueba cuando las hojas bajas se pongan marrones // Sigue cogiendo los cultivos de verano // Siembra lechuga en semisombra si el suelo no está demasiado caliente para nacer
+es northCrops | apple,potato
+es southCrops | garlic,tomato,lettuce
+fr north | Vérifiez le cellier et consommez ou jetez les fruits abîmés // Prévoyez la rotation pour que les tomates ne suivent pas les pommes de terre // Ne bêchez pas un sol gelé ou détrempé
+fr south | Là où l’ail planté en automne grossit, arrachez une tête d’essai quand les feuilles du bas brunissent // Continuez de cueillir les cultures d’été // Semez la laitue à mi-ombre si le sol n’est pas trop chaud pour lever
+fr northCrops | apple,potato
+fr southCrops | garlic,tomato,lettuce
+it north | Controlla la dispensa e usa o butta la frutta danneggiata // Progetta la rotazione perché i pomodori non seguano le patate // Non vangare un suolo gelato o acquitrinoso
+it south | Dove l’aglio piantato in autunno ingrossa, leva un bulbo di prova quando le foglie basse imbruniscono // Continua a cogliere le colture estive // Semina la lattuga a mezz’ombra se il suolo non è troppo caldo per nascere
+it northCrops | apple,potato
+it southCrops | garlic,tomato,lettuce
+pt-br north | Confira a despensa e use ou descarte a fruta danificada // Planeje a rotação para o tomate não suceder a batata // Não cave solo congelado ou encharcado
+pt-br south | Onde o alho de outono está engrossando, arranque uma cabeça de prova quando as folhas de baixo ficarem marrons // Continue colhendo as culturas de verão // Semeie alface em meia-sombra se o solo não estiver quente demais para nascer
+pt-br northCrops | apple,potato
+pt-br southCrops | garlic,tomato,lettuce
+ja north | 貯蔵を見て、傷んだ果実は使うか捨てる // トマトがジャガイモのあと地にならないよう輪作を考える // 凍った土や滞水した土は掘らない
+ja south | 秋に植えたニンニクが太っている土地では、下の葉が褐色になったら試しの球を掘る // 夏作物を採り続ける // 発芽に熱すぎなければ、半日陰にレタスをまく
+ja northCrops | apple,potato
+ja southCrops | garlic,tomato,lettuce

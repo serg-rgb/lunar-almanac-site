@@ -1,0 +1,219 @@
+@@ eggplant | vegetable | wax | umn-eggplant,lore | seedlings
+en name | Eggplant
+en title | When to sow eggplant and plant it out
+en summary | Eggplant is slower and more cold-sensitive than tomato. Start it indoors about eight to ten weeks before the last frost and do not plant it out until nights stay warm.
+en sow | Sow warm, near 24–29 °C. Germination is slow. Give strong light after emergence so the stems do not stretch.
+en transplant | Plant out only when frost is finished and nights stay above about 15 °C. Harden off first. Cold soil checks the plant for the rest of the season.
+en harvest | Cut the fruit while the skin is glossy and the seeds inside are still pale. A dull skin often means it was left too long and will be seedy and bitter.
+en tips | One early fruit left to ripen can slow the next ones // Do not plant into cold clay // A stake helps once the fruit loads the stems
+en region | It needs a long warm summer. In short seasons use early, smaller varieties. Southern-hemisphere and tropical gardens time it to their warm months, not to a northern spring.
+en lore | Almanacs group it with above-ground fruit and the waxing moon. Warm nights decide whether that day is usable.
+ru name | Баклажан
+ru title | Когда сеять баклажаны и высаживать рассаду
+ru summary | Баклажан медленнее и боится холода сильнее томата. Сейте за восемь–десять недель до последнего заморозка и не высаживайте, пока ночи не станут тёплыми.
+ru sow | Сейте в тепле, около 24–29 °C. Всходит медленно. После всходов нужен яркий свет, иначе стебель вытянется.
+ru transplant | Высаживайте после заморозков, когда ночи держатся выше примерно 15 °C. Сначала закалите. Холодная почва тормозит куст на весь сезон.
+ru harvest | Срезайте плод, пока кожица глянцевая, а семена внутри ещё светлые. Тусклая кожица часто значит, что плод перестоял и будет горчить.
+ru tips | Один рано оставленный плод тормозит следующие // Не сажайте в холодную глину // Когда плоды утяжелят стебли, нужна опора
+ru region | Нужно долгое тёплое лето. В коротком сезоне берите ранние и некрупные сорта. Южное полушарие и тропики привязывают срок к своим тёплым месяцам, а не к северной весне.
+ru lore | Альманахи относят баклажан к надземным плодовым и к растущей Луне. Годится ли день, решают тёплые ночи.
+de name | Aubergine
+de title | Wann Auberginen säen und pflanzen
+de summary | Die Aubergine ist langsamer und kälteempfindlicher als die Tomate. Aussaat etwa acht bis zehn Wochen vor dem letzten Frost, Auspflanzen erst bei warmen Nächten.
+de sow | Warm säen, nahe 24–29 °C. Die Keimung ist langsam. Nach dem Auflaufen hell stellen, damit die Stiele nicht schießen.
+de transplant | Erst auspflanzen, wenn der Frost vorbei ist und die Nächte über etwa 15 °C bleiben. Vorher abhärten. Kalter Boden bremst die Pflanze für den Rest der Saison.
+de harvest | Früchte schneiden, solange die Schale glänzt und die Samen innen noch hell sind. Eine matte Schale ist oft überständig, kernig und bitter.
+de tips | Eine früh hängen gelassene Frucht bremst die nächsten // Nicht in kalten Ton setzen // Bei Fruchtbehang einen Stab geben
+de region | Sie braucht einen langen warmen Sommer. In kurzen Saisons frühe, kleinere Sorten. Südhalbkugel und Tropen richten sich nach ihren warmen Monaten, nicht nach einem nördlichen Frühling.
+de lore | Almanache stellen sie zum Fruchtgemüse und zum zunehmenden Mond. Warme Nächte entscheiden, ob der Tag taugt.
+es name | Berenjenas
+es title | Cuándo sembrar berenjenas y trasplantarlas
+es summary | La berenjena es más lenta y más sensible al frío que el tomate. Siémbrala unas ocho o diez semanas antes de la última helada y no la saques hasta que las noches sean cálidas.
+es sow | Siembra en calor, cerca de 24–29 °C. Nace despacio. Tras nacer, dale luz fuerte para que el tallo no se estire.
+es transplant | Plántala solo cuando haya pasado la helada y las noches se queden por encima de unos 15 °C. Aclimata antes. El suelo frío frena la planta el resto de la temporada.
+es harvest | Corta el fruto mientras la piel brille y las semillas de dentro sigan claras. Una piel mate suele indicar que se dejó demasiado y quedará amargo.
+es tips | Un fruto dejado madurar pronto frena los siguientes // No plantes en arcilla fría // Un tutor ayuda cuando el peso carga los tallos
+es region | Necesita un verano largo y cálido. En temporadas cortas, variedades tempranas y menores. El sur y el trópico la sitúan en sus meses cálidos, no en una primavera del norte.
+es lore | Los almanaques la agrupan con los frutos de superficie y la luna creciente. Las noches cálidas deciden si el día sirve.
+fr name | Aubergines
+fr title | Quand semer les aubergines et les planter
+fr summary | L’aubergine est plus lente et plus frileuse que la tomate. Semez-la environ huit à dix semaines avant la dernière gelée et ne la plantez que lorsque les nuits restent douces.
+fr sow | Semez au chaud, vers 24–29 °C. La levée est lente. Après la levée, une forte lumière empêche la tige de s’étioler.
+fr transplant | Ne plantez que le gel passé et les nuits au-dessus d’environ 15 °C. Endurcissez d’abord. Un sol froid freine le pied pour le reste de la saison.
+fr harvest | Coupez le fruit tant que la peau est brillante et que les graines à l’intérieur sont encore claires. Une peau terne signale souvent un fruit trop vieux, amer.
+fr tips | Un fruit laissé mûrir tôt ralentit les suivants // Ne plantez pas dans une argile froide // Un tuteur aide quand les fruits chargent les tiges
+fr region | Il lui faut un été long et chaud. En saison courte, des variétés précoces plus petites. L’hémisphère sud et les tropiques la calent sur leurs mois chauds, pas sur un printemps du nord.
+fr lore | Les almanachs la classent parmi les fruits aériens et la lune croissante. Les nuits douces disent si le jour est utilisable.
+it name | Melanzane
+it title | Quando seminare le melanzane e trapiantarle
+it summary | La melanzana è più lenta e più freddolosa del pomodoro. Seminala circa otto–dieci settimane prima dell’ultima gelata e non metterla fuori finché le notti restano calde.
+it sow | Semina al caldo, verso 24–29 °C. Nasce piano. Dopo la nascita, luce forte evita che il fusto fili.
+it transplant | Mettila a dimora solo a gelo finito e con notti sopra i 15 °C circa. Prima abituala. Il suolo freddo frena la pianta per il resto della stagione.
+it harvest | Taglia il frutto finché la buccia è lucida e i semi dentro sono ancora chiari. Una buccia opaca spesso vuol dire che è rimasta troppo e sarà amara.
+it tips | Un frutto lasciato maturare presto rallenta i successivi // Non piantare in argilla fredda // Un tutore aiuta quando i frutti caricano i fusti
+it region | Vuole un’estate lunga e calda. Nelle stagioni corte, varietà precoci più piccole. Sud e tropici la mettono nei loro mesi caldi, non in una primavera del nord.
+it lore | Gli almanacchi la mettono tra i frutti fuori terra e la luna crescente. Le notti calde decidono se il giorno è utile.
+pt-br name | Berinjelas
+pt-br title | Quando semear berinjela e plantá-la
+pt-br summary | A berinjela é mais lenta e mais sensível ao frio que o tomate. Semeie cerca de oito a dez semanas antes da última geada e só plante fora quando as noites ficarem quentes.
+pt-br sow | Semeie no calor, perto de 24–29 °C. Nasce devagar. Depois de nascer, luz forte evita que o caule estiole.
+pt-br transplant | Plante só com a geada acabada e noites acima de uns 15 °C. Acostume antes. Solo frio trava a planta pelo resto da estação.
+pt-br harvest | Corte o fruto enquanto a casca brilhar e as sementes de dentro ainda estiverem claras. Casca opaca em geral significa que passou do ponto e fica amarga.
+pt-br tips | Um fruto deixado amadurecer cedo atrasa os seguintes // Não plante em argila fria // Um tutor ajuda quando os frutos pesam nos caules
+pt-br region | Precisa de um verão longo e quente. Em estação curta, variedades precoces menores. O sul e os trópicos a colocam nos meses quentes deles, não numa primavera do norte.
+pt-br lore | Os almanaques a agrupam com os frutos de superfície e a lua crescente. Noites quentes decidem se o dia serve.
+ja name | ナス
+ja title | ナスをいつまき、いつ植えるか
+ja summary | ナスはトマトより遅く、寒さに弱い作物です。終霜のおよそ八〜十週前に室内でまき、夜が暖かくなってから植えます。
+ja sow | およそ24〜29 °Cの暖かさでまきます。発芽は遅いです。芽が出たら強い光を当て、茎が伸びすぎないようにします。
+ja transplant | 霜が終わり、夜がおよそ15 °Cを下回らなくなってから植えます。先に慣らします。冷たい土は、その後の季節まで株を止めます。
+ja harvest | 皮に光沢があり、中の種がまだ白いうちに切ります。皮が曇ったら取り遅れで、種が多く苦くなりやすいです。
+ja tips | 早い実を一つ置きすぎると、次の実が遅れる // 冷たい粘土には植えない // 実が茎に重くなったら支柱を使う
+ja region | 長く暖かい夏が必要です。季節が短い土地では早生の小さめの品種を。南半球と熱帯では、北の春ではなく、その土地の暖かい月に合わせます。
+ja lore | 農事暦は地上の実ものと満ちていく月に分類します。その日が使えるかは、暖かい夜が決めます。
+@@ cucumber | vegetable | wax | umn-cucumber,lore | watering
+en name | Cucumbers
+en title | When to sow cucumbers
+en summary | Sow cucumbers only after the soil is warm, about 16 °C or more. They resent cold and they resent a long spell in a small pot.
+en sow | Direct sow after the last frost when the soil has warmed, or start indoors no more than three to four weeks before planting out. A seed sown too early becomes a checked, pot-bound plant.
+en transplant | If you raised them indoors, plant them out with the root ball intact, after frost, into warm soil. Do not bury the stem deeply. A sudden cold snap is a reason to wait, not to push on.
+en harvest | Cut fruits while they are still firm and before the seeds swell. A cucumber left to turn yellow slows the vine.
+en tips | Give them a fence or let bush types sprawl with room // Water the soil; dry swings make bitter fruit // Do not save seed from hybrid varieties and expect the same plant
+en region | They need warmth. In cool summers a sheltered spot or a tunnel helps. In the tropics, time them to the season that is warm but not waterlogged.
+en lore | Almanacs put cucumbers with above-ground fruit and the waxing moon. Soil temperature comes first.
+ru name | Огурцы
+ru title | Когда сеять огурцы
+ru summary | Сейте огурцы, только когда почва прогреется примерно до 16 °C и выше. Холода и долгой жизни в маленьком горшке они не любят.
+ru sow | Сейте в грунт после заморозков в тёплую почву или начинайте в помещении не раньше чем за три–четыре недели до высадки. Слишком ранний посев даёт заторможенную, переросшую рассаду.
+ru transplant | Если растили в помещении, высаживайте с нетронутым комом, после заморозков, в тёплую почву. Стебель глубоко не заглубляют. Внезапное похолодание — повод подождать.
+ru harvest | Снимайте плоды твёрдыми, пока семена не набухли. Пожелтевший огурец тормозит плеть.
+ru tips | Дайте шпалеру или место для кустовых // Поливайте почву: скачки влажности делают плод горьким // С гибридов не стоит ждать таких же растений из своих семян
+ru region | Нужно тепло. В прохладное лето помогает укрытое место. В тропиках выбирайте тёплый, но не залитый водой сезон.
+ru lore | Альманахи относят огурец к надземным плодовым и к растущей Луне. Сначала температура почвы.
+de name | Gurken
+de title | Wann Gurken säen
+de summary | Gurken erst säen, wenn der Boden warm ist, etwa 16 °C oder mehr. Kälte und ein langes Dasein im kleinen Topf vertragen sie schlecht.
+de sow | Nach dem letzten Frost in erwärmten Boden direkt säen, oder im Haus höchstens drei bis vier Wochen vor dem Pflanzen vorziehen. Zu frühe Saat gibt eine stockende, topfenge Pflanze.
+de transplant | Vorgezogene Pflanzen mit unversehrtem Ballen nach dem Frost in warmen Boden setzen. Den Stiel nicht tief eingraben. Ein Kälteeinbruch ist ein Grund zu warten.
+de harvest | Früchte schneiden, solange sie fest sind und die Samen noch nicht quellen. Eine gelb werdende Gurke bremst die Ranke.
+de tips | Ein Gitter geben oder Buschtypen Platz lassen // Den Boden gießen; ein Wechsel von nass und trocken macht bittere Früchte // Von Hybriden nicht dieselbe Pflanze aus eigenem Samen erwarten
+de region | Sie brauchen Wärme. In kühlen Sommern hilft ein geschützter Platz. In den Tropen die warme, aber nicht staunasse Zeit wählen.
+de lore | Almanache stellen Gurken zum Fruchtgemüse und zum zunehmenden Mond. Zuerst zählt die Bodentemperatur.
+es name | Pepinos
+es title | Cuándo sembrar pepinos
+es summary | Siembra los pepinos solo cuando el suelo esté templado, unos 16 °C o más. Les sienta mal el frío y una larga estancia en una maceta pequeña.
+es sow | Siembra directa pasada la helada, con el suelo ya cálido, o empieza en interior como mucho tres o cuatro semanas antes del trasplante. Una siembra demasiado temprana da una planta frenada.
+es transplant | Si los criaste dentro, plántalos con el cepellón entero, tras la helada, en suelo cálido. No entierres el tallo hondo. Un frío repentino es motivo para esperar.
+es harvest | Corta los frutos mientras estén firmes y antes de que engorden las semillas. Un pepino que amarillea frena la mata.
+es tips | Dales una espaldera o sitio si son de mata // Riega el suelo: los altibajos amargan el fruto // No esperes la misma planta si guardas semilla de un híbrido
+es region | Necesitan calor. En veranos frescos ayuda un sitio resguardado. En el trópico, elige la estación cálida pero no encharcada.
+es lore | Los almanaques los ponen con los frutos de superficie y la luna creciente. Primero va la temperatura del suelo.
+fr name | Concombres
+fr title | Quand semer les concombres
+fr summary | Ne semez les concombres que lorsque le sol est chaud, environ 16 °C ou plus. Ils supportent mal le froid et un long séjour en petit godet.
+fr sow | Semez en place après la dernière gelée, sol réchauffé, ou démarrez à l’abri au plus trois à quatre semaines avant la plantation. Un semis trop tôt donne un plant bloqué.
+fr transplant | Si vous les avez élevés dedans, plantez la motte intacte, gel passé, en sol chaud. N’enterrez pas la tige. Un coup de froid est une raison d’attendre.
+fr harvest | Coupez les fruits encore fermes, avant que les graines gonflent. Un concombre qui jaunit ralentit le pied.
+fr tips | Donnez un grillage, ou de la place aux variétés buissonnantes // Arrosez le sol : les à-coups rendent le fruit amer // N’attendez pas la même plante d’une graine d’hybride
+fr region | Il leur faut de la chaleur. En été frais, un endroit abrité aide. Sous les tropiques, choisissez la saison chaude mais pas détrempée.
+fr lore | Les almanachs les rangent parmi les fruits aériens et la lune croissante. La température du sol passe avant.
+it name | Cetrioli
+it title | Quando seminare i cetrioli
+it summary | Semina i cetrioli solo quando il suolo è tiepido, circa 16 °C o più. Soffrono il freddo e una lunga vita in un vaso piccolo.
+it sow | Semina diretta dopo l’ultima gelata, a terra calda, oppure inizia al riparo non più di tre–quattro settimane prima del trapianto. Una semina troppo precoce dà una pianta bloccata.
+it transplant | Se li hai cresciuti dentro, metti a dimora la zolla intera, gelo passato, in terra calda. Non interrare il fusto. Un colpo di freddo è un motivo per aspettare.
+it harvest | Taglia i frutti ancora sodi, prima che i semi ingrossino. Un cetriolo che ingiallisce rallenta la pianta.
+it tips | Dai un graticcio, o spazio alle varietà a cespuglio // Bagna il terreno: gli sbalzi rendono il frutto amaro // Non aspettarti la stessa pianta da un seme ibrido
+it region | Vogliono calore. Nelle estati fresche aiuta un posto riparato. Ai tropici scegli la stagione calda ma non acquitrinosa.
+it lore | Gli almanacchi li mettono tra i frutti fuori terra e la luna crescente. Prima viene la temperatura del suolo.
+pt-br name | Pepinos
+pt-br title | Quando semear pepinos
+pt-br summary | Semeie pepinos só quando o solo estiver morno, uns 16 °C ou mais. Não gostam de frio nem de muito tempo num vaso pequeno.
+pt-br sow | Semeie direto depois da última geada, com o solo aquecido, ou comece sob abrigo no máximo três a quatro semanas antes do plantio. Semeadura cedo demais dá uma planta travada.
+pt-br transplant | Se criou dentro, plante o torrão inteiro, geada passada, em solo quente. Não enterre o caule fundo. Uma friagem súbita é motivo para esperar.
+pt-br harvest | Corte os frutos ainda firmes, antes de as sementes incharem. Um pepino que amarela atrasa a rama.
+pt-br tips | Dê uma cerca, ou espaço para os de moita // Regue o solo: altos e baixos deixam o fruto amargo // Não espere a mesma planta de semente de híbrido
+pt-br region | Precisam de calor. Em verões frescos, um lugar abrigado ajuda. Nos trópicos, escolha a estação quente, mas não encharcada.
+pt-br lore | Os almanaques os põem com os frutos de superfície e a lua crescente. A temperatura do solo vem primeiro.
+ja name | キュウリ
+ja title | キュウリをいつまくか
+ja summary | キュウリは地温がおよそ16 °C以上になってからまきます。寒さと、小さな鉢での長居が苦手です。
+ja sow | 終霜のあと、温まった土に直まきするか、植え付けの三〜四週より前には室内で始めないでください。早すぎる種まきは、根が詰まった弱い苗になります。
+ja transplant | 室内で育てた場合は、根鉢を崩さず、霜のあと温かい土に植えます。茎は深く埋めません。急な冷え込みは、無理に植えない理由です。
+ja harvest | 実が硬く、種がふくらむ前に切ります。黄色くなった実を置くと、つるの勢いが落ちます。
+ja tips | 支柱を渡すか、地這いには場所を空ける // 土に水をやる。乾湿の波は実を苦くする // 交配種の種を採っても、同じ株には戻らない
+ja region | 暖かさが必要です。涼しい夏には風当たりの弱い場所が助かります。熱帯では、暖かいけれど滞水しない季節に合わせます。
+ja lore | 農事暦は地上の実ものと満ちていく月に入れます。先に見るのは地温です。
+@@ zucchini | vegetable | wax | rhs-courgette,lore | watering,harvest
+en name | Courgettes
+en title | When to sow courgettes and zucchini
+en summary | Courgettes grow fast. Sow them after the last frost, or start them indoors only two or three weeks ahead, and cut the fruits while they are still small.
+en sow | Direct sow in warm soil, or sow singly in pots two to three weeks before planting out. Older pot plants sulk after transplanting.
+en transplant | Plant out after frost into rich, well-drained soil, with the crown at soil level. Give each plant real space: a happy courgette is wide.
+en harvest | Cut fruits at about 15–20 cm, or at the size your variety prefers, while the flower end is still firm. Huge fruits are edible but they slow the plant.
+en tips | A plant with no fruit often has flowers of only one sex at first; both appear as it settles // Check daily in warm weather, because fruits swell overnight // Water the soil in the morning
+en region | They need warmth and moisture, not a bog. In hot dry summers, mulch. Southern plantings follow that hemisphere’s frost-free months.
+en lore | Almanacs treat them as above-ground fruit and suggest the waxing moon. The frost date matters more.
+ru name | Кабачки
+ru title | Когда сеять кабачки
+ru summary | Кабачок растёт быстро. Сейте после последнего заморозка или начинайте в помещении всего за две–три недели и снимайте плоды, пока они невелики.
+ru sow | Сейте в тёплый грунт или по одному семени в горшок за две–три недели до высадки. Переросшая рассада после пересадки дуется.
+ru transplant | Высаживайте после заморозков в богатую, но дренированную почву, не заглубляя точку роста. Каждому кусту нужно много места.
+ru harvest | Срезайте при длине около 15–20 см или по размеру сорта, пока кончик у цветка ещё плотный. Огромный плод съедобен, но тормозит куст.
+ru tips | Пустой куст вначале часто даёт цветки одного пола; оба появятся, когда растение освоится // В тепле проверяйте каждый день: плод наливается за ночь // Поливайте почву утром
+ru region | Нужны тепло и влага, но не болото. В жаркое сухое лето поможет мульча. В южном полушарии срок — свои безморозные месяцы.
+ru lore | Альманахи относят кабачок к надземным плодовым и к растущей Луне. Важнее дата заморозка.
+de name | Zucchini
+de title | Wann Zucchini säen
+de summary | Zucchini wachsen schnell. Nach dem letzten Frost säen, oder nur zwei bis drei Wochen im Haus vorziehen, und die Früchte klein schneiden.
+de sow | In warmen Boden direkt säen oder zwei bis drei Wochen vor dem Pflanzen einzeln in Töpfe. Überständige Topfpflanzen kümmern nach dem Setzen.
+de transplant | Nach dem Frost in nährstoffreichen, durchlässigen Boden setzen, das Herz auf Bodenhöhe. Jede Pflanze braucht wirklich Platz.
+de harvest | Früchte bei etwa 15–20 cm schneiden, oder in der Größe der Sorte, solange das Blütenende fest ist. Riesenfrüchte bremsen die Pflanze.
+de tips | Eine fruchtlose Pflanze hat anfangs oft nur ein Geschlecht an Blüten; beide kommen, wenn sie eingewachsen ist // Bei Wärme täglich schauen, die Frucht schwillt über Nacht // Morgens den Boden gießen
+de region | Wärme und Feuchte, aber kein Sumpf. In heißen trockenen Sommern mulchen. Auf der Südhalbkugel gelten die frostfreien Monate dort.
+de lore | Almanache zählen sie zum Fruchtgemüse und zum zunehmenden Mond. Das Frostdatum wiegt mehr.
+es name | Calabacines
+es title | Cuándo sembrar calabacines
+es summary | El calabacín crece deprisa. Siémbralo después de la última helada, o empiézalo dentro solo dos o tres semanas antes, y corta los frutos mientras son pequeños.
+es sow | Siembra directa en suelo cálido, o una semilla por maceta dos o tres semanas antes del trasplante. Una planta envejecida en la maceta se resiente al salir.
+es transplant | Planta tras la helada en suelo rico y drenado, con la corona a ras. Cada planta ocupa mucho sitio.
+es harvest | Corta a unos 15–20 cm, o al tamaño de la variedad, mientras el extremo de la flor sigue firme. Un fruto enorme se come, pero frena la mata.
+es tips | Una mata sin fruto al principio suele tener flores de un solo sexo; llegan los dos cuando se asienta // En tiempo cálido mira cada día: el fruto engorda de noche // Riega el suelo por la mañana
+es region | Quiere calor y humedad, no un barrizal. En veranos secos, acolcha. En el sur, sigue los meses sin helada de ese hemisferio.
+es lore | Los almanaques lo tratan como fruto de superficie y proponen la luna creciente. Pesa más la fecha de helada.
+fr name | Courgettes
+fr title | Quand semer les courgettes
+fr summary | La courgette pousse vite. Semez-la après la dernière gelée, ou ne la démarrez à l’abri que deux ou trois semaines avant, et coupez les fruits encore petits.
+fr sow | Semez en place en sol chaud, ou une graine par godet deux à trois semaines avant la plantation. Un plant trop vieux en godet boude après le repiquage.
+fr transplant | Plantez le gel passé, en sol riche et drainé, le collet au niveau du sol. Chaque pied prend beaucoup de place.
+fr harvest | Coupez vers 15–20 cm, ou à la taille de la variété, tant que le bout côté fleur est ferme. Un fruit énorme se mange, mais il ralentit le pied.
+fr tips | Un pied sans fruit n’a d’abord souvent que des fleurs d’un seul sexe; les deux arrivent quand il s’installe // Par temps chaud, regardez chaque jour // Arrosez le sol le matin
+fr region | Il lui faut chaleur et humidité, pas une bauge. En été sec, paillez. Dans l’hémisphère sud, suivez les mois sans gel de là-bas.
+fr lore | Les almanachs la rangent parmi les fruits aériens et la lune croissante. La date de gel compte plus.
+it name | Zucchine
+it title | Quando seminare le zucchine
+it summary | La zucchina cresce in fretta. Seminala dopo l’ultima gelata, oppure avviala al riparo solo due o tre settimane prima, e taglia i frutti ancora piccoli.
+it sow | Semina diretta in terra calda, o un seme per vaso due–tre settimane prima del trapianto. Una pianta invecchiata nel vaso soffre dopo il trapianto.
+it transplant | Metti a dimora a gelo finito, in terra ricca e drenata, col colletto a livello del suolo. Ogni pianta occupa molto spazio.
+it harvest | Taglia a circa 15–20 cm, o alla misura della varietà, finché l’estremità del fiore è soda. Un frutto enorme si mangia, ma rallenta la pianta.
+it tips | Una pianta senza frutti all’inizio ha spesso fiori di un solo sesso; arrivano entrambi quando si assesta // Col caldo controlla ogni giorno // Bagna il terreno al mattino
+it region | Vuole calore e umidità, non un pantano. Nelle estati secche, pacciama. A sud segui i mesi senza gelo di quell’emisfero.
+it lore | Gli almanacchi la trattano come frutto fuori terra e indicano la luna crescente. Conta di più la data del gelo.
+pt-br name | Abobrinhas
+pt-br title | Quando semear abobrinha
+pt-br summary | A abobrinha cresce rápido. Semeie depois da última geada, ou comece sob abrigo só duas ou três semanas antes, e corte os frutos ainda pequenos.
+pt-br sow | Semeie direto em solo quente, ou uma semente por vaso duas a três semanas antes do plantio. Uma muda velha no vaso sofre depois do transplante.
+pt-br transplant | Plante com a geada acabada, em solo rico e drenado, com a coroa no nível da terra. Cada planta ocupa muito espaço.
+pt-br harvest | Corte com cerca de 15–20 cm, ou no tamanho da variedade, enquanto a ponta da flor ainda está firme. Um fruto enorme se come, mas atrasa a planta.
+pt-br tips | Uma planta sem fruto no começo costuma ter flores de um só sexo; os dois aparecem quando ela se firma // No calor, olhe todo dia // Regue o solo de manhã
+pt-br region | Quer calor e umidade, não um lameiro. Em verões secos, cubra o solo. No sul, siga os meses sem geada daquele hemisfério.
+pt-br lore | Os almanaques a tratam como fruto de superfície e sugerem a lua crescente. A data da geada pesa mais.
+ja name | ズッキーニ
+ja title | ズッキーニをいつまくか
+ja summary | ズッキーニは育ちが速い作物です。終霜のあとにまくか、室内では植え付けの二〜三週前だけ始め、実は小さいうちに切ります。
+ja sow | 温まった土に直まきするか、植え付けの二〜三週前に鉢へ一粒ずつまきます。鉢で老化した苗は、植えたあとしおれやすいです。
+ja transplant | 霜のあと、肥えて水はけのよい土に、成長点を地際に植えます。一株の幅はかなり取ります。
+ja harvest | およそ15〜20 cm、または品種の好みの大きさで、花側がまだ硬いうちに切ります。巨大な実は食べられますが、株を止めます。
+ja tips | 実が付かない初めは、雄花か雌花かの片方だけのことが多い // 暖かい日は毎日見る。実は一夜で太る // 朝、土に水をやる
+ja region | 暖かさと湿りが必要で、湿地は向きません。暑く乾く夏はマルチを。南半球では、その半球の無霜の月に合わせます。
+ja lore | 農事暦は地上の実ものと満ちていく月に入れます。霜の日の方が重要です。

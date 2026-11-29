@@ -1,0 +1,292 @@
+@@ spinach | vegetable | wax | umn-spinach,lore | watering
+en name | Spinach
+en title | When to sow spinach
+en summary | Spinach is a cool-season leaf that bolts in heat and long days. Sow it in early spring and again in late summer for autumn, not in the hottest weeks.
+en sow | Sow about 1 cm deep in moist soil as soon as the ground can be worked. Germination is better in cool soil than in summer heat. Thin so the plants are not jammed together.
+en transplant | It can be transplanted young, but direct sowing is simpler and it dislikes a check. If you move it, do it small and water it in.
+en harvest | Pick outer leaves and leave the crown, or cut the whole plant while the leaves are still tender. A rising flower stalk means the crop is finishing and will turn bitter.
+en tips | Hot weather and lengthening days trigger bolting // A late-summer sowing needs shade until the soil cools // Do not confuse it with New Zealand spinach, which likes heat
+en region | In hot climates the useful windows are the cool edges of the year. Southern-hemisphere springs are not March. Winter crops work in mild maritime climates and fail where the ground freezes hard without cover.
+en lore | Almanacs put leaf crops on the waxing moon. Cool weather decides whether the sowing is worth making.
+ru name | Шпинат
+ru title | Когда сеять шпинат
+ru summary | Шпинат — лист прохладного сезона, в жару и при длинном дне он стрелкуется. Сейте ранней весной и снова в конце лета к осени, не в самые жаркие недели.
+ru sow | Сейте примерно на 1 см во влажную почву, как только земля поддаётся обработке. В прохладной почве всходит лучше, чем в летнюю жару. Проредите, чтобы растения не стояли впритык.
+ru transplant | Молодую рассаду пересадить можно, но прямой посев проще, а задержку роста он не любит. Если переносите, делайте это маленьким и полейте.
+ru harvest | Снимайте внешние листья и оставляйте точку роста или срезайте растение, пока лист нежен. Поднимающийся цветонос значит, что урожай кончается и станет горьким.
+ru tips | Жара и удлиняющийся день запускают стрелкование // Посеву в конце лета нужна тень, пока почва не остынет // Не путайте с новозеландским шпинатом: тот как раз любит жару
+ru region | В жарком климате годны прохладные края года. Весна южного полушария — не март. Зимний посев удаётся в мягком приморском климате и гибнет там, где земля насквозь промерзает без укрытия.
+ru lore | Альманахи ставят листовые на растущую Луну. Стоит ли сеять, решает прохладная погода.
+de name | Spinat
+de title | Wann Spinat säen
+de summary | Spinat ist ein Blatt der kühlen Saison und schosst bei Hitze und langen Tagen. Frühjahr und noch einmal im Spätsommer für den Herbst säen, nicht in den heißesten Wochen.
+de sow | Etwa 1 cm tief in feuchten Boden, sobald die Erde begehbar ist. In kühlem Boden keimt er besser als in Sommerhitze. Vereinzeln, damit die Pflanzen nicht klemmen.
+de transplant | Jung lässt er sich verpflanzen, Direktssaat ist einfacher und Stocken mag er nicht. Wenn Sie ihn bewegen, dann klein und angießen.
+de harvest | Äußere Blätter pflücken und das Herz lassen, oder die ganze Pflanze schneiden, solange das Blatt zart ist. Ein steigender Blütenstiel heißt: die Kultur endet und wird bitter.
+de tips | Hitze und länger werdende Tage lösen das Schossen aus // Eine Spätsommersaat braucht Schatten, bis der Boden abkühlt // Nicht mit Neuseeländer Spinat verwechseln, der Hitze mag
+de region | In heißem Klima taugen die kühlen Ränder des Jahres. Der Frühling der Südhalbkugel ist nicht der März. Wintersaat gelingt in mildem Meeresklima und scheitert, wo der Boden ohne Decke hart friert.
+de lore | Almanache legen Blattgemüse auf den zunehmenden Mond. Kühles Wetter entscheidet, ob die Saat sich lohnt.
+es name | Espinacas
+es title | Cuándo sembrar espinacas
+es summary | La espinaca es una hoja de temporada fresca y se espiga con el calor y los días largos. Siémbrala al inicio de la primavera y otra vez a finales del verano para el otoño, no en las semanas más calurosas.
+es sow | Siembra a cerca de 1 cm en suelo húmedo en cuanto se pueda trabajar la tierra. Nace mejor en suelo fresco que con el calor del verano. Aclara para que no queden apretadas.
+es transplant | Se puede trasplantar joven, pero la siembra directa es más simple y no le gusta un parón. Si la mueves, hazlo pequeña y riégala.
+es harvest | Quita las hojas de fuera y deja el cogollo, o corta la planta entera mientras la hoja siga tierna. Un tallo floral que sube quiere decir que el cultivo acaba y se pondrá amarga.
+es tips | El calor y los días que se alargan disparan el espigado // Una siembra de finales de verano quiere sombra hasta que el suelo enfríe // No la confundas con la espinaca de Nueva Zelanda, que sí quiere calor
+es region | En clima cálido sirven los bordes frescos del año. La primavera del sur no es marzo. El cultivo de invierno va en climas marítimos suaves y falla donde el suelo se hiela de verdad sin cobertura.
+es lore | Los almanaques ponen las de hoja en luna creciente. El tiempo fresco decide si la siembra merece la pena.
+fr name | Épinards
+fr title | Quand semer les épinards
+fr summary | L’épinard est une feuille de saison fraîche qui monte avec la chaleur et les jours longs. Semez-le au début du printemps et encore en fin d’été pour l’automne, pas pendant les semaines les plus chaudes.
+fr sow | Semez à environ 1 cm en sol humide dès que la terre se travaille. Il lève mieux en sol frais qu’en chaleur d’été. Éclaircissez pour qu’ils ne soient pas serrés.
+fr transplant | On peut le repiquer jeune, mais le semis en place est plus simple et il n’aime pas un arrêt. Si vous le déplacez, faites-le petit et arrosez.
+fr harvest | Prélevez les feuilles du tour et laissez le cœur, ou coupez le pied tant que la feuille est tendre. Une tige florale qui monte veut dire que la culture finit et devient amère.
+fr tips | La chaleur et les jours qui s’allongent déclenchent la montée // Un semis de fin d’été veut de l’ombre jusqu’à ce que le sol refroidisse // Ne le confondez pas avec l’épinard de Nouvelle-Zélande, qui aime la chaleur
+fr region | En climat chaud, les bords frais de l’année sont utiles. Le printemps du sud n’est pas mars. La culture d’hiver réussit en climat maritime doux et échoue là où le sol gèle dur sans couverture.
+fr lore | Les almanachs mettent les légumes-feuilles en lune croissante. Le temps frais décide si le semis vaut d’être fait.
+it name | Spinaci
+it title | Quando seminare gli spinaci
+it summary | Lo spinacio è una foglia da stagione fresca e monta con il caldo e i giorni lunghi. Seminalo a inizio primavera e di nuovo a fine estate per l’autunno, non nelle settimane più calde.
+it sow | Semina a circa 1 cm in terra umida appena si può lavorare il suolo. Nasce meglio in terra fresca che nel caldo estivo. Dirada perché non stiano pigiati.
+it transplant | Si può trapiantare giovane, ma la semina diretta è più semplice e non ama un arresto. Se lo sposti, fallo piccolo e annaffia.
+it harvest | Cogli le foglie esterne e lascia il cuore, oppure taglia la pianta finché la foglia è tenera. Uno stelo fiorale che sale vuol dire che la coltura finisce e diventa amara.
+it tips | Il caldo e i giorni che si allungano fanno montare // Una semina di fine estate vuole ombra finché il suolo si raffredda // Non confonderlo con lo spinacio della Nuova Zelanda, che vuole il caldo
+it region | In clima caldo servono i bordi freschi dell’anno. La primavera del sud non è marzo. La coltura invernale riesce in climi marittimi miti e fallisce dove il suolo gela duro senza copertura.
+it lore | Gli almanacchi mettono le foglie in luna crescente. Il tempo fresco decide se la semina vale.
+pt-br name | Espinafre
+pt-br title | Quando semear espinafre
+pt-br summary | O espinafre é folha de estação fresca e espiga no calor e nos dias longos. Semeie no começo da primavera e de novo no fim do verão para o outono, não nas semanas mais quentes.
+pt-br sow | Semeie a cerca de 1 cm em solo úmido assim que der para trabalhar a terra. Nasce melhor em solo fresco do que no calor do verão. Desbaste para não ficarem apertados.
+pt-br transplant | Dá para transplantar jovem, mas a semeadura direta é mais simples e ele não gosta de uma parada. Se mudar, faça pequeno e regue.
+pt-br harvest | Tire as folhas de fora e deixe o miolo, ou corte a planta enquanto a folha estiver tenra. Um talo floral que sobe quer dizer que a cultura acaba e fica amarga.
+pt-br tips | O calor e os dias que se alongam disparam o espigamento // Uma semeadura de fim de verão quer sombra até o solo esfriar // Não confunda com o espinafre-da-nova-zelândia, que gosta de calor
+pt-br region | Em clima quente servem as bordas frescas do ano. A primavera do sul não é março. A cultura de inverno vai em clima marítimo ameno e falha onde o solo congela de verdade sem cobertura.
+pt-br lore | Os almanaques põem as de folha na lua crescente. O tempo fresco decide se a semeadura vale a pena.
+ja name | ホウレンソウ
+ja title | ホウレンソウをいつまくか
+ja summary | ホウレンソウは涼しい季節の葉ものです。暑さと日の長さでトウが立ちます。早春と、秋に向けた晩夏にまき、いちばん暑い週にはまきません。
+ja sow | 土が耕せるようになったら、湿った土に深さおよそ1 cmでまきます。夏の暑さより、涼しい土の方が発芽します。詰まらないよう間引きます。
+ja transplant | 若い苗なら植え替えできますが、直まきの方が簡単で、生育の止まりを嫌います。移すなら小さいうちに水をやります。
+ja harvest | 外葉を採って成長点を残すか、葉が柔らかいうちに株を切ります。花茎が伸びたら収穫は終わりに近く、苦くなります。
+ja tips | 暑さと日が長くなることがトウ立ちを起こす // 晩夏の種まきは、地温が下がるまで遮光する // 暑さを好むツルナ（ニュージーランドホウレンソウ）と混同しない
+ja region | 暑い気候で使えるのは一年の涼しい端です。南半球の春は三月ではありません。冬作は穏やかな海洋性気候で成り、覆いなしに土が深く凍る土地では失敗します。
+ja lore | 農事暦は葉ものを満ちていく月に置きます。まきに値するかは、涼しい天気が決めます。
+@@ cabbage | vegetable | wax | umn-cabbage,lore | seedlings,harvest
+en name | Cabbage
+en title | When to sow and plant cabbage
+en summary | Cabbage is a cool-season brassica. Start spring plants indoors about four to six weeks before the last frost, or sow in midsummer for an autumn head.
+en sow | Sow shallowly. For spring, raise sturdy seedlings in cool, bright conditions, not in a hot room that makes them lank. For autumn, sow in midsummer so the heads form as the weather cools.
+en transplant | Plant at the same depth, firm the soil, and water in. Space them properly: a cramped cabbage makes a poor head. Protect young plants from cabbageworms if they are a local problem.
+en harvest | Cut the head when it is firm under a gentle squeeze. A head left after it splits in heavy rain stores badly. Cool it promptly if you are keeping it.
+en tips | In places where clubroot is known, local advice usually includes a higher soil pH and a rotation, not a moon phase // Do not plant brassicas in the same bed year after year // Netting beats spraying as a first defence against caterpillars
+en region | Spring and autumn crop in temperate climates. In hot regions, grow it in the cool season. Southern-hemisphere autumn is around March to May, which is when many of those gardens plant it.
+en lore | Almanacs group cabbage with above-ground leaves and the waxing moon. Firm heads depend on cool weather and spacing.
+ru name | Капуста
+ru title | Когда сеять и высаживать капусту
+ru summary | Капуста — культура прохлады из семейства капустных. Весеннюю рассаду начинайте за четыре–шесть недель до последнего заморозка или сейте в середине лета для осеннего кочана.
+ru sow | Сейте неглубоко. Для весны растите крепкую рассаду в прохладе и на свету, а не в жаркой комнате, где она вытягивается. Для осени сейте в середине лета, чтобы кочан завязался на похолодании.
+ru transplant | Сажайте на ту же глубину, обожмите почву и полейте. Расстояние важно: тесной капусте не завязать хороший кочан. Где водятся гусеницы, молодые растения придётся защищать.
+ru harvest | Срезайте кочан, когда он упругий при лёгком сжатии. Кочан, который после ливня треснул, хранится плохо. Если храните, быстро охладите.
+ru tips | Где известна кила, местный совет обычно про более высокий pH и севооборот, а не про фазу Луны // Не сажайте капустные на одну грядку год за годом // Сетка против гусениц лучше, чем сразу опрыскивание
+ru region | В умеренном климате это весна и осень. В жарких краях её растят в прохладный сезон. Осень южного полушария — примерно март–май, тогда её там часто и сажают.
+ru lore | Альманахи относят капусту к надземному листу и к растущей Луне. Плотный кочан зависит от прохлады и расстояния.
+de name | Kohl
+de title | Wann Kohl säen und pflanzen
+de summary | Kohl ist ein Kohlgewächs der kühlen Saison. Frühjahrspflanzen etwa vier bis sechs Wochen vor dem letzten Frost im Haus beginnen, oder im Hochsommer für einen Herbstkopf säen.
+de sow | Flach säen. Für das Frühjahr kräftige Jungpflanzen kühl und hell ziehen, nicht in einem heißen Raum, der sie lang macht. Für den Herbst im Hochsommer säen, damit die Köpfe bei Abkühlung entstehen.
+de transplant | Gleich tief setzen, die Erde andrücken und angießen. Abstand halten: enger Kohl gibt einen schlechten Kopf. Wo Raupen üblich sind, die jungen Pflanzen schützen.
+de harvest | Den Kopf schneiden, wenn er bei leichtem Druck fest ist. Ein Kopf, der nach starkem Regen platzt, lagert schlecht. Zum Lagern rasch kühlen.
+de tips | Wo Kohlhernie bekannt ist, rät die örtliche Beratung meist zu höherem pH und Fruchtfolge, nicht zu einer Mondphase // Kohlgewächse nicht Jahr für Jahr ins selbe Beet // Ein Netz ist die erste Abwehr gegen Raupen, nicht gleich die Spritze
+de region | In gemäßigtem Klima Frühjahr und Herbst. In heißen Regionen in der kühlen Saison. Der Herbst der Südhalbkugel liegt etwa von März bis Mai, dann pflanzen dort viele Gärten.
+de lore | Almanache stellen Kohl zum oberirdischen Blatt und zum zunehmenden Mond. Feste Köpfe hängen an Kühle und Abstand.
+es name | Coles
+es title | Cuándo sembrar y plantar coles
+es summary | La col es una brassica de temporada fresca. Empieza las de primavera bajo techo unas cuatro o seis semanas antes de la última helada, o siembra en pleno verano para un repollo de otoño.
+es sow | Siembra superficial. Para la primavera, cría plantones firmes en sitio fresco y luminoso, no en una habitación caliente que los ahila. Para el otoño, siembra en pleno verano para que la pella se forme al refrescar.
+es transplant | Planta a la misma profundidad, afirma la tierra y riega. El marco importa: una col apretada no hace buena pella. Donde hay orugas, protege las plantas jóvenes.
+es harvest | Corta la pella cuando esté firme a una presión suave. Una pella que se abre tras una lluvia fuerte se guarda mal. Si la guardas, enfríala pronto.
+es tips | Donde se conoce la hernia de la col, el consejo local suele ser un pH más alto y rotación, no una fase lunar // No repitas brasicas en el mismo bancal año tras año // Una malla es la primera defensa contra orugas, no el tratamiento
+es region | En clima templado, primavera y otoño. En regiones cálidas, en la estación fresca. El otoño del sur cae hacia marzo a mayo, y muchos huertos de allí la plantan entonces.
+es lore | Los almanaques la agrupan con las hojas de superficie y la luna creciente. Las pellas firmes dependen del fresco y del marco.
+fr name | Choux
+fr title | Quand semer et planter les choux
+fr summary | Le chou est une brassicacée de saison fraîche. Démarrez les plants de printemps à l’abri environ quatre à six semaines avant la dernière gelée, ou semez en plein été pour une pomme d’automne.
+fr sow | Semez en surface. Pour le printemps, élevez des plants trapus au frais et à la lumière, pas dans une pièce chaude qui les étiole. Pour l’automne, semez en plein été afin que la pomme se forme quand il fraîchit.
+fr transplant | Plantez à la même profondeur, tassez et arrosez. L’écart compte : un chou serré ne fait pas une bonne pomme. Là où les chenilles sont courantes, protégez les jeunes plants.
+fr harvest | Coupez la pomme quand elle est ferme sous une pression légère. Une pomme fendue après une forte pluie se conserve mal. Si vous la gardez, refroidissez-la vite.
+fr tips | Là où la hernie du chou est connue, le conseil local porte en général sur un pH plus haut et une rotation, pas sur une phase // Ne remettez pas des brassicacées au même carré chaque année // Un filet est la première défense contre les chenilles
+fr region | En climat tempéré, printemps et automne. En région chaude, pendant la saison fraîche. L’automne du sud tombe vers mars–mai, et beaucoup de jardins d’là-bas le plantent alors.
+fr lore | Les almanachs le rangent parmi les feuilles aériennes et la lune croissante. Les pommes fermes dépendent du frais et de l’écartement.
+it name | Cavoli
+it title | Quando seminare e piantare i cavoli
+it summary | Il cavolo è una brassica da stagione fresca. Avvia le piante di primavera al riparo circa quattro–sei settimane prima dell’ultima gelata, oppure semina in piena estate per una testa d’autunno.
+it sow | Semina in superficie. Per la primavera, cresci piantine robuste al fresco e alla luce, non in una stanza calda che le fila. Per l’autunno, semina in piena estate perché la testa si formi quando rinfresca.
+it transplant | Metti alla stessa profondità, premi il suolo e annaffia. La distanza conta: un cavolo stretto non fa una buona testa. Dove ci sono bruchi, proteggi le piante giovani.
+it harvest | Taglia la testa quando è soda a una pressione leggera. Una testa che si spacca dopo una pioggia forte si conserva male. Se la tieni, raffreddala in fretta.
+it tips | Dove è nota l’ernia del cavolo, il consiglio locale di solito parla di pH più alto e rotazione, non di una fase // Non ripetere le brassiche nello stesso letto ogni anno // Una rete è la prima difesa contro i bruchi
+it region | In clima temperato, primavera e autunno. Nelle regioni calde, nella stagione fresca. L’autunno del sud cade verso marzo–maggio, e molti orti di là lo piantano allora.
+it lore | Gli almanacchi lo mettono tra le foglie fuori terra e la luna crescente. Le teste sode dipendono dal fresco e dalla distanza.
+pt-br name | Repolhos
+pt-br title | Quando semear e plantar repolho
+pt-br summary | O repolho é uma brássica de estação fresca. Comece as plantas de primavera sob abrigo cerca de quatro a seis semanas antes da última geada, ou semeie no meio do verão para uma cabeça de outono.
+pt-br sow | Semeie raso. Para a primavera, crie mudas firmes em lugar fresco e claro, não num cômodo quente que as estiole. Para o outono, semeie no meio do verão para a cabeça formar quando esfriar.
+pt-br transplant | Plante na mesma profundidade, firme a terra e regue. O espaço importa: um repolho apertado não faz boa cabeça. Onde há lagartas, proteja as plantas jovens.
+pt-br harvest | Corte a cabeça quando estiver firme a um aperto leve. Uma cabeça que racha depois de chuva forte guarda mal. Se for guardar, esfrie logo.
+pt-br tips | Onde a hérnia das brássicas é conhecida, o conselho local em geral fala de pH mais alto e rotação, não de fase da Lua // Não repita brássicas no mesmo canteiro todo ano // Uma tela é a primeira defesa contra lagartas
+pt-br region | Em clima temperado, primavera e outono. Em região quente, na estação fresca. O outono do sul cai por volta de março a maio, e muitas hortas de lá o plantam então.
+pt-br lore | Os almanaques o agrupam com as folhas de superfície e a lua crescente. Cabeças firmes dependem do fresco e do espaçamento.
+ja name | キャベツ
+ja title | キャベツをいつまき、いつ植えるか
+ja summary | キャベツは涼しい季節のアブラナ科です。春作用は終霜のおよそ四〜六週前に室内で始め、秋の結球には盛夏にまきます。
+ja sow | 浅くまきます。春は、徒長させる暑い部屋ではなく、涼しく明るい場所でがっしりした苗にします。秋は、涼しくなる頃に結球するよう盛夏にまきます。
+ja transplant | 同じ深さに植え、土を押さえて水をやります。間隔が大事です。詰まると良い球になりません。青虫が出る土地では、若い株を守ります。
+ja harvest | 軽く押して締まっていたら切ります。大雨のあと割れた球は保存に向きません。保存するなら早く冷やします。
+ja tips | 根こぶ病がある土地では、現地の助言は月相ではなく、高めのpHと輪作であることが多い // アブラナ科を毎年同じ畝に植えない // 青虫への最初の備えはネットで、すぐに薬ではない
+ja region | 温帯では春と秋です。暑い地域では涼しい季節に育てます。南半球の秋はおよそ三月から五月で、そこの畑が多く植える時期です。
+ja lore | 農事暦は地上の葉ものと満ちていく月に分類します。締まった球は、涼しさと間隔によります。
+@@ broccoli | vegetable | wax | umn-broccoli,lore | seedlings,harvest
+en name | Broccoli
+en title | When to sow broccoli and cut the head
+en summary | Broccoli prefers cool weather. Start it like cabbage, about five to seven weeks before the last frost for a spring crop, or in midsummer for autumn.
+en sow | Sow shallowly and grow the seedlings cool and bright. Heat at the seedling stage makes weak plants that bolt early.
+en transplant | Plant at the same depth and give each plant room. Water in. A checked transplant in hot weather often buttons: it makes a tiny head and stops.
+en harvest | Cut the central head while the buds are still tight and green, before any yellow flower shows. Side shoots follow on many varieties if you leave the plant.
+en tips | Yellow flowers mean you are late // Buttoning is usually stress, especially heat or a long check, not a moon phase // Do not follow last year’s cabbage in the same bed
+en region | Autumn crops are often easier than spring ones in climates with a hot early summer. In the southern hemisphere, sow for the cool season there. It is a poor crop in constant lowland heat.
+en lore | Almanacs treat the head as an above-ground crop and suggest the waxing moon. Tight buds depend on cool weather.
+ru name | Брокколи
+ru title | Когда сеять брокколи и срезать головку
+ru summary | Брокколи любит прохладу. Ведите её как капусту: за пять–семь недель до последнего заморозка для весны или в середине лета для осени.
+ru sow | Сейте неглубоко и держите рассаду в прохладе и на свету. Жара на стадии рассады даёт слабые растения, которые рано зацветают.
+ru transplant | Сажайте на ту же глубину и дайте место. Полейте. Заторможенная в жару рассада часто даёт крошечную головку и останавливается.
+ru harvest | Срезайте центральную головку, пока бутоны плотные и зелёные, до жёлтого цветка. У многих сортов после этого идут боковые побеги, если куст оставить.
+ru tips | Жёлтые цветки значат, что вы опоздали // Мелкая головка — обычно стресс, жара или долгая остановка, а не фаза Луны // Не сажайте после прошлогодней капусты на ту же грядку
+ru region | В климате с жарким началом лета осенний урожай часто проще весеннего. В южном полушарии сейте к тамошнему прохладному сезону. В постоянной низинной жаре культура плоха.
+ru lore | Альманахи относят головку к надземному урожаю и советуют растущую Луну. Плотные бутоны зависят от прохлады.
+de name | Brokkoli
+de title | Wann Brokkoli säen und die Krone schneiden
+de summary | Brokkoli mag kühles Wetter. Wie Kohl beginnen, etwa fünf bis sieben Wochen vor dem letzten Frost für das Frühjahr, oder im Hochsommer für den Herbst.
+de sow | Flach säen und die Jungpflanzen kühl und hell ziehen. Hitze im Jungpflanzenstadium gibt schwache Pflanzen, die früh schossen.
+de transplant | Gleich tief setzen und Platz geben. Angießen. Eine stockende Pflanze bei Hitze bildet oft nur eine winzige Krone und hört auf.
+de harvest | Die Mittelkrone schneiden, solange die Knospen fest und grün sind, bevor eine gelbe Blüte zeigt. Bei vielen Sorten folgen Seitentriebe, wenn die Pflanze stehen bleibt.
+de tips | Gelbe Blüten heißen: zu spät // Eine Winzkrone ist meist Stress, Hitze oder ein langer Stopp, keine Mondphase // Nicht nach vorjährigem Kohl ins selbe Beet
+de region | Wo der Frühsommer heiß ist, gelingt der Herbst oft leichter als das Frühjahr. Auf der Südhalbkugel zur dortigen kühlen Saison säen. In ständiger Tieflandhitze taugt er schlecht.
+de lore | Almanache zählen die Krone zur oberirdischen Ernte und nennen den zunehmenden Mond. Feste Knospen hängen an der Kühle.
+es name | Brócoli
+es title | Cuándo sembrar brócoli y cortar la pella
+es summary | El brócoli prefiere el tiempo fresco. Empiézalo como la col, unas cinco o siete semanas antes de la última helada para la primavera, o en pleno verano para el otoño.
+es sow | Siembra superficial y cría los plantones frescos y con luz. El calor en el semillero da plantas débiles que se espigan pronto.
+es transplant | Planta a la misma profundidad y da espacio. Riega. Un trasplante frenado con calor a menudo hace una pella minúscula y se para.
+es harvest | Corta la pella central mientras los botones estén prietos y verdes, antes de que asome una flor amarilla. En muchas variedades salen brotes laterales si dejas la planta.
+es tips | Las flores amarillas quieren decir que llegaste tarde // Una pella diminuta suele ser estrés, calor o un parón largo, no una fase // No sigas a la col del año pasado en el mismo bancal
+es region | Donde el principio del verano es caluroso, el cultivo de otoño suele ser más fácil que el de primavera. En el sur, siembra para la estación fresca de allí. En calor constante de tierras bajas va mal.
+es lore | Los almanaques tratan la pella como cultivo de superficie y proponen la luna creciente. Los botones prietos dependen del fresco.
+fr name | Brocolis
+fr title | Quand semer le brocoli et couper la pomme
+fr summary | Le brocoli préfère le frais. Démarrez-le comme le chou, environ cinq à sept semaines avant la dernière gelée pour le printemps, ou en plein été pour l’automne.
+fr sow | Semez en surface et élevez les plants au frais et à la lumière. La chaleur au stade plant donne des pieds faibles qui montent tôt.
+fr transplant | Plantez à la même profondeur et donnez de la place. Arrosez. Un plant bloqué par la chaleur fait souvent une pomme minuscule et s’arrête.
+fr harvest | Coupez la pomme centrale tant que les boutons sont serrés et verts, avant toute fleur jaune. Chez beaucoup de variétés, des jets latéraux suivent si vous laissez le pied.
+fr tips | Des fleurs jaunes veulent dire que vous êtes en retard // Une pomme minuscule est en général un stress, chaleur ou long arrêt, pas une phase // Ne succédez pas au chou de l’an dernier sur le même carré
+fr region | Là où le début d’été est chaud, l’automne est souvent plus facile que le printemps. Dans l’hémisphère sud, semez pour la saison fraîche de là-bas. En chaleur constante de plaine, il va mal.
+fr lore | Les almanachs traitent la pomme comme une culture aérienne et proposent la lune croissante. Des boutons serrés dépendent du frais.
+it name | Broccoli
+it title | Quando seminare i broccoli e tagliare la testa
+it summary | Il broccolo preferisce il fresco. Avvialo come il cavolo, circa cinque–sette settimane prima dell’ultima gelata per la primavera, o in piena estate per l’autunno.
+it sow | Semina in superficie e cresci le piantine al fresco e alla luce. Il caldo allo stadio di piantina dà piante deboli che montano presto.
+it transplant | Metti alla stessa profondità e dai spazio. Annaffia. Un trapianto bloccato dal caldo spesso fa una testa minuscola e si ferma.
+it harvest | Taglia la testa centrale finché i boccioli sono serrati e verdi, prima di un fiore giallo. In molte varietà seguono getti laterali se lasci la pianta.
+it tips | I fiori gialli vogliono dire che sei in ritardo // Una testa minuscola di solito è stress, caldo o un lungo arresto, non una fase // Non far seguire il cavolo dell’anno scorso nello stesso letto
+it region | Dove l’inizio d’estate è caldo, l’autunno è spesso più facile della primavera. A sud, semina per la stagione fresca di là. Nel caldo costante di pianura va male.
+it lore | Gli almanacchi trattano la testa come coltura fuori terra e indicano la luna crescente. I boccioli serrati dipendono dal fresco.
+pt-br name | Brócolis
+pt-br title | Quando semear brócolis e cortar a cabeça
+pt-br summary | O brócolis prefere tempo fresco. Comece como o repolho, cerca de cinco a sete semanas antes da última geada para a primavera, ou no meio do verão para o outono.
+pt-br sow | Semeie raso e crie as mudas no fresco e na luz. Calor na fase de muda dá plantas fracas que espigam cedo.
+pt-br transplant | Plante na mesma profundidade e dê espaço. Regue. Um transplante travado no calor muitas vezes faz uma cabeça minúscula e para.
+pt-br harvest | Corte a cabeça central enquanto os botões estiverem apertados e verdes, antes de qualquer flor amarela. Em muitas variedades vêm brotos laterais se você deixar a planta.
+pt-br tips | Flores amarelas querem dizer que você atrasou // Uma cabeça minúscula em geral é estresse, calor ou uma parada longa, não uma fase // Não suceda o repolho do ano passado no mesmo canteiro
+pt-br region | Onde o começo do verão é quente, o outono costuma ser mais fácil que a primavera. No sul, semeie para a estação fresca de lá. No calor constante de baixada vai mal.
+pt-br lore | Os almanaques tratam a cabeça como cultura de superfície e sugerem a lua crescente. Botões apertados dependem do fresco.
+ja name | ブロッコリー
+ja title | ブロッコリーをいつまき、いつ切るか
+ja summary | ブロッコリーは涼しい天気を好みます。キャベツと同じように、春作用は終霜のおよそ五〜七週前、秋作用は盛夏に始めます。
+ja sow | 浅くまき、苗は涼しく明るく育てます。苗の時期の暑さは、早くトウが立つ弱い株になります。
+ja transplant | 同じ深さに植え、間隔を取り、水をやります。暑さで止まった苗は、小さな花蕾のまま終わることが多いです。
+ja harvest | つぼみがまだ締まって緑のうち、黄色い花が見える前に中心の花蕾を切ります。株を残せば、多くの品種でわき芽が続きます。
+ja tips | 黄色い花は、遅れた合図です // 小さな花蕾は、たいてい暑さや長い生育停止のストレスで、月相ではありません // 前年のキャベツのあとの同じ畝には植えない
+ja region | 初夏が暑い気候では、春より秋の方が作りやすいことが多いです。南半球では、そこの涼しい季節に向けてまきます。低地の常時の暑さには向きません。
+ja lore | 農事暦は花蕾を地上の収穫とし、満ちていく月を勧めます。締まったつぼみは涼しさによります。
+@@ onion | vegetable | wane | umn-onion,lore | harvest
+en name | Onions
+en title | When to plant onions
+en summary | Onions bulb because of day length, not because of the moon. Match long-day, intermediate, or short-day varieties to your latitude, then plant as soon as the soil can be worked.
+en sow | From seed, start indoors 8–10 weeks before planting out in long-winter climates. From sets or transplants, plant in early spring when the soil is workable, or in autumn in mild-winter regions for the types that suit that calendar.
+en transplant | Set transplants no deeper than they grew. Plant sets point up, not buried under a mound. Onions hate weed competition more than most crops.
+en harvest | Lift when the tops fall and the necks soften, then cure in a dry, airy place until the skins rustle. Thick necks store poorly.
+en tips | A long-day onion in a short-day climate, or the reverse, makes leaves and no bulb // Do not hill soil over the bulbs // Cure before storage; damp bulbs rot
+en region | Short-day types suit lower latitudes and are often planted in autumn. Long-day types suit higher latitudes and a spring start. The southern hemisphere reverses the months, not the day-length rule.
+en lore | Almanacs put bulbs on the waning moon. Day length and a weeded bed decide the crop.
+ru name | Лук
+ru title | Когда сажать лук
+ru summary | Лук образует луковицу из-за длины дня, а не из-за Луны. Подберите длиннодневный, средний или короткодневный сорт к своей широте и сажайте, как только почва поддаётся обработке.
+ru sow | Из семян в климате с длинной зимой начинайте в помещении за 8–10 недель до высадки. Севок и рассаду сажайте ранней весной в рабочую почву, а в мягкие зимы осенью — те типы, которым так положено.
+ru transplant | Рассаду не заглубляйте глубже, чем она росла. Севок ставьте верхушкой вверх, не под холмик. Сорняки лук переносит хуже большинства культур.
+ru harvest | Убирайте, когда перо поляжет и шейка размягчится, затем сушите в сухом проветриваемом месте, пока шелуха не зашуршит. Толстая шейка хранится плохо.
+ru tips | Длиннодневный сорт на коротком дне, и наоборот, даёт перо без луковицы // Не окучивайте луковицы землёй // Перед хранением просушите: сырые гниют
+ru region | Короткодневные подходят низким широтам и их часто сажают осенью. Длиннодневные — высоким широтам и весеннему старту. Южное полушарие переворачивает месяцы, но не правило длины дня.
+ru lore | Альманахи ставят луковичные на убывающую Луну. Урожай решают длина дня и грядка без сорняков.
+de name | Zwiebeln
+de title | Wann Zwiebeln stecken
+de summary | Zwiebeln bilden die Zwiebel wegen der Tageslänge, nicht wegen des Mondes. Langtag, Übergang oder Kurztag zur Breite passen, dann stecken, sobald der Boden offen ist.
+de sow | Aus Samen in langen Wintern 8–10 Wochen vor dem Pflanzen im Haus beginnen. Steckzwiebeln und Jungpflanzen im zeitigen Frühjahr in begehbaren Boden, in milden Wintern im Herbst die Typen, denen das entspricht.
+de transplant | Jungpflanzen nicht tiefer setzen, als sie standen. Steckzwiebeln mit der Spitze nach oben, nicht unter einen Hügel. Unkraut vertragen Zwiebeln schlechter als die meisten Kulturen.
+de harvest | Roden, wenn das Laub fällt und der Hals weich wird, dann luftig und trocken dörren, bis die Schalen rascheln. Dicke Hälse lagern schlecht.
+de tips | Eine Langtagssorte im Kurztagsklima, oder umgekehrt, macht Laub und keine Zwiebel // Die Zwiebeln nicht anhäufeln // Vor dem Lager dörren; feuchte Zwiebeln faulen
+de region | Kurztag passt zu niedrigeren Breiten und wird oft im Herbst gesteckt. Langtag zu höheren Breiten und einem Frühlingsstart. Die Südhalbkugel kehrt die Monate um, nicht die Tageslängenregel.
+de lore | Almanache legen Zwiebelgewächse auf den abnehmenden Mond. Tageslänge und ein Beet ohne Unkraut entscheiden die Ernte.
+es name | Cebollas
+es title | Cuándo plantar cebollas
+es summary | La cebolla ahueca el bulbo por la duración del día, no por la Luna. Elige variedad de día largo, intermedio o corto según tu latitud y planta en cuanto se pueda trabajar la tierra.
+es sow | De semilla, en inviernos largos, empieza dentro 8–10 semanas antes de plantar. De bulbillos o plantones, a principios de primavera con el suelo trabajable, o en otoño en inviernos suaves para los tipos que van con ese calendario.
+es transplant | No entierres los plantones más de lo que crecían. Los bulbillos, con la punta arriba, no bajo un montículo. La cebolla soporta peor que casi todo la competencia de las hierbas.
+es harvest | Arranca cuando el tallo se tumbe y el cuello se ablande, y cura en un sitio seco y aireado hasta que las túnicas crujan. Los cuellos gruesos se guardan mal.
+es tips | Una de día largo en clima de día corto, o al revés, hace hoja y no bulbo // No aporques los bulbos // Cura antes de guardar; la cebolla húmeda se pudre
+es region | Las de día corto van a latitudes bajas y a menudo se plantan en otoño. Las de día largo, a latitudes altas y a un inicio de primavera. El sur invierte los meses, no la regla del día.
+es lore | Los almanaques ponen los bulbos en menguante. La duración del día y un bancal sin hierbas deciden la cosecha.
+fr name | Oignons
+fr title | Quand planter les oignons
+fr summary | L’oignon fait son bulbe à cause de la longueur du jour, pas à cause de la Lune. Choisissez jour long, intermédiaire ou court selon votre latitude, puis plantez dès que la terre se travaille.
+fr sow | En graine, dans les hivers longs, démarrez à l’abri 8 à 10 semaines avant la plantation. En bulbilles ou plants, au début du printemps dès que la terre se travaille, ou en automne dans les hivers doux pour les types qui vont avec ce calendrier.
+fr transplant | N’enterrez pas les plants plus qu’ils ne poussaient. Les bulbilles pointe en haut, pas sous une butte. L’oignon supporte mal la concurrence des herbes.
+fr harvest | Arrachez quand les fanes tombent et que le collet mollit, puis faites sécher au sec et à l’air jusqu’à ce que les tuniques froissent. Les cols épais se gardent mal.
+fr tips | Un oignon de jour long en climat de jour court, ou l’inverse, fait des feuilles et pas de bulbe // Ne buttez pas les bulbes // Séchez avant de stocker ; un oignon humide pourrit
+fr region | Le jour court convient aux latitudes basses et se plante souvent en automne. Le jour long, aux latitudes hautes et à un départ de printemps. Le sud inverse les mois, pas la règle de la longueur du jour.
+fr lore | Les almanachs mettent les bulbes en lune décroissante. La longueur du jour et une planche sans herbes décident la récolte.
+it name | Cipolle
+it title | Quando piantare le cipolle
+it summary | La cipolla fa il bulbo per la lunghezza del giorno, non per la Luna. Scegli varietà a giorno lungo, intermedio o corto per la tua latitudine, poi pianta appena la terra si lavora.
+it sow | Da seme, negli inverni lunghi, inizia al riparo 8–10 settimane prima del trapianto. Da bulbilli o piantine, a inizio primavera con suolo lavorabile, o in autunno negli inverni miti per i tipi che vanno con quel calendario.
+it transplant | Non interrare le piantine più di quanto crescevano. I bulbilli con la punta in su, non sotto un cumulo. La cipolla sopporta male le erbe più di quasi ogni altra coltura.
+it harvest | Raccogli quando le foglie si adagiano e il colletto si ammorbidisce, poi falla asciugare in luogo secco e arieggiato finché le tuniche frusciano. I colletti grossi si conservano male.
+it tips | Una a giorno lungo in clima a giorno corto, o il contrario, fa foglia e non bulbo // Non rincalzare i bulbi // Asciuga prima di conservare; la cipolla umida marcisce
+it region | Il giorno corto sta alle latitudini basse e spesso si pianta in autunno. Il giorno lungo, alle latitudini alte e a una partenza di primavera. Il sud rovescia i mesi, non la regola della lunghezza del giorno.
+it lore | Gli almanacchi mettono i bulbi in luna calante. La lunghezza del giorno e un’aiuola senza erbe decidono il raccolto.
+pt-br name | Cebolas
+pt-br title | Quando plantar cebolas
+pt-br summary | A cebola forma o bulbo por causa da duração do dia, não da Lua. Combine variedades de dia longo, intermediário ou curto com a sua latitude e plante assim que der para trabalhar a terra.
+pt-br sow | De semente, em invernos longos, comece sob abrigo 8–10 semanas antes do plantio. De bulbilhos ou mudas, no começo da primavera com solo trabalhável, ou no outono em invernos amenos para os tipos que combinam com esse calendário.
+pt-br transplant | Não enterre as mudas mais fundo do que cresciam. Os bulbilhos com a ponta para cima, não sob um monte. A cebola aguenta pior que a maioria a concorrência do mato.
+pt-br harvest | Arranque quando as folhas tombarem e o pescoço amolecer, e cure em lugar seco e arejado até as túnicas farfalharem. Pescoços grossos guardam mal.
+pt-br tips | Uma de dia longo em clima de dia curto, ou o contrário, faz folha e não bulbo // Não chegue terra por cima dos bulbos // Cure antes de guardar; cebola úmida apodrece
+pt-br region | As de dia curto servem a latitudes mais baixas e muitas vezes se plantam no outono. As de dia longo, a latitudes mais altas e a um começo de primavera. O sul inverte os meses, não a regra do comprimento do dia.
+pt-br lore | Os almanaques põem os bulbos na lua minguante. A duração do dia e um canteiro sem mato decidem a colheita.
+ja name | タマネギ
+ja title | タマネギをいつ植えるか
+ja summary | タマネギが球になるのは日の長さのためで、月のためではありません。長日・中間・短日の品種を緯度に合わせ、土が耕せるようになったら植えます。
+ja sow | 冬が長い土地で種から育てるなら、植え付けの8〜10週前に室内で始めます。セットや苗は、耕せる早春に植えるか、その暦に合う型なら穏やかな冬の土地では秋に植えます。
+ja transplant | 苗は育っていた深さより深く埋めません。セットは尖った側を上にし、土を盛りすぎません。タマネギは、ほとんどの作物より雑草に弱いです。
+ja harvest | 葉が倒れ、首が軟らかくなったら掘り、皮がカサカサするまで風通しのよい乾いた場所で乾かします。首が太いものは保存に向きません。
+ja tips | 短日の土地に長日品種、またはその逆では、葉ばかりで球になりません // 球の上に土を寄せない // 保存の前に乾かす。湿った球は腐る
+ja region | 短日型は低緯度向きで、秋に植えることが多いです。長日型は高緯度と春の開始に向きます。南半球は月が逆になりますが、日長の規則は逆になりません。
+ja lore | 農事暦は球根を欠けていく月に置きます。収穫を決めるのは日の長さと、雑草のない畝です。
