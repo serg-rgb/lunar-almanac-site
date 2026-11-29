@@ -129,7 +129,7 @@ it lore | Gli almanacchi piantano spesso le canne legnose in luna calante. Conta
 pt-br name | Framboesas
 pt-br title | Quando plantar framboesas
 pt-br summary | Plante canas em repouso no começo da primavera onde o inverno é frio, ou no fim do outono onde é ameno. Não plante onde há pouco houve tomate, batata, berinjela ou pimentão se a verticiliose for um risco local.
-pt-br sow | O usual são canas, não um pacote de semente. As de verão frutificam na cana do ano anterior; as de primocana podem frutificar na cana do ano. Saiba o que comprou antes de podar.
+pt-br sow | O usual são canas, não um pacote de semente. As de verão frutificam na cana do ano anterior; as de outono podem frutificar na cana do mesmo ano. Saiba o que comprou antes de podar.
 pt-br transplant | Plante na mesma profundidade, em sol pleno, pensando num suporte. Regue e mantenha a linha sem mato. Não deixe as raízes secarem enquanto planta.
 pt-br harvest | Colha quando a fruta sair limpa do receptáculo e estiver toda colorida. Uma colheita diária no calor baixa o mofo.
 pt-br tips | A poda depende do tipo; cortar todas as canas de uma variedade de verão tira a safra do ano seguinte // Um suporte tira a fruta do solo // Não ignore um lugar que levou culturas sujeitas à murcha
