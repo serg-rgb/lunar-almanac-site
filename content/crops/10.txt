@@ -1,0 +1,292 @@
+@@ pear | fruit | wane | rhs-pear,lore | pruning,harvest
+en name | Pear trees
+en title | When to plant a pear and pick the fruit
+en summary | Plant a dormant pear as you would an apple, graft union above the soil, and check whether it needs a pollination partner. European pears are picked mature but still firm and ripened indoors. Many Asian pears ripen on the tree.
+en sow | Buy a named tree. A seed will not repeat the fruit you ate.
+en transplant | Plant in the dormant season in workable, free-draining soil. Do not bury the graft. Stake in a windy site and keep grass off the trunk.
+en harvest | For a European pear, lift and twist while the fruit is still firm, then ripen it in a cool room. A pear left to go soft on the tree often rots from the core. An Asian pear can be eaten when it colours and sweetens on the tree.
+en tips | Fire blight is a local risk in some regions; choose with local advice // Do not store a bruised pear // Know which kind you planted before you decide it is ready
+en region | Chill and disease pressure vary. Southern-hemisphere dormancy is the local winter. A tree that never gets enough winter cold will not crop well.
+en lore | Almanacs often plant trees on the waning moon. Dormancy and the kind of pear decide the work.
+ru name | Груша
+ru title | Когда сажать грушу и снимать плоды
+ru summary | Спящую грушу сажают как яблоню, прививку над почвой, и проверяют, нужен ли опылитель. Европейские груши снимают зрелыми, но ещё твёрдыми, и дозаривают в помещении. Многие азиатские дозревают на дереве.
+ru sow | Берите именной саженец. Семя не повторит съеденный плод.
+ru transplant | Сажайте в покое, в рабочую дренированную почву. Прививку не заглубляйте. На ветру подвяжите и не пускайте траву к стволу.
+ru harvest | Европейскую грушу приподнимают и поворачивают, пока она ещё твёрдая, затем дозаривают в прохладной комнате. Плод, размягчившийся на дереве, часто гниёт от сердцевины. Азиатскую можно есть, когда она окрасилась и стала сладкой на дереве.
+ru tips | Бактериальный ожог в некоторых краях реален: сорт сверяйте с местным советом // Битую грушу не закладывайте // Прежде чем решить, что плод готов, узнайте, какую грушу посадили
+ru region | Холод и болезни различаются. Покой в южном полушарии — местная зима. Дерево без нужного зимнего холода плодоносит плохо.
+ru lore | Альманахи часто сажают деревья на убывающей Луне. Работу решают покой и тип груши.
+de name | Birnbäume
+de title | Wann einen Birnbaum pflanzen und Birnen pflücken
+de summary | Eine ruhende Birne wie einen Apfel pflanzen, Veredelung über dem Boden, und prüfen, ob ein Befruchter fehlt. Europäische Birnen pflückt man reif, aber noch fest, und lässt sie im Haus nachreifen. Viele asiatische reifen am Baum.
+de sow | Einen benannten Baum kaufen. Ein Samen wiederholt die gegessene Frucht nicht.
+de transplant | In der Ruhe in begehbaren, durchlässigen Boden. Die Veredelung nicht eingraben. Bei Wind anbinden und Gras vom Stamm fernhalten.
+de harvest | Eine europäische Birne heben und drehen, solange sie fest ist, dann in einem kühlen Raum nachreifen lassen. Eine am Baum weich gewordene Birne fault oft vom Kern. Eine asiatische kann man essen, wenn sie am Baum Farbe und Süße hat.
+de tips | Feuerbrand ist in manchen Regionen ein echtes Risiko; die Sorte örtlich abstimmen // Eine stoßverletzte Birne nicht einlagern // Wissen, welche Birne Sie gepflanzt haben, bevor Sie sie für reif halten
+de region | Kältebedarf und Krankheitsdruck unterscheiden sich. Die Ruhe der Südhalbkugel ist der dortige Winter. Ein Baum ohne genug Winterkälte trägt schlecht.
+de lore | Almanache pflanzen Bäume oft am abnehmenden Mond. Ruhe und Birnentyp entscheiden die Arbeit.
+es name | Perales
+es title | Cuándo plantar un peral y recoger las peras
+es summary | Planta un peral en reposo como un manzano, el injerto sobre el suelo, y mira si necesita un polinizador. Las peras europeas se recogen maduras pero aún firmes y se terminan dentro. Muchas peras asiáticas maduran en el árbol.
+es sow | Compra un árbol con nombre. Una semilla no repetirá la fruta que comiste.
+es transplant | Planta en el reposo, en suelo trabajable y que drene. No entierres el injerto. Entutora si hay viento y aparta la hierba del tronco.
+es harvest | Una pera europea se levanta y se gira mientras sigue firme, y luego madura en una habitación fresca. Una pera que se ablanda en el árbol a menudo se pudre desde el corazón. Una asiática se puede comer cuando toma color y dulzor en el árbol.
+es tips | El fuego bacteriano es un riesgo real en algunas regiones; elige con consejo local // No guardes una pera golpeada // Ten claro qué peral plantaste antes de darla por lista
+es region | El frío y las enfermedades varían. El reposo del sur es el invierno de allí. Un árbol sin bastante frío de invierno no produce bien.
+es lore | Los almanaques suelen plantar los árboles en menguante. El reposo y el tipo de pera deciden el trabajo.
+fr name | Poiriers
+fr title | Quand planter un poirier et cueillir les poires
+fr summary | Plantez un poirier en repos comme un pommier, greffe au-dessus du sol, et vérifiez s’il lui faut un pollinisateur. Les poires européennes se cueillent mûres mais encore fermes et finissent à l’intérieur. Beaucoup de poires asiatiques mûrissent sur l’arbre.
+fr sow | Achetez un arbre nommé. Une graine ne refera pas le fruit mangé.
+fr transplant | Plantez au repos, en sol travaillable et drainant. N’enterrez pas la greffe. Tuteurez au vent et tenez l’herbe loin du tronc.
+fr harvest | Une poire européenne se soulève et se tourne encore ferme, puis mûrit dans une pièce fraîche. Une poire devenue molle sur l’arbre pourrit souvent depuis le cœur. Une asiatique se mange quand elle prend couleur et sucre sur l’arbre.
+fr tips | Le feu bactérien est un vrai risque dans certaines régions ; choisissez avec un conseil local // Ne conservez pas une poire meurtrie // Sachez quel poirier vous avez planté avant de le croire prêt
+fr region | Le froid et les maladies varient. Le repos du sud est l’hiver de là-bas. Un arbre sans assez de froid d’hiver fructifie mal.
+fr lore | Les almanachs plantent souvent les arbres en lune décroissante. Le repos et le type de poire décident le travail.
+it name | Peri
+it title | Quando piantare un pero e cogliere le pere
+it summary | Pianta un pero in riposo come un melo, innesto sopra il suolo, e controlla se gli serve un impollinatore. Le pere europee si colgono mature ma ancora sode e finiscono al chiuso. Molte pere asiatiche maturano sull’albero.
+it sow | Compra un albero con nome. Un seme non ripeterà il frutto mangiato.
+it transplant | Pianta nel riposo, in terra lavorabile e che dreni. Non interrare l’innesto. Tutora al vento e tieni l’erba lontana dal tronco.
+it harvest | Una pera europea si solleva e si gira ancora soda, poi matura in una stanza fresca. Una pera diventata molle sull’albero spesso marcisce dal cuore. Un’asiatica si mangia quando prende colore e dolcezza sull’albero.
+it tips | Il colpo di fuoco è un rischio reale in alcune regioni; scegli con un consiglio locale // Non conservare una pera ammaccata // Sappi quale pero hai piantato prima di darlo per pronto
+it region | Freddo e malattie variano. Il riposo del sud è l’inverno di là. Un albero senza abbastanza freddo invernale fruttifica male.
+it lore | Gli almanacchi piantano spesso gli alberi in luna calante. Il riposo e il tipo di pera decidono il lavoro.
+pt-br name | Pereiras
+pt-br title | Quando plantar uma pereira e colher as peras
+pt-br summary | Plante uma pereira em repouso como uma macieira, enxerto acima do solo, e veja se precisa de um polinizador. As peras europeias se colhem maduras mas ainda firmes e terminam dentro de casa. Muitas peras asiáticas amadurecem na árvore.
+pt-br sow | Compre uma árvore com nome. Uma semente não repete a fruta comida.
+pt-br transplant | Plante no repouso, em solo trabalhável e que drene. Não enterre o enxerto. Estaque no vento e afaste a grama do tronco.
+pt-br harvest | Uma pera europeia se levanta e se gira ainda firme, e depois amadurece num cômodo fresco. Uma pera que amolece na árvore muitas vezes apodrece a partir do miolo. Uma asiática se come quando ganha cor e doçura na árvore.
+pt-br tips | O fogo bacteriano é um risco real em algumas regiões; escolha com conselho local // Não guarde uma pera amassada // Saiba qual pereira plantou antes de dar por pronta
+pt-br region | Frio e doenças variam. O repouso do sul é o inverno de lá. Uma árvore sem frio de inverno bastante frutifica mal.
+pt-br lore | Os almanaques costumam plantar árvores na minguante. O repouso e o tipo de pera decidem o trabalho.
+ja name | ナシ
+ja title | ナシをいつ植え、いつ採るか
+ja summary | 休眠中のナシはリンゴと同じように、接ぎ目を地面より上にして植えます。受粉相手が要るかも確かめてください。セイヨウナシは熟してもまだ硬いときに採り、室内で追熟します。多くのニホンナシやチュウゴクナシは、木の上で食べ頃になります。
+ja sow | 名前のある木を買います。種は、食べた実を繰り返しません。
+ja transplant | 休眠期に、耕せて水はけのよい土へ植えます。接ぎ目は埋めません。風の場所では支え、幹に草を寄せません。
+ja harvest | セイヨウナシはまだ硬いうちに持ち上げてひねり、涼しい部屋で追熟します。木の上で軟らかくなった実は、芯から腐ることが多いです。アジアのナシは、木の上で色と甘さが出てから食べられます。
+ja tips | 火傷病が問題の地域があります。品種は現地の助言で // 傷んだ実は保存しない // 採り頃を決める前に、植えたナシの種類を知ってください
+ja region | 低温要求と病気の圧力は土地で違います。南半球の休眠はそこの冬です。冬の低温が足りない木は、よく実りません。
+ja lore | 農事暦は木を欠けていく月に植えることが多いです。仕事を決めるのは休眠と、ナシの種類です。
+@@ plum | fruit | wane | rhs-plum,lore | pruning,harvest
+en name | Plum trees
+en title | When to plant a plum and pick the fruit
+en summary | Plant a dormant plum with the graft above the soil. Many European plums set fruit alone; many Japanese plums need a partner. In damp climates, stone fruit is often pruned in summer rather than in a wet winter, because some cankers enter winter cuts.
+en sow | Buy a named tree. A stone from a plum is not a plan for the same fruit.
+en transplant | Plant in the dormant season in workable, free-draining soil. Do not bury the graft. Stake if the site is windy.
+en harvest | Pick when the fruit colours and gives slightly, and comes away with a gentle lift. Washed fruit for storage should be dry before you pack it. Do not store split or stung fruit.
+en tips | Know whether your cultivar needs a pollinator // Do not prune a stone fruit hard in a wet winter if local advice says to wait for summer // Birds and wasps find ripe plums quickly
+en region | Chill and spring frost at blossom time decide the crop. Southern-hemisphere dormancy is the local winter. A late frost on open blossom is a weather problem, not a moon problem.
+en lore | Almanacs often plant trees on the waning moon. The pruning season in a damp climate is a local disease precaution.
+ru name | Слива
+ru title | Когда сажать сливу и снимать плоды
+ru summary | Спящую сливу сажают так, чтобы прививка была над почвой. Многие европейские сливы завязывают плод сами, многим японским нужен партнёр. Во влажном климате косточковые часто обрезают летом, а не в сырую зиму: в зимние срезы входят некоторые раковые инфекции.
+ru sow | Берите именной саженец. Косточка от сливы — не план получить тот же плод.
+ru transplant | Сажайте в покое, в рабочую дренированную почву. Прививку не заглубляйте. На ветру подвяжите.
+ru harvest | Снимайте, когда плод окрасился, слегка подаётся и отходит при лёгком подъёме. Мытые плоды перед закладкой обсушите. Треснувшие и повреждённые не храните.
+ru tips | Узнайте, нужен ли сорту опылитель // Не режьте косточковые сильно в сырую зиму, если местный совет велит ждать лета // Птицы и осы быстро находят спелую сливу
+ru region | Урожай решают холод и весенний заморозок по цвету. Покой в южном полушарии — местная зима. Поздний заморозок по открытому цвету — погодная беда, не лунная.
+ru lore | Альманахи часто сажают деревья на убывающей Луне. Летняя обрезка во влажном климате — местная предосторожность от болезней.
+de name | Pflaumenbäume
+de title | Wann einen Pflaumenbaum pflanzen und pflücken
+de summary | Eine ruhende Pflaume pflanzen, Veredelung über dem Boden. Viele europäische Pflaumen fruchten allein, viele japanische brauchen einen Partner. In feuchtem Klima schneidet man Steinobst oft im Sommer statt in einem nassen Winter, weil manche Krebse in Winterschnitte eindringen.
+de sow | Einen benannten Baum kaufen. Ein Kern aus einer Pflaume ist kein Plan für dieselbe Frucht.
+de transplant | In der Ruhe in begehbaren, durchlässigen Boden. Die Veredelung nicht eingraben. Bei Wind anbinden.
+de harvest | Pflücken, wenn die Frucht Farbe hat, leicht nachgibt und sich bei leichtem Heben löst. Gewaschene Früchte vor dem Lagern trocknen. Geplatzte oder angestochene nicht einlagern.
+de tips | Wissen, ob die Sorte einen Befruchter braucht // Steinobst in einem nassen Winter nicht stark schneiden, wenn die örtliche Beratung den Sommer nennt // Vögel und Wespen finden reife Pflaumen schnell
+de region | Kältebedarf und Spätfrost zur Blüte entscheiden die Ernte. Die Ruhe der Südhalbkugel ist der dortige Winter. Spätfrost auf offener Blüte ist ein Wetterproblem, kein Mondproblem.
+de lore | Almanache pflanzen Bäume oft am abnehmenden Mond. Der Schnittermin in feuchtem Klima ist eine örtliche Vorsicht gegen Krankheit.
+es name | Ciruelos
+es title | Cuándo plantar un ciruelo y recoger las ciruelas
+es summary | Planta un ciruelo en reposo con el injerto sobre el suelo. Muchos ciruelos europeos cuajan solos; muchos japoneses necesitan un compañero. En climas húmedos, el fruto de hueso se poda a menudo en verano y no en un invierno mojado, porque algunos chancros entran por los cortes de invierno.
+es sow | Compra un árbol con nombre. Un hueso de ciruela no es un plan para la misma fruta.
+es transplant | Planta en el reposo, en suelo trabajable y que drene. No entierres el injerto. Entutora si hay viento.
+es harvest | Coge cuando el fruto tenga color, ceda un poco y se suelte con un leve levantamiento. La fruta lavada para guardar debe secarse antes de embalarla. No guardes fruta rajada o picada.
+es tips | Mira si tu cultivar necesita un polinizador // No podes fuerte un fruto de hueso en un invierno húmedo si el consejo local dice esperar al verano // Pájaros y avispas encuentran pronto las ciruelas maduras
+es region | El frío y una helada tardía en la flor deciden la cosecha. El reposo del sur es el invierno de allí. Una helada tardía sobre flor abierta es un problema del tiempo, no de la Luna.
+es lore | Los almanaques suelen plantar los árboles en menguante. La poda de verano en clima húmedo es una precaución local contra enfermedades.
+fr name | Pruniers
+fr title | Quand planter un prunier et cueillir les prunes
+fr summary | Plantez un prunier en repos, greffe au-dessus du sol. Beaucoup de pruniers européens fructifient seuls ; beaucoup de pruniers japonais ont besoin d’un partenaire. En climat humide, les fruits à noyau se taillent souvent en été plutôt que dans un hiver mouillé, parce que certains chancres entrent par les coupes d’hiver.
+fr sow | Achetez un arbre nommé. Un noyau de prune n’est pas un plan pour le même fruit.
+fr transplant | Plantez au repos, en sol travaillable et drainant. N’enterrez pas la greffe. Tuteurez au vent.
+fr harvest | Cueillez quand le fruit a pris couleur, cède un peu et se détache d’un léger soulèvement. Un fruit lavé pour la conservation doit sécher avant d’être rangé. Ne conservez pas un fruit fendu ou piqué.
+fr tips | Sachez si votre cultivar a besoin d’un pollinisateur // Ne taillez pas fort un fruit à noyau dans un hiver mouillé si le conseil local dit d’attendre l’été // Oiseaux et guêpes trouvent vite les prunes mûres
+fr region | Le froid et un gel tardif sur la fleur décident la récolte. Le repos du sud est l’hiver de là-bas. Un gel tardif sur fleur ouverte est un problème de temps, pas de Lune.
+fr lore | Les almanachs plantent souvent les arbres en lune décroissante. La taille d’été en climat humide est une précaution locale contre la maladie.
+it name | Susini
+it title | Quando piantare un susino e cogliere le prugne
+it summary | Pianta un susino in riposo, con l’innesto sopra il suolo. Molti susini europei allegiano da soli; molti giapponesi hanno bisogno di un compagno. Nei climi umidi i frutti a nocciolo si potano spesso d’estate invece che in un inverno bagnato, perché alcuni cancri entrano dai tagli invernali.
+it sow | Compra un albero con nome. Un nocciolo di prugna non è un piano per lo stesso frutto.
+it transplant | Pianta nel riposo, in terra lavorabile e che dreni. Non interrare l’innesto. Tutora al vento.
+it harvest | Cogli quando il frutto ha colore, cede un poco e si stacca con un lieve sollevamento. La frutta lavata da conservare va asciugata prima di riporla. Non conservare frutta spaccata o punta.
+it tips | Sappi se la cultivar ha bisogno di un impollinatore // Non potare forte un frutto a nocciolo in un inverno umido se il consiglio locale dice di aspettare l’estate // Uccelli e vespe trovano in fretta le prugne mature
+it region | Il freddo e una gelata tardiva sul fiore decidono il raccolto. Il riposo del sud è l’inverno di là. Una gelata tardiva su fiore aperto è un problema di tempo, non di Luna.
+it lore | Gli almanacchi piantano spesso gli alberi in luna calante. La potatura estiva in clima umido è una precauzione locale contro le malattie.
+pt-br name | Ameixeiras
+pt-br title | Quando plantar uma ameixeira e colher as ameixas
+pt-br summary | Plante uma ameixeira em repouso, com o enxerto acima do solo. Muitas ameixeiras europeias frutificam sozinhas; muitas japonesas precisam de uma companheira. Em clima úmido, a fruta de caroço muitas vezes se poda no verão e não num inverno molhado, porque alguns cancros entram pelos cortes de inverno.
+pt-br sow | Compre uma árvore com nome. Um caroço de ameixa não é um plano para a mesma fruta.
+pt-br transplant | Plante no repouso, em solo trabalhável e que drene. Não enterre o enxerto. Estaque no vento.
+pt-br harvest | Colha quando a fruta tiver cor, ceder um pouco e sair com um leve levantamento. Fruta lavada para guardar deve secar antes de ser embalada. Não guarde fruta rachada ou picada.
+pt-br tips | Saiba se a cultivar precisa de um polinizador // Não pode forte uma fruta de caroço num inverno úmido se o conselho local mandar esperar o verão // Pássaros e vespas acham logo as ameixas maduras
+pt-br region | O frio e uma geada tardia na flor decidem a safra. O repouso do sul é o inverno de lá. Uma geada tardia sobre flor aberta é um problema do tempo, não da Lua.
+pt-br lore | Os almanaques costumam plantar árvores na minguante. A poda de verão em clima úmido é uma precaução local contra doença.
+ja name | スモモ
+ja title | スモモをいつ植え、いつ採るか
+ja summary | 休眠中のスモモは、接ぎ目を地面より上にして植えます。多くのヨーロッパスモモは一本で実りますが、多くのニホンスモモには相手が要ります。湿った気候では、核果は濡れた冬より夏に剪定することが多いです。冬の切り口から入るがんしゅ病があるためです。
+ja sow | 名前のある木を買います。スモモの核は、同じ実の計画にはなりません。
+ja transplant | 休眠期に、耕せて水はけのよい土へ植えます。接ぎ目は埋めません。風の場所では支えます。
+ja harvest | 色づき、少し柔らかく、軽く持ち上げて取れるときに採ります。保存のために洗った実は、詰める前に乾かします。割れた実や虫の入った実は保存しません。
+ja tips | 品種に受粉相手が要るか知ってください // 現地が夏まで待てと言うなら、核果を濡れた冬に強く剪定しない // 熟したスモモは、鳥とスズメバチが早く見つけます
+ja region | 収穫を決めるのは低温と、開花時の遅霜です。南半球の休眠はそこの冬です。開いた花への遅霜は天気の問題で、月の問題ではありません。
+ja lore | 農事暦は木を欠けていく月に植えることが多いです。湿った気候での夏の剪定は、病気への現地の用心です。
+@@ pothos | houseplant | wax | rhs-house,aspca-pothos,lore | watering
+en name | Pothos
+en title | When to repot a pothos
+en summary | Pothos (Epipremnum aureum) is a houseplant. Repot it when roots fill the pot and the mix dries out very fast, in the season when it is growing, not on a date from this calendar. It is toxic to cats and dogs if chewed.
+en sow | It is started from cuttings of healthy stem with a node, not from a seed packet. Keep the cutting in a draining mix, not in a jar forever.
+en transplant | Move it to a pot one size up, with the stem at the same depth. Do not pot into a huge container of wet mix. Water when the top of the mix is dry.
+en harvest | There is no food harvest. Trim long vines if you want a bushier plant. Wash your hands after handling if you have sensitive skin; the sap can irritate.
+en tips | Yellow leaves are often too much water, too little light, or a cold draught // The ASPCA lists devil’s ivy as toxic to dogs and cats // A lunar watering day does not tell you the mix is dry
+en region | Indoor light and temperature matter, not the hemisphere’s frost calendar. It wants bright indirect light and dislikes a cold, dark corner.
+en lore | Some houseplant traditions repot foliage plants on the waxing moon. The roots and the mix decide.
+ru name | Эпипремнум
+ru title | Когда пересаживать эпипремнум
+ru summary | Эпипремнум, его же называют потос, — комнатное растение. Пересаживайте, когда корни заполнили горшок и смесь высыхает очень быстро, в сезон роста, а не в дату из этого календаря. При разжёвывании он ядовит для кошек и собак.
+ru sow | Его начинают с черенка здорового стебля с узлом, не из пакета семян. Черенок держите в дренирующей смеси, а не вечно в банке.
+ru transplant | Перенесите в горшок на один размер больше, стебель на той же глубине. Не сажайте в огромный контейнер мокрой смеси. Поливайте, когда верх смеси просох.
+ru harvest | Съедобного урожая нет. Длинные плети подрезайте, если хотите более кустистое растение. При чувствительной коже мойте руки: сок может раздражать.
+ru tips | Жёлтые листья — часто избыток воды, мало света или холодный сквозняк // ASPCA относит «дьявольский плющ» к ядовитым для собак и кошек // Лунный день полива не сообщает, что смесь сухая
+ru region | Важны комнатный свет и температура, а не календарь заморозков полушария. Ему нужен яркий рассеянный свет, тёмный холодный угол не подходит.
+ru lore | Некоторые домашние традиции пересаживают лиственные в растущую Луну. Решают корни и смесь.
+de name | Efeutute
+de title | Wann eine Efeutute umtopfen
+de summary | Die Efeutute (Epipremnum aureum) ist eine Zimmerpflanze. Umtopfen, wenn die Wurzeln den Topf füllen und die Erde sehr schnell trocknet, in der Wachstumszeit, nicht an einem Datum dieses Kalenders. Gekaut ist sie für Katzen und Hunde giftig.
+de sow | Sie beginnt als Steckling eines gesunden Triebs mit Knoten, nicht aus der Saattüte. Den Steckling in durchlässige Erde setzen, nicht dauerhaft ins Glas.
+de transplant | In einen Topf eine Nummer größer, den Trieb gleich tief. Nicht in einen riesigen Kübel nasser Erde. Gießen, wenn die Oberfläche trocken ist.
+de harvest | Es gibt keine Speiseernte. Lange Ranken kürzen, wenn Sie eine buschigere Pflanze wollen. Bei empfindlicher Haut danach die Hände waschen; der Saft kann reizen.
+de tips | Gelbe Blätter sind oft zu viel Wasser, zu wenig Licht oder ein kalter Zug // Die ASPCA führt die Efeutute als giftig für Hunde und Katzen // Ein Mondgießtag sagt nicht, dass die Erde trocken ist
+de region | Zimmerlicht und Temperatur zählen, nicht der Frostkalender der Halbkugel. Sie will helles, indirektes Licht und mag keine kalte, dunkle Ecke.
+de lore | Manche Zimmerpflanzentraditionen topfen Blattpflanzen am zunehmenden Mond um. Wurzeln und Erde entscheiden.
+es name | Potos
+es title | Cuándo trasplantar un poto
+es summary | El poto (Epipremnum aureum) es una planta de interior. Trasplántalo cuando las raíces llenen la maceta y el sustrato se seque muy rápido, en la temporada en que crece, no en una fecha de este calendario. Si se muerde, es tóxico para gatos y perros.
+es sow | Se empieza de un esqueje de tallo sano con un nudo, no de un sobre. Ten el esqueje en una mezcla que drene, no para siempre en un tarro.
+es transplant | Pásalo a una maceta un tamaño mayor, el tallo a la misma profundidad. No lo metas en un tiesto enorme de mezcla mojada. Riega cuando la superficie esté seca.
+es harvest | No hay cosecha comestible. Recorta los tallos largos si quieres una planta más tupida. Si tienes la piel sensible, lávate las manos: la savia puede irritar.
+es tips | Las hojas amarillas suelen ser demasiada agua, poca luz o una corriente fría // La ASPCA lista la hiedra del diablo como tóxica para perros y gatos // Un día lunar de riego no dice que el sustrato esté seco
+es region | Importan la luz y la temperatura de dentro, no el calendario de heladas del hemisferio. Quiere luz brillante indirecta y no un rincón frío y oscuro.
+es lore | Algunas tradiciones de interior trasplantan las de hoja en creciente. Deciden las raíces y el sustrato.
+fr name | Pothos
+fr title | Quand rempoter un pothos
+fr summary | Le pothos (Epipremnum aureum) est une plante d’intérieur. Rempotez-le quand les racines remplissent le pot et que le mélange sèche très vite, dans la saison où il pousse, pas à une date de ce calendrier. S’il est mâché, il est toxique pour les chats et les chiens.
+fr sow | On le démarre d’une bouture de tige saine avec un nœud, pas d’un sachet. Gardez la bouture dans un mélange drainant, pas pour toujours dans un bocal.
+fr transplant | Passez-le dans un pot d’une taille au-dessus, la tige à la même profondeur. Ne le mettez pas dans un énorme contenant de mélange mouillé. Arrosez quand le dessus est sec.
+fr harvest | Il n’y a pas de récolte à manger. Raccourcissez les longues tiges si vous voulez une plante plus touffue. Peau sensible : lavez-vous les mains, la sève peut irriter.
+fr tips | Les feuilles jaunes sont souvent trop d’eau, trop peu de lumière ou un courant froid // L’ASPCA classe le lierre du diable comme toxique pour chiens et chats // Un jour lunaire d’arrosage ne dit pas que le mélange est sec
+fr region | La lumière et la température de la pièce comptent, pas le calendrier de gel de l’hémisphère. Il veut une lumière vive indirecte, pas un coin froid et sombre.
+fr lore | Certaines traditions d’intérieur rempotent les plantes à feuilles en lune croissante. Les racines et le mélange décident.
+it name | Potos
+it title | Quando rinvasare un potos
+it summary | Il potos (Epipremnum aureum) è una pianta da interno. Rinvasalo quando le radici riempiono il vaso e il miscuglio si asciuga molto in fretta, nella stagione in cui cresce, non in una data di questo calendario. Se masticato, è tossico per gatti e cani.
+it sow | Si avvia da una talea di fusto sano con un nodo, non da una busta. Tieni la talea in un miscuglio che dreni, non per sempre in un barattolo.
+it transplant | Passalo in un vaso di una misura in più, il fusto alla stessa profondità. Non metterlo in un contenitore enorme di miscuglio bagnato. Annaffia quando la superficie è asciutta.
+it harvest | Non c’è un raccolto da mangiare. Accorcia i fusti lunghi se vuoi una pianta più folta. Pelle sensibile: lavati le mani, la linfa può irritare.
+it tips | Le foglie gialle spesso sono troppa acqua, poca luce o una corrente fredda // L’ASPCA elenca l’edera del diavolo come tossica per cani e gatti // Un giorno lunare di annaffiatura non dice che il miscuglio è asciutto
+it region | Contano la luce e la temperatura della stanza, non il calendario delle gelate dell’emisfero. Vuole luce viva indiretta, non un angolo freddo e buio.
+it lore | Alcune tradizioni da interno rinvasano le piante da foglia in luna crescente. Decidono le radici e il miscuglio.
+pt-br name | Jiboia
+pt-br title | Quando replantar uma jiboia
+pt-br summary | A jiboia (Epipremnum aureum) é planta de interior. Replante quando as raízes encherem o vaso e o substrato secar muito rápido, na estação em que ela cresce, não numa data deste calendário. Se mastigada, é tóxica para gatos e cães.
+pt-br sow | Começa de uma estaca de caule sadio com um nó, não de um pacote. Mantenha a estaca numa mistura que drene, não para sempre num vidro.
+pt-br transplant | Passe para um vaso um tamanho acima, o caule na mesma profundidade. Não ponha num recipiente enorme de mistura molhada. Regue quando o topo estiver seco.
+pt-br harvest | Não há colheita para comer. Encurte os caules longos se quiser uma planta mais cheia. Pele sensível: lave as mãos, a seiva pode irritar.
+pt-br tips | Folhas amarelas muitas vezes são água demais, luz de menos ou uma corrente fria // A ASPCA lista a hera-do-diabo como tóxica para cães e gatos // Um dia lunar de rega não diz que a mistura está seca
+pt-br region | Importam a luz e a temperatura de dentro, não o calendário de geadas do hemisfério. Quer luz forte indireta, não um canto frio e escuro.
+pt-br lore | Algumas tradições de interior replantam as de folha na crescente. As raízes e a mistura decidem.
+ja name | ポトス
+ja title | ポトスをいつ植え替えるか
+ja summary | ポトス（Epipremnum aureum）は室内の植物です。根が鉢いっぱいになり、用土がとても速く乾くとき、育っている季節に植え替えます。この暦の日付ではありません。かむと、猫と犬に有毒です。
+ja sow | 節のある健全な茎の挿し木で始め、種の袋ではありません。挿し木は水はけのある用土に置き、いつまでも瓶の中には置きません。
+ja transplant | 一回り大きい鉢へ、茎は同じ深さで移します。湿った用土の巨大な容器には植えません。用土の表面が乾いたら水をやります。
+ja harvest | 食べられる収穫はありません。茂らせたいなら長いつるを切ります。肌が敏感なら扱ったあと手を洗います。汁が刺激になることがあります。
+ja tips | 黄色い葉は、水のやりすぎ、光不足、冷たい隙間風であることが多い // ASPCA はデビルズ・アイビーを犬と猫に有毒としています // 月の水やりの日は、用土が乾いたとは教えてくれません
+ja region | 室内の光と温度が重要で、半球の霜の暦ではありません。明るい間接光を好み、冷たく暗い隅は嫌いです。
+ja lore | 葉もの室内植物は満ちていく月に植え替える、という言い伝えもあります。決めるのは根と用土です。
+@@ spider-plant | houseplant | wax | rhs-house,aspca-spider,lore | watering
+en name | Spider plants
+en title | When to repot a spider plant
+en summary | Repot a spider plant (Chlorophytum comosum) when it is root-bound and growing, not because a phase says so. The ASPCA lists it as non-toxic to dogs and cats. Brown leaf tips have several ordinary causes.
+en sow | New plants come from the plantlets on the runners, or by dividing a crowded crown. Pot a plantlet once it has roots.
+en transplant | Use a pot with a hole and a mix that drains. Set the crown at the surface. Water when the top of the mix has dried, then let it drain.
+en harvest | There is no food crop. You can pot the babies. A flowering stem is normal, not a sign of decline.
+en tips | Brown tips are often dry air, uneven watering, or minerals in the water, not one single disease // A dark corner makes a thin plant // Do not leave it standing in a saucer of water
+en region | It wants bright indirect light indoors. Hemisphere and frost dates do not set the repotting week.
+en lore | Some traditions repot foliage plants on the waxing moon. The roots decide.
+ru name | Хлорофитум
+ru title | Когда пересаживать хлорофитум
+ru summary | Пересаживайте хлорофитум, когда корни заполнили горшок и он растёт, а не потому, что так велит фаза. ASPCA относит его к неядовитым для собак и кошек. Коричневые кончики листьев имеют несколько обычных причин.
+ru sow | Новые растения берут с деток на усах или делением тесной розетки. Детку сажают, когда у неё уже есть корни.
+ru transplant | Горшок с отверстием и дренирующая смесь. Розетка на поверхности. Поливайте, когда верх смеси просох, и дайте воде стечь.
+ru harvest | Съедобного урожая нет. Деток можно рассадить. Цветонос — норма, а не признак упадка.
+ru tips | Коричневые кончики — часто сухой воздух, неровный полив или соли в воде, а не одна болезнь // Тёмный угол даёт жидкое растение // Не оставляйте его в блюдце с водой
+ru region | Ему нужен яркий рассеянный свет в комнате. Полушарие и даты заморозков не задают неделю пересадки.
+ru lore | Некоторые традиции пересаживают лиственные на растущей Луне. Решают корни.
+de name | Grünlilie
+de title | Wann eine Grünlilie umtopfen
+de summary | Eine Grünlilie (Chlorophytum comosum) umtopfen, wenn sie wurzelvoll ist und wächst, nicht weil eine Phase es sagt. Die ASPCA führt sie als ungiftig für Hunde und Katzen. Braune Blattspitzen haben mehrere gewöhnliche Ursachen.
+de sow | Neue Pflanzen kommen von den Kindeln an den Ausläufern oder vom Teilen einer dichten Rosette. Ein Kindel eintopfen, sobald es Wurzeln hat.
+de transplant | Topf mit Loch und durchlässige Erde. Die Rosette an der Oberfläche. Gießen, wenn die Oberfläche trocken ist, und ablaufen lassen.
+de harvest | Keine Speiseernte. Die Kindel kann man eintopfen. Ein Blütenstiel ist normal, kein Zeichen von Verfall.
+de tips | Braune Spitzen sind oft trockene Luft, ungleichmäßiges Gießen oder Mineralien im Wasser, nicht eine einzelne Krankheit // Eine dunkle Ecke gibt eine dünne Pflanze // Nicht im Untersetzer mit Wasser stehen lassen
+de region | Sie will helles, indirektes Licht im Zimmer. Halbkugel und Frostdaten setzen die Umtopfwoche nicht.
+de lore | Manche Traditionen topfen Blattpflanzen am zunehmenden Mond um. Die Wurzeln entscheiden.
+es name | Cintas
+es title | Cuándo trasplantar una cinta
+es summary | Trasplanta una cinta (Chlorophytum comosum) cuando las raíces llenan la maceta y está creciendo, no porque lo diga una fase. La ASPCA la lista como no tóxica para perros y gatos. Las puntas marrones tienen varias causas corrientes.
+es sow | Las plantas nuevas salen de los hijuelos de los estolones o de dividir una corona apretada. Enmaceta un hijuelo cuando ya tenga raíces.
+es transplant | Maceta con agujero y mezcla que drene. La corona en la superficie. Riega cuando la superficie se haya secado y deja escurrir.
+es harvest | No hay cosecha comestible. Puedes enmacetar los hijuelos. Un tallo floral es normal, no una señal de decadencia.
+es tips | Las puntas marrones suelen ser aire seco, riego irregular o minerales en el agua, no una sola enfermedad // Un rincón oscuro da una planta flaca // No la dejes en un plato con agua
+es region | Quiere luz brillante indirecta dentro. El hemisferio y las heladas no fijan la semana del trasplante.
+es lore | Algunas tradiciones trasplantan las de hoja en creciente. Deciden las raíces.
+fr name | Chlorophytum
+fr title | Quand rempoter un chlorophytum
+fr summary | Rempotez un chlorophytum (Chlorophytum comosum) quand les racines remplissent le pot et qu’il pousse, pas parce qu’une phase le dit. L’ASPCA le classe non toxique pour chiens et chats. Les pointes brunes ont plusieurs causes ordinaires.
+fr sow | Les nouvelles plantes viennent des plantules sur les stolons, ou de la division d’une touffe serrée. Empotez une plantule quand elle a des racines.
+fr transplant | Un pot à trou et un mélange drainant. La touffe en surface. Arrosez quand le dessus a séché, puis laissez égoutter.
+fr harvest | Pas de récolte à manger. Vous pouvez empoter les petits. Une hampe florale est normale, pas un signe de déclin.
+fr tips | Les pointes brunes sont souvent l’air sec, un arrosage irrégulier ou des minéraux dans l’eau, pas une seule maladie // Un coin sombre donne une plante maigre // Ne la laissez pas dans une soucoupe d’eau
+fr region | Elle veut une lumière vive indirecte à l’intérieur. L’hémisphère et les gelées ne fixent pas la semaine du rempotage.
+fr lore | Certaines traditions rempotent les plantes à feuilles en lune croissante. Les racines décident.
+it name | Falangio
+it title | Quando rinvasare un falangio
+it summary | Rinvasa un falangio (Chlorophytum comosum) quando le radici riempiono il vaso e sta crescendo, non perché lo dice una fase. L’ASPCA lo elenca come non tossico per cani e gatti. Le punte brune hanno diverse cause ordinarie.
+it sow | Le piante nuove vengono dalle piantine sugli stoloni, o dalla divisione di una corona fitta. Invasa una piantina quando ha radici.
+it transplant | Un vaso con foro e un miscuglio che dreni. La corona in superficie. Annaffia quando la superficie si è asciugata e lascia scolare.
+it harvest | Non c’è un raccolto da mangiare. Puoi invasare i piccoli. Uno stelo fiorale è normale, non un segno di declino.
+it tips | Le punte brune spesso sono aria secca, annaffiature irregolari o minerali nell’acqua, non una sola malattia // Un angolo buio fa una pianta magra // Non lasciarla in un sottovaso d’acqua
+it region | Vuole luce viva indiretta in casa. L’emisfero e le gelate non fissano la settimana del rinvaso.
+it lore | Alcune tradizioni rinvasano le piante da foglia in luna crescente. Decidono le radici.
+pt-br name | Clorofito
+pt-br title | Quando replantar um clorofito
+pt-br summary | Replante um clorofito (Chlorophytum comosum) quando as raízes encherem o vaso e ele estiver crescendo, não porque uma fase manda. A ASPCA o lista como não tóxico para cães e gatos. Pontas marrons têm várias causas comuns.
+pt-br sow | Plantas novas vêm das mudinhas nos estolões, ou da divisão de uma coroa apertada. Envasar uma mudinha quando ela tiver raízes.
+pt-br transplant | Um vaso com furo e uma mistura que drene. A coroa na superfície. Regue quando o topo secar e deixe escorrer.
+pt-br harvest | Não há colheita para comer. Você pode envasar os filhotes. Uma haste floral é normal, não um sinal de declínio.
+pt-br tips | Pontas marrons muitas vezes são ar seco, rega irregular ou minerais na água, não uma doença só // Um canto escuro faz uma planta magra // Não a deixe num prato com água
+pt-br region | Quer luz forte indireta dentro de casa. O hemisfério e as geadas não marcam a semana do replante.
+pt-br lore | Algumas tradições replantam as de folha na crescente. As raízes decidem.
+ja name | オリヅルラン
+ja title | オリヅルランをいつ植え替えるか
+ja summary | オリヅルラン（Chlorophytum comosum）は、根が鉢いっぱいで育っているときに植え替えます。月相がそう言うからではありません。ASPCA は犬と猫に無毒としています。葉先の褐色には、いくつかの普通の原因があります。
+ja sow | 新しい株はランナーの子株か、混んだ株の株分けです。根の出た子株を鉢に植えます。
+ja transplant | 穴のある鉢と、水の抜ける用土を使います。株元は表面に。用土の表面が乾いたら水をやり、流します。
+ja harvest | 食べられる収穫はありません。子株は鉢に取れます。花茎は普通のことで、衰えの印ではありません。
+ja tips | 褐色の葉先は、乾いた空気、不規則な水やり、水のミネラルであることが多く、一つの病気とは限りません // 暗い隅は貧弱な株になる // 受け皿の水に浸したままにしない
+ja region | 室内の明るい間接光を求めます。半球と霜の日付は、植え替えの週を決めません。
+ja lore | 葉もの室内植物は満ちていく月に植え替える、という言い伝えもあります。決めるのは根です。

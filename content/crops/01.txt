@@ -1,0 +1,147 @@
+# Vegetables, first group. Fields: name, title, summary, sow, transplant, harvest, tips, region, lore.
+@@ tomato | vegetable | wax | umn-tomato,lore | seedlings,watering,harvest
+en name | Tomatoes
+en title | When to sow tomatoes and set them out
+en summary | Sow tomatoes indoors about six to eight weeks before your last spring frost, and plant them outside only after nights stay above about 10 °C. A waxing moon is an optional tradition inside that window, not a substitute for it.
+en sow | Count back from the last frost you expect where you garden. Sow into a moist seed mix and keep pots near 21–27 °C until germination. Bright light keeps seedlings short. Five to six weeks is enough in a warm, bright room; a cool room needs the longer end.
+en transplant | Harden plants for seven to ten days. Set them deeper than they sat in the pot, into soil that has warmed, after frost has passed. Cold, wet ground stalls growth.
+en harvest | Pick when the fruit shows the ripe colour of its variety. Before an autumn frost, bring in full-sized green fruit to finish colouring indoors.
+en tips | Do not start so early that plants flower for weeks in a small pot // Stake indeterminate vines; bush types need less support and ripen in a shorter burst // Where late blight is common, water the soil rather than the leaves
+en region | Short, cool summers need early varieties. In hot, humid climates the crop often does better outside the peak of the rains. In the southern hemisphere, count from your own last frost, which is not in March.
+en lore | Anglo-American almanacs group tomatoes with above-ground fruit and suggest the waxing moon for sowing and transplanting.
+ru name | Томаты
+ru title | Когда сеять помидоры на рассаду и высаживать их
+ru summary | Сейте томаты в помещении примерно за шесть–восемь недель до последнего весеннего заморозка и высаживайте, когда ночи устойчиво теплее около 10 °C. Растущая Луна — необязательная традиция внутри этого окна, а не замена ему.
+ru sow | Отсчитывайте от заморозка, которого вы ждёте у себя, а не от даты в этом календаре. Сейте во влажную смесь и держите около 21–27 °C до всходов. Яркий свет не даёт рассаде вытягиваться. В тёплой светлой комнате хватает пяти–шести недель, в прохладной нужен больший срок.
+ru transplant | Закаливайте семь–десять дней. Сажайте чуть глубже, чем в горшке, в уже прогретую почву после заморозков. Холодная мокрая земля останавливает рост.
+ru harvest | Снимайте плод, когда он наберёт окраску сорта. Перед осенним заморозком занесите домой крупные зелёные плоды: они дозреют в помещении.
+ru tips | Не сейте так рано, чтобы растения неделями цвели в тесном горшке // Индетерминантные кусты подвязывайте; кустовые сорта держатся сами и отдают урожай короче // Где обычен фитофтороз, поливайте почву, а не листья
+ru region | В короткое прохладное лето нужны ранние сорта. В жарком влажном климате урожай часто лучше не в пик дождей. В южном полушарии считайте от своего последнего заморозка: он не в марте.
+ru lore | Англо-американские альманахи относят томат к надземным плодовым культурам и советуют сеять и высаживать на растущей Луне.
+de name | Tomaten
+de title | Wann Tomaten säen und auspflanzen
+de summary | Säen Sie Tomaten etwa sechs bis acht Wochen vor dem letzten Frühlingsfrost im Haus und pflanzen Sie sie erst aus, wenn die Nächte über etwa 10 °C bleiben. Der zunehmende Mond ist eine freiwillige Überlieferung in diesem Fenster, kein Ersatz dafür.
+de sow | Zählen Sie vom Frost zurück, den Sie an Ihrem Ort erwarten. Säen Sie in feuchte Aussaaterde und halten Sie die Töpfe bis zum Auflaufen bei etwa 21–27 °C. Helles Licht hält die Jungpflanzen kurz. Im warmen, hellen Raum reichen fünf bis sechs Wochen, im kühlen Raum eher acht.
+de transplant | Gewöhnen Sie die Pflanzen sieben bis zehn Tage an die Außenluft. Setzen Sie sie etwas tiefer als im Topf, in erwärmten Boden, nach dem Frost. Kalte Nässe stoppt das Wachstum.
+de harvest | Ernten Sie, wenn die Frucht die reife Farbe der Sorte zeigt. Vor dem Herbstfrost holen Sie ausgewachsene grüne Früchte zum Nachreifen ins Haus.
+de tips | Nicht so früh säen, dass die Pflanzen wochenlang im kleinen Topf blühen // Stabtomaten aufbinden; Buschtomaten brauchen weniger Stütze und reifen kürzer // Wo die Krautfäule häufig ist, den Boden gießen, nicht das Laub
+de region | Kurze, kühle Sommer brauchen frühe Sorten. In heißfeuchtem Klima gelingt die Kultur oft außerhalb der Regenhöhe besser. Auf der Südhalbkugel zählen Sie von Ihrem eigenen letzten Frost, nicht vom März.
+de lore | Angloamerikanische Almanache rechnen Tomaten zu den Fruchtgemüsen und legen Aussaat und Pflanzung auf den zunehmenden Mond.
+es name | Tomates
+es title | Cuándo sembrar tomates y trasplantarlos
+es summary | Siembra los tomates bajo techo unas seis u ocho semanas antes de la última helada de primavera y plántalos fuera solo cuando las noches se queden por encima de unos 10 °C. La luna creciente es una tradición opcional dentro de esa ventana, no un sustituto.
+es sow | Cuenta desde la helada que esperas en tu huerto. Siembra en un sustrato húmedo y mantén las macetas cerca de 21–27 °C hasta que nazcan. La luz fuerte evita que las plántulas se alarguen. En una habitación cálida y clara bastan cinco o seis semanas; en una fresca hace falta más.
+es transplant | Aclimata durante siete a diez días. Planta el tallo un poco más profundo que en la maceta, en suelo ya templado, pasada la helada. La tierra fría y empapada frena el crecimiento.
+es harvest | Cosecha cuando el fruto tenga el color maduro de su variedad. Antes de una helada de otoño, entra los frutos verdes ya grandes para que terminen de colorear dentro.
+es tips | No siembres tan pronto que las plantas florezcan semanas en una maceta estrecha // Entutora las de crecimiento indeterminado; las de mata necesitan menos apoyo // Donde el mildiu es habitual, riega el suelo y no las hojas
+es region | Los veranos cortos y frescos piden variedades tempranas. En clima cálido y húmedo el cultivo suele ir mejor fuera del pico de lluvias. En el hemisferio sur cuenta desde tu propia última helada, que no cae en marzo.
+es lore | Los almanaques angloamericanos agrupan el tomate con los frutos de superficie y proponen la luna creciente para sembrar y trasplantar.
+fr name | Tomates
+fr title | Quand semer les tomates et les mettre en place
+fr summary | Semez les tomates à l’abri environ six à huit semaines avant la dernière gelée de printemps, et ne les plantez dehors que lorsque les nuits restent au-dessus d’environ 10 °C. La lune croissante est une tradition facultative dans cette fenêtre, pas un remplacement.
+fr sow | Comptez à partir du gel que vous attendez chez vous. Semez dans un terreau humide et gardez les pots vers 21–27 °C jusqu’à la levée. Une forte lumière garde les plants trapus. Cinq à six semaines suffisent dans une pièce chaude et claire; une pièce fraîche demande plus.
+fr transplant | Endurcissez pendant sept à dix jours. Enterrez la tige un peu plus bas que dans le godet, dans un sol réchauffé, le gel passé. Une terre froide et détrempée bloque la croissance.
+fr harvest | Cueillez quand le fruit a la couleur mûre de sa variété. Avant une gelée d’automne, rentrez les fruits verts déjà gros pour qu’ils finissent de colorer à l’intérieur.
+fr tips | Ne semez pas si tôt que les plants fleurissent pendant des semaines dans un petit pot // Tuteurez les variétés indéterminées; les variétés buissonnantes demandent moins de soutien // Là où le mildiou est courant, arrosez le sol plutôt que le feuillage
+fr region | Les étés courts et frais demandent des variétés précoces. En climat chaud et humide, la culture réussit souvent mieux hors du pic des pluies. Dans l’hémisphère sud, comptez depuis votre propre dernière gelée, qui n’est pas en mars.
+fr lore | Les almanachs anglo-américains classent la tomate parmi les fruits aériens et proposent la lune croissante pour le semis et la plantation. Il s’agit de la phase, pas de la lune montante.
+it name | Pomodori
+it title | Quando seminare i pomodori e metterli a dimora
+it summary | Semina i pomodori al riparo circa sei–otto settimane prima dell’ultima gelata primaverile e mettili fuori solo quando le notti restano sopra i 10 °C circa. La luna crescente è una tradizione facoltativa dentro quella finestra, non un sostituto.
+it sow | Conta dalla gelata che ti aspetti nel tuo orto. Semina in un terriccio umido e tieni i vasi verso 21–27 °C fino alla nascita. La luce forte tiene le piantine basse. In una stanza calda e luminosa bastano cinque o sei settimane; in una fresca ne servono di più.
+it transplant | Abitua le piante all’aria per sette–dieci giorni. Interra il fusto un poco più fondo che nel vaso, in terra già tiepida, passata la gelata. Il suolo freddo e fradicio ferma la crescita.
+it harvest | Raccogli quando il frutto ha il colore maturo della varietà. Prima di una gelata autunnale porta al coperto i frutti verdi già grandi, perché finiscano di colorarsi.
+it tips | Non seminare così presto che le piante fioriscano per settimane in un vaso stretto // Lega le varietà indeterminate; quelle a cespuglio chiedono meno sostegno // Dove la peronospora è comune, bagna il terreno e non le foglie
+it region | Le estati corte e fresche vogliono varietà precoci. In clima caldo e umido la coltura rende spesso meglio fuori dal picco delle piogge. Nell’emisfero sud conta dalla tua ultima gelata, che non cade a marzo.
+it lore | Gli almanacchi angloamericani mettono il pomodoro tra gli ortaggi da frutto e indicano la luna crescente per la semina e il trapianto.
+pt-br name | Tomates
+pt-br title | Quando semear tomates e levá-los para a horta
+pt-br summary | Semeie os tomates sob abrigo cerca de seis a oito semanas antes da última geada da primavera e só plante fora quando as noites ficarem acima de uns 10 °C. A lua crescente é uma tradição opcional dentro dessa janela, não um substituto.
+pt-br sow | Conte a partir da geada que você espera no seu sítio. Semeie num substrato úmido e mantenha os vasos perto de 21–27 °C até nascerem. Luz forte impede que as mudas estiolem. Num cômodo quente e claro bastam cinco ou seis semanas; num fresco, o prazo é maior.
+pt-br transplant | Acostume as plantas por sete a dez dias. Enterre o caule um pouco mais fundo do que no vaso, em solo já aquecido, passada a geada. Terra fria e encharcada trava o crescimento.
+pt-br harvest | Colha quando o fruto mostrar a cor madura da variedade. Antes de uma geada de outono, leve para dentro os frutos verdes já graúdos para terminarem de colorir.
+pt-br tips | Não semeie tão cedo a ponto de as plantas florirem semanas num vaso apertado // Estaque as de crescimento indeterminado; as de moita pedem menos apoio // Onde a requeima é comum, regue o solo e não as folhas
+pt-br region | Verões curtos e frescos pedem variedades precoces. Em clima quente e úmido a cultura costuma ir melhor fora do pico das chuvas. No hemisfério sul, conte da sua própria última geada, que não cai em março. Onde não há geada, use a estação seca e a temperatura da noite.
+pt-br lore | Os almanaques anglo-americanos agrupam o tomate com os frutos de superfície e sugerem a lua crescente para semear e transplantar.
+ja name | トマト
+ja title | トマトをいつまき、いつ植えるか
+ja summary | 春の終霜のおよそ六〜八週前に室内でまき、夜の気温がおおよそ10 °Cを下回らなくなってから外に植えます。満ちていく月は、その期間の中で使う任意の言い伝えであり、霜の代わりにはなりません。
+ja sow | この暦の日付ではなく、自分の畑で予想する終霜から逆算します。湿った用土にまき、発芽まで鉢をおよそ21〜27 °Cに保ちます。明るい光があれば苗は徒長しにくくなります。暖かく明るい部屋なら五〜六週で足りますが、涼しい部屋では長めに見てください。
+ja transplant | 七〜十日間、外の空気に慣らします。霜が終わって地温が上がってから、鉢より少し深植えします。冷たく湿った土では生育が止まります。
+ja harvest | 品種ごとの完熟色になったら採ります。秋の霜の前に、すでに大きくなった青い実は室内で色づかせます。
+ja tips | 狭い鉢の中で何週も花を咲かせるほど早くまかない // 長段取りの品種は誘引する。芯止まり品種は支えが少なく、収穫期間は短め // 疫病が出やすい土地では葉ではなく土に水をやる
+ja region | 夏が短く涼しい土地には早生が向きます。高温多湿の土地では、雨のピークを外した方が育ちやすいことが多いです。南半球では三月ではなく、その土地の終霜から数えてください。霜のない土地では夜温と乾季を目安にします。
+ja lore | 英米の農事暦はトマトを地上の実ものに分類し、種まきと植え付けを満ちていく月に合わせます。
+@@ pepper | vegetable | wax | umn-pepper,lore | seedlings,watering
+en name | Peppers
+en title | When to sow peppers and plant them out
+en summary | Peppers need a longer indoor start than tomatoes, often eight to ten weeks before the last frost, and they want warmer nights before they go outside.
+en sow | Sow indoors in warmth, about 24–29 °C if you can provide it. They are slow. Do not bury the seed deeply. Give strong light once they are up so the stems stay sturdy.
+en transplant | Wait until frost is over and nights are reliably warm, ideally above about 12 °C. Cold nights stall peppers even when tomatoes are coping. Harden them off first. Do not bury the stem as deeply as a tomato.
+en harvest | Pick sweet peppers green, or leave them to the ripe colour of the variety. Hot peppers are usually left until they colour. Regular picking of mature fruit encourages more.
+en tips | A pepper that sits in a cold frame for weeks often never catches up // Too much nitrogen makes leaves at the expense of fruit // Water steadily once they are flowering; a hard drought can drop blossoms
+en region | They need a warm summer. In short seasons choose early, smaller-fruited varieties. In the tropics they fit the warmer, not the wettest, part of the year. Southern-hemisphere sowings count back from that hemisphere’s last frost.
+en lore | Almanacs treat peppers as above-ground fruit and suggest the waxing moon. The temperature of the night matters more.
+ru name | Перец
+ru title | Когда сеять перец и высаживать рассаду
+ru summary | Перцу нужно больше времени в помещении, чем томату: часто восемь–десять недель до последнего заморозка. На улицу его выносят только в устойчиво тёплые ночи.
+ru sow | Сейте в тепле, если можете — около 24–29 °C. Всходит медленно. Не заглубляйте семя. После всходов дайте яркий свет, чтобы стебли не вытягивались.
+ru transplant | Ждите конца заморозков и ночей теплее примерно 12 °C. Холодная ночь останавливает перец даже там, где томат ещё держится. Сначала закалите. Стебель не заглубляют так, как у томата.
+ru harvest | Сладкий перец снимают зелёным или оставляют до окраски сорта. Острый чаще оставляют до цвета. Сбор спелых плодов подталкивает новые.
+ru tips | Перец, который неделями стоит в холоде, часто уже не догоняет // Избыток азота даёт лист вместо плодов // В цветении полив должен быть ровным: резкая засуха сбрасывает цветки
+ru region | Нужно тёплое лето. В коротком сезоне берите ранние и мелкоплодные сорта. В тропиках ему лучше тёплая, а не самая дождливая часть года. В южном полушарии отсчёт идёт от тамошнего заморозка.
+ru lore | Альманахи относят перец к надземным плодовым и советуют растущую Луну. Ночная температура важнее.
+de name | Paprika
+de title | Wann Paprika säen und auspflanzen
+de summary | Paprika braucht länger im Haus als die Tomate, oft acht bis zehn Wochen vor dem letzten Frost, und wärmere Nächte vor dem Auspflanzen.
+de sow | Säen Sie warm, wenn möglich bei etwa 24–29 °C. Die Keimung ist langsam. Legen Sie das Saatgut nicht tief. Helles Licht nach dem Auflaufen hält die Stiele fest.
+de transplant | Warten Sie das Frostende und zuverlässig warme Nächte ab, möglichst über etwa 12 °C. Kalte Nächte stoppen Paprika, auch wenn Tomaten noch mitkommen. Gewöhnen Sie die Pflanzen zuerst ab. Den Stiel nicht so tief setzen wie bei der Tomate.
+de harvest | Paprika kann grün geerntet oder bis zur Sortenfarbe hängen gelassen werden. Scharfe Sorten lässt man meist ausfärben. Regelmäßiges Ernten reifer Früchte fördert neue.
+de tips | Wer wochenlang in der Kälte steht, holt das oft nicht mehr auf // Zu viel Stickstoff macht Blatt statt Frucht // Während der Blüte gleichmäßig gießen; starke Trockenheit wirft Blüten ab
+de region | Es braucht einen warmen Sommer. In kurzen Saisons frühe, kleinfrüchtige Sorten wählen. In den Tropen passt der wärmere, nicht der nasseste Teil des Jahres. Auf der Südhalbkugel vom dortigen letzten Frost zurückzählen.
+de lore | Almanache zählen Paprika zum Fruchtgemüse und nennen den zunehmenden Mond. Die Nachttemperatur wiegt schwerer.
+es name | Pimientos
+es title | Cuándo sembrar pimientos y trasplantarlos
+es summary | El pimiento pide más tiempo bajo techo que el tomate, a menudo ocho o diez semanas antes de la última helada, y noches más cálidas antes de salir al huerto.
+es sow | Siembra en calor, hacia 24–29 °C si puedes. Nace despacio. No entierres la semilla hondo. Con luz fuerte, una vez nacidos, los tallos se quedan firmes.
+es transplant | Espera a que pase la helada y las noches se queden cálidas, mejor por encima de unos 12 °C. Una noche fría frena el pimiento aunque el tomate aguante. Aclimata antes. No entierres el tallo tanto como el del tomate.
+es harvest | El pimiento dulce se cosecha verde o se deja hasta el color de la variedad. El picante suele dejarse colorear. Cosechar los frutos maduros anima a que salgan más.
+es tips | Una planta que pasa semanas al frío a menudo ya no se recupera // El exceso de nitrógeno da hoja en lugar de fruto // En flor, riega con constancia: una sequía brusca tira las flores
+es region | Necesita un verano cálido. En temporadas cortas elige variedades tempranas y de fruto pequeño. En el trópico encaja en la parte cálida, no en la más lluviosa. En el sur, cuenta desde la helada de ese hemisferio.
+es lore | Los almanaques tratan el pimiento como fruto de superficie y proponen la luna creciente. La temperatura de la noche pesa más.
+fr name | Poivrons
+fr title | Quand semer les poivrons et les planter
+fr summary | Le poivron demande plus longtemps à l’abri que la tomate, souvent huit à dix semaines avant la dernière gelée, et des nuits plus chaudes avant la plantation.
+fr sow | Semez au chaud, vers 24–29 °C si vous le pouvez. La levée est lente. N’enfouissez pas la graine. Une forte lumière après la levée garde les tiges fermes.
+fr transplant | Attendez la fin du gel et des nuits vraiment douces, de préférence au-dessus d’environ 12 °C. Une nuit froide bloque le poivron même si la tomate tient encore. Endurcissez d’abord. N’enterrez pas la tige comme celle d’une tomate.
+fr harvest | Le poivron doux se cueille vert ou se laisse aller à la couleur de la variété. Le piment se laisse en général colorer. Cueillir les fruits mûrs en encourage d’autres.
+fr tips | Un plant qui reste des semaines au froid ne rattrape souvent pas // Trop d’azote fait de la feuille au lieu du fruit // En fleurs, arrosez régulièrement : un coup de sec fait tomber les fleurs
+fr region | Il lui faut un été chaud. En saison courte, prenez des variétés précoces à petit fruit. Sous les tropiques, la période chaude convient mieux que la plus pluvieuse. Dans l’hémisphère sud, comptez depuis la gelée de là-bas.
+fr lore | Les almanachs rangent le poivron parmi les fruits aériens et proposent la lune croissante. La température de la nuit compte davantage.
+it name | Peperoni
+it title | Quando seminare i peperoni e trapiantarli
+it summary | Il peperone vuole più tempo al riparo del pomodoro, spesso otto–dieci settimane prima dell’ultima gelata, e notti più calde prima di uscire.
+it sow | Semina al caldo, verso 24–29 °C se puoi. Nasce piano. Non interrare il seme in fondo. Dopo la nascita, luce forte tiene i fusti saldi.
+it transplant | Aspetta la fine del gelo e notti stabilmente tiepide, meglio sopra i 12 °C circa. Una notte fredda ferma il peperone anche se il pomodoro resiste. Prima abitualo all’aria. Non interrare il fusto come quello del pomodoro.
+it harvest | Il peperone dolce si coglie verde o si lascia fino al colore della varietà. Il piccante di solito si lascia colorire. Raccogliere i frutti maturi ne stimola altri.
+it tips | Una pianta che resta settimane al freddo spesso non recupera // Troppo azoto fa foglia invece di frutto // In fioritura annaffia con costanza: un colpo di secco fa cadere i fiori
+it region | Serve un’estate calda. Nelle stagioni corte scegli varietà precoci a frutto piccolo. Ai tropici sta meglio nel periodo caldo, non in quello più piovoso. A sud conta dalla gelata di quell’emisfero.
+it lore | Gli almanacchi trattano il peperone come frutto fuori terra e indicano la luna crescente. Conta di più la temperatura della notte.
+pt-br name | Pimentões
+pt-br title | Quando semear pimentões e plantá-los
+pt-br summary | O pimentão pede mais tempo sob abrigo que o tomate, muitas vezes oito a dez semanas antes da última geada, e noites mais quentes antes de ir para a horta.
+pt-br sow | Semeie no calor, perto de 24–29 °C se puder. Nasce devagar. Não enterre a semente fundo. Luz forte depois da emergência mantém os caules firmes.
+pt-br transplant | Espere o fim da geada e noites realmente mornas, de preferência acima de uns 12 °C. Noite fria trava o pimentão mesmo quando o tomate ainda aguenta. Acostume antes. Não enterre o caule como o do tomate.
+pt-br harvest | O pimentão doce pode ser colhido verde ou deixado até a cor da variedade. A pimenta ardida em geral fica até colorir. Colher os frutos maduros estimula outros.
+pt-br tips | Uma planta que passa semanas no frio muitas vezes não recupera // Excesso de nitrogênio faz folha em vez de fruto // Na florada, regue com constância: um período seco derruba flores
+pt-br region | Precisa de um verão quente. Em estação curta, escolha variedades precoces de fruto menor. Nos trópicos, encaixa no período quente, não no mais chuvoso. No sul, conte da geada daquele hemisfério. Sem geada, use a noite quente.
+pt-br lore | Os almanaques tratam o pimentão como fruto de superfície e sugerem a lua crescente. A temperatura da noite pesa mais.
+ja name | トウガラシ・ピーマン
+ja title | ピーマンをいつまき、いつ植えるか
+ja summary | ピーマンはトマトより室内の期間が長く、終霜の八〜十週前にまくことが多いです。外に出すには、より暖かい夜が必要です。
+ja sow | できればおよそ24〜29 °Cの暖かさでまきます。発芽は遅いです。種は深く埋めません。芽が出たら強い光を当て、茎を丈夫に保ちます。
+ja transplant | 霜が終わり、夜が安定して暖かいこと、目安として約12 °Cを上回るのを待ちます。トマトが耐えても、寒い夜はピーマンを止めます。先に慣らします。茎はトマトほど深植えしません。
+ja harvest | 甘トウガラシは緑のうちに採るか、品種の色まで置きます。辛み品種は色づくまで置くのが普通です。熟した実を採ると、次の実が続きやすくなります。
+ja tips | 寒さに何週も置くと、後から追いつかないことが多い // 窒素が多すぎると実より葉になる // 開花中は水やりを安定させる。強い乾燥は花を落とす
+ja region | 暖かい夏が必要です。季節が短い土地では早生で実の小さい品種を。熱帯ではいちばん雨の多い時期より、暖かい時期に合わせます。南半球では、その半球の終霜から逆算します。
+ja lore | 農事暦はピーマンを地上の実ものとし、満ちていく月を勧めます。夜の気温の方が効きます。

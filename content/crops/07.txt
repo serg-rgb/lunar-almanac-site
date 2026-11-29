@@ -1,0 +1,292 @@
+@@ basil | herb | wax | rhs-basil,lore | seedlings,watering
+en name | Basil
+en title | When to sow basil
+en summary | Basil dies at the first frost and sulks in cold soil. Sow it indoors about four to six weeks before the last frost, or direct sow only after the soil is warm and nights stay mild.
+en sow | Sow shallowly in warmth, near 20 °C or above. Do not start it months early; it becomes a weak, flowering plant in the pot.
+en transplant | Plant out after frost, when nights are reliably mild. Do not bury the stem. Pinch the tips to delay flowering.
+en harvest | Pick leaves often and pinch off flower spikes. Once it flowers hard, the leaves turn sharper and the plant slows.
+en tips | Cold water and a cold windowsill check it // A pot on a warm patio is safer than a rush to the open bed // Do not refrigerate cut leaves if you can stand them in water instead
+en region | A summer herb in temperate gardens and a dry-season herb in many tropical ones. Southern-hemisphere sowings follow the local last frost.
+en lore | Almanacs put leaf herbs on the waxing moon. Warm nights matter more.
+ru name | Базилик
+ru title | Когда сеять базилик
+ru summary | Базилик гибнет от первого заморозка и дуется в холодной почве. Сейте в помещении за четыре–шесть недель до последнего заморозка или в грунт, только когда почва тёплая, а ночи мягкие.
+ru sow | Сейте мелко в тепле, около 20 °C и выше. Не начинайте за месяцы: в горшке он станет слабым и зацветёт.
+ru transplant | Высаживайте после заморозков, когда ночи устойчиво мягкие. Стебель не заглубляйте. Прищипывайте верхушки, чтобы отложить цветение.
+ru harvest | Листья снимайте часто и выщипывайте цветочные стрелки. После бурного цветения лист становится резче, а куст замедляется.
+ru tips | Холодная вода и холодный подоконник его останавливают // Горшок на тёплой террасе надёжнее спешки в открытый грунт // Срезанные листья лучше поставить в воду, чем в холодильник
+ru region | В умеренном климате это летняя трава, во многих тропиках — трава сухого сезона. В южном полушарии срок следует за местным заморозком.
+ru lore | Альманахи ставят листовые травы на растущую Луну. Важнее тёплые ночи.
+de name | Basilikum
+de title | Wann Basilikum säen
+de summary | Basilikum stirbt beim ersten Frost und kümmert in kaltem Boden. Etwa vier bis sechs Wochen vor dem letzten Frost im Haus säen, oder direkt erst, wenn der Boden warm ist und die Nächte mild bleiben.
+de sow | Flach und warm säen, nahe 20 °C oder darüber. Nicht monatelang vorher beginnen; im Topf wird es schwach und blüht.
+de transplant | Nach dem Frost auspflanzen, wenn die Nächte zuverlässig mild sind. Den Stiel nicht eingraben. Triebspitzen entspitzen, um die Blüte zu verzögern.
+de harvest | Blätter oft pflücken und Blütenstände auskneifen. Nach starker Blüte werden die Blätter schärfer und die Pflanze langsamer.
+de tips | Kaltes Wasser und eine kalte Fensterbank stoppen es // Ein Topf auf der warmen Terrasse ist sicherer als ein früher Sprung ins Beet // Schnitt besser ins Wasser stellen als in den Kühlschrank, wenn das geht
+de region | Im gemäßigten Garten ein Sommerkraut, in vielen Tropen ein Kraut der Trockenzeit. Die Südhalbkugel folgt dem dortigen letzten Frost.
+de lore | Almanache legen Blattkräuter auf den zunehmenden Mond. Warme Nächte wiegen mehr.
+es name | Albahaca
+es title | Cuándo sembrar albahaca
+es summary | La albahaca muere con la primera helada y se resiente en suelo frío. Siémbrala dentro unas cuatro o seis semanas antes de la última helada, o directa solo cuando el suelo esté templado y las noches sean suaves.
+es sow | Siembra superficial en calor, cerca de 20 °C o más. No la empieces con meses de antelación: en la maceta se vuelve débil y florece.
+es transplant | Plántala tras la helada, cuando las noches sean fiablemente suaves. No entierres el tallo. Pinza las puntas para retrasar la flor.
+es harvest | Coge hojas a menudo y quita las espigas de flor. Cuando florece de verdad, la hoja se vuelve más áspera y la planta se frena.
+es tips | El agua fría y un alféizar frío la paran // Una maceta en un patio cálido es más segura que adelantar el bancal // Si puedes, pon las ramas cortadas en agua en vez de en la nevera
+es region | Hierba de verano en huertos templados y de estación seca en muchos trópicos. El sur sigue su propia última helada.
+es lore | Los almanaques ponen las hierbas de hoja en creciente. Pesan más las noches templadas.
+fr name | Basilic
+fr title | Quand semer le basilic
+fr summary | Le basilic meurt à la première gelée et boude en sol froid. Semez-le à l’abri environ quatre à six semaines avant la dernière gelée, ou en place seulement quand le sol est chaud et que les nuits restent douces.
+fr sow | Semez en surface au chaud, vers 20 °C ou plus. Ne le démarrez pas des mois à l’avance : en pot il devient faible et fleurit.
+fr transplant | Plantez après la gelée, quand les nuits sont vraiment douces. N’enterrez pas la tige. Pincez les pointes pour retarder la floraison.
+fr harvest | Cueillez souvent les feuilles et ôtez les hampes. Quand il fleurit fort, la feuille devient plus dure et le pied ralentit.
+fr tips | L’eau froide et un rebord de fenêtre froid le bloquent // Un pot sur une terrasse chaude est plus sûr qu’une plantation trop tôt // Si vous pouvez, mettez les tiges coupées dans l’eau plutôt qu’au frais
+fr region | Herbe d’été au jardin tempéré, herbe de saison sèche sous beaucoup de tropiques. L’hémisphère sud suit sa propre dernière gelée.
+fr lore | Les almanachs mettent les herbes à feuilles en lune croissante. Les nuits douces comptent plus.
+it name | Basilico
+it title | Quando seminare il basilico
+it summary | Il basilico muore alla prima gelata e soffre nel suolo freddo. Seminalo al riparo circa quattro–sei settimane prima dell’ultima gelata, o in piena terra solo quando il suolo è caldo e le notti restano miti.
+it sow | Semina in superficie al caldo, verso 20 °C o più. Non iniziarlo con mesi di anticipo: in vaso diventa debole e fiorisce.
+it transplant | Metti a dimora dopo la gelata, quando le notti sono davvero miti. Non interrare il fusto. Cima le punte per ritardare la fioritura.
+it harvest | Cogli spesso le foglie e togli le spighe. Quando fiorisce forte, la foglia diventa più aspra e la pianta rallenta.
+it tips | L’acqua fredda e un davanzale freddo lo bloccano // Un vaso su un terrazzo caldo è più sicuro di un’uscita anticipata // Se puoi, metti i rametti tagliati in acqua invece che in frigo
+it region | Erba d’estate negli orti temperati e di stagione secca in molti tropici. Il sud segue la propria ultima gelata.
+it lore | Gli almanacchi mettono le erbe da foglia in luna crescente. Contano di più le notti miti.
+pt-br name | Manjericão
+pt-br title | Quando semear manjericão
+pt-br summary | O manjericão morre na primeira geada e sofre em solo frio. Semeie sob abrigo cerca de quatro a seis semanas antes da última geada, ou direto só quando o solo estiver morno e as noites ficarem amenas.
+pt-br sow | Semeie raso no calor, perto de 20 °C ou mais. Não comece com meses de antecedência: no vaso ele fica fraco e floresce.
+pt-br transplant | Plante depois da geada, quando as noites forem de fato amenas. Não enterre o caule. Belisque as pontas para atrasar a flor.
+pt-br harvest | Colha folhas com frequência e tire as espigas. Quando floresce de verdade, a folha fica mais áspera e a planta desacelera.
+pt-br tips | Água fria e um peitoril frio o travam // Um vaso num pátio quente é mais seguro que antecipar o canteiro // Se puder, ponha os ramos cortados na água em vez da geladeira
+pt-br region | Erva de verão em hortas temperadas e de estação seca em muitos trópicos. O sul segue a própria última geada.
+pt-br lore | Os almanaques põem as ervas de folha na crescente. Noites mornas pesam mais.
+ja name | バジル
+ja title | バジルをいつまくか
+ja summary | バジルは最初の霜で枯れ、冷たい土ではぐずります。終霜のおよそ四〜六週前に室内でまくか、土が温まり夜が穏やかになってから直まきします。
+ja sow | およそ20 °C以上の暖かさで浅くまきます。何ヶ月も早く始めないでください。鉢の中で弱く、花が咲いてしまいます。
+ja transplant | 霜のあと、夜が安定して穏やかになってから植えます。茎は埋めません。花を遅らせるため先端を摘みます。
+ja harvest | 葉はこまめに採り、花穂は摘みます。本格的に咲くと葉は香が強くなり、株は遅くなります。
+ja tips | 冷たい水と冷たい窓辺は株を止める // 暖かいテラスの鉢の方が、早い露地より安全 // できれば切った枝は冷蔵庫より水に差す
+ja region | 温帯では夏のハーブ、多くの熱帯では乾季のハーブです。南半球は、その土地の終霜に合わせます。
+ja lore | 農事暦は葉のハーブを満ちていく月に置きます。穏やかな夜の方が重要です。
+@@ parsley | herb | wax | rhs-parsley,lore | seedlings
+en name | Parsley
+en title | When to sow parsley
+en summary | Parsley germinates slowly, often two to four weeks. It is a cool-season biennial grown for leaves, and it bolts in its second year.
+en sow | Sow shallowly and keep the surface moist for the long germination. A soak of the seed overnight can help, but do not let it dry out afterward. Thin so each plant has room.
+en transplant | It transplants if moved young, with the root intact. Older plants resent the move and may bolt.
+en harvest | Pick outer stems and leave the crown. A flowering stem in the second year means the leaves are turning coarse.
+en region | It tolerates light frost and dislikes summer heat, so in hot climates grow it in the cool season or in partial shade. Southern-hemisphere timing follows that cool season.
+en tips | Do not cover the seed deeply // Patience during germination beats sowing again in a panic // Flat-leaf and curly types are the same plant in the kitchen schedule, not in flavour
+en lore | Almanacs put leaf herbs on the waxing moon. The slow germination and cool weather matter more.
+ru name | Петрушка
+ru title | Когда сеять петрушку
+ru summary | Петрушка всходит медленно, часто две–четыре недели. Это двулетник прохладного сезона, который растят ради листа; на второй год он зацветает.
+ru sow | Сейте мелко и держите поверхность влажной всё долгое прорастание. Ночное замачивание может помочь, но потом семя нельзя пересушить. Проредите.
+ru transplant | Пересадку переносит молодой, с целым корнем. Старые растения обижаются и могут уйти в стрелку.
+ru harvest | Снимайте внешние стебли и оставляйте точку роста. Цветонос на второй год значит, что лист грубеет.
+ru region | Лёгкий заморозок переносит, летнюю жару не любит. В жарком климате растите в прохладный сезон или в полутени. Срок южного полушария следует за этой прохладой.
+ru tips | Не засыпайте семя глубоко // Терпение при всходах лучше панического повторного посева // Листовая и кудрявая — один календарь на кухне, но разный вкус
+ru lore | Альманахи ставят листовые травы на растущую Луну. Важнее медленные всходы и прохлада.
+de name | Petersilie
+de title | Wann Petersilie säen
+de summary | Petersilie keimt langsam, oft zwei bis vier Wochen. Sie ist eine zweijährige Pflanze der kühlen Saison, gezogen fürs Blatt, und schosst im zweiten Jahr.
+de sow | Flach säen und die Oberfläche die ganze lange Keimung feucht halten. Ein nächtliches Einweichen kann helfen, danach darf die Saat nicht vertrocknen. Vereinzeln.
+de transplant | Jung, mit heiler Wurzel, lässt sie sich versetzen. Ältere Pflanzen vertragen das schlecht und schossen leicht.
+de harvest | Äußere Stiele pflücken und das Herz lassen. Ein Blütenstiel im zweiten Jahr heißt: das Blatt wird grob.
+de region | Leichten Frost verträgt sie, Sommerhitze nicht. In heißem Klima in der kühlen Saison oder im Halbschatten. Die Südhalbkugel folgt dieser Kühle.
+de tips | Die Saat nicht tief bedecken // Geduld bei der Keimung schlägt eine panische Nachsaat // Glatt und kraus haben denselben Küchenkalender, nicht denselben Geschmack
+de lore | Almanache legen Blattkräuter auf den zunehmenden Mond. Die langsame Keimung und die Kühle wiegen mehr.
+es name | Perejil
+es title | Cuándo sembrar perejil
+es summary | El perejil nace despacio, a menudo en dos o cuatro semanas. Es una bienal de temporada fresca que se cultiva por la hoja y se espiga en el segundo año.
+es sow | Siembra superficial y mantén húmeda la superficie durante toda la germinación. Remojar la semilla una noche puede ayudar, pero después no debe secarse. Aclara.
+es transplant | Se trasplanta joven, con la raíz entera. Las plantas viejas se resienten y pueden espigarse.
+es harvest | Coge los tallos de fuera y deja el cogollo. Un tallo floral en el segundo año quiere decir que la hoja se vuelve áspera.
+es region | Aguanta una helada ligera y no quiere el calor del verano. En clima cálido, cultívalo en la estación fresca o en semisombra. El sur sigue esa estación fresca.
+es tips | No cubras la semilla hondo // La paciencia en la nascencia gana a una segunda siembra por pánico // El de hoja lisa y el rizado comparten calendario de cocina, no el sabor
+es lore | Los almanaques ponen las hierbas de hoja en creciente. Pesan más la germinación lenta y el fresco.
+fr name | Persil
+fr title | Quand semer le persil
+fr summary | Le persil lève lentement, souvent en deux à quatre semaines. C’est une bisannuelle de saison fraîche, cultivée pour la feuille, qui monte la deuxième année.
+fr sow | Semez en surface et gardez la surface humide pendant toute la germination. Un trempage d’une nuit peut aider, mais la graine ne doit pas sécher ensuite. Éclaircissez.
+fr transplant | Il se repique jeune, racine intacte. Les plants âgés supportent mal le déplacement et peuvent monter.
+fr harvest | Prélevez les tiges du tour et laissez le cœur. Une tige florale la deuxième année veut dire que la feuille devient grossière.
+fr region | Il supporte une gelée légère et n’aime pas la chaleur d’été. En climat chaud, cultivez-le en saison fraîche ou à mi-ombre. L’hémisphère sud suit cette saison fraîche.
+fr tips | Ne couvrez pas la graine en profondeur // La patience à la levée vaut mieux qu’un second semis de panique // Plat et frisé partagent le calendrier de cuisine, pas le goût
+fr lore | Les almanachs mettent les herbes à feuilles en lune croissante. La germination lente et le frais comptent plus.
+it name | Prezzemolo
+it title | Quando seminare il prezzemolo
+it summary | Il prezzemolo nasce piano, spesso in due–quattro settimane. È una biennale da stagione fresca, coltivata per la foglia, che monta al secondo anno.
+it sow | Semina in superficie e tieni umida la superficie per tutta la germinazione. Un ammollo di una notte può aiutare, ma il seme non deve seccare dopo. Dirada.
+it transplant | Si trapianta giovane, con la radice intera. Le piante vecchie soffrono lo spostamento e possono montare.
+it harvest | Cogli gli steli esterni e lascia il cuore. Uno stelo fiorale al secondo anno vuol dire che la foglia diventa ruvida.
+it region | Sopporta una gelata leggera e non ama il caldo estivo. In clima caldo, coltivalo nella stagione fresca o a mezz’ombra. Il sud segue quella stagione fresca.
+it tips | Non coprire il seme in profondità // La pazienza alla nascita batte una seconda semina di panico // Liscio e riccio condividono il calendario di cucina, non il sapore
+it lore | Gli almanacchi mettono le erbe da foglia in luna crescente. Contano di più la germinazione lenta e il fresco.
+pt-br name | Salsinha
+pt-br title | Quando semear salsinha
+pt-br summary | A salsinha nasce devagar, muitas vezes em duas a quatro semanas. É uma bienal de estação fresca, cultivada pela folha, que espiga no segundo ano.
+pt-br sow | Semeie raso e mantenha a superfície úmida durante toda a germinação. Deixar a semente de molho uma noite pode ajudar, mas depois ela não pode secar. Desbaste.
+pt-br transplant | Transplanta-se jovem, com a raiz inteira. Plantas velhas sofrem a mudança e podem espigar.
+pt-br harvest | Tire os talos de fora e deixe o miolo. Um talo floral no segundo ano quer dizer que a folha fica áspera.
+pt-br region | Aguenta uma geada leve e não gosta do calor do verão. Em clima quente, cultive na estação fresca ou em meia-sombra. O sul segue essa estação fresca.
+pt-br tips | Não cubra a semente fundo // A paciência na germinação ganha de uma segunda semeadura por pânico // Lisa e crespa compartilham o calendário da cozinha, não o sabor
+pt-br lore | Os almanaques põem as ervas de folha na crescente. A germinação lenta e o fresco pesam mais.
+ja name | パセリ
+ja title | パセリをいつまくか
+ja summary | パセリの発芽は遅く、二〜四週かかることが多いです。葉のために育てる涼しい季節の二年草で、二年目にトウが立ちます。
+ja sow | 浅くまき、長い発芽の間、表面を湿らせます。一晩の浸水が助けになることがありますが、そのあと乾かしてはいけません。間引きます。
+ja transplant | 若く、根を崩さなければ植え替えできます。古い株は移動を嫌い、トウ立ちすることがあります。
+ja harvest | 外側の茎を採り、成長点は残します。二年目の花茎は、葉が粗くなる合図です。
+ja region | 軽い霜には耐え、夏の暑さは嫌いです。暑い気候では涼しい季節か半日陰で。南半球はその涼しい季節に合わせます。
+ja tips | 種を深く覆わない // 発芽を待つ辛抱は、焦ってまき直すより良い // 平葉と縮葉は台所の暦は同じでも、風味は違います
+ja lore | 農事暦は葉のハーブを満ちていく月に置きます。遅い発芽と涼しさの方が重要です。
+@@ dill | herb | wax | rhs-dill,lore | harvest
+en name | Dill
+en title | When to sow dill
+en summary | Sow dill directly. It dislikes transplanting and it runs to flower in heat, which is useful if you want seed and a problem if you want leaves.
+en sow | Sow shallowly in workable soil in spring, and again a few weeks later. Do not bury it. A cool start gives more leaf before the flower.
+en transplant | Avoid it. If you raise a few in pots, move them small and do not break the root.
+en harvest | Cut leaves while the plant is still leafy. For seed, leave selected umbels to brown, then dry them. Once it flowers, new leaf slows.
+en tips | Succession sow for a leaf supply // Do not expect one spring sowing to last all summer // It self-sows in some gardens; that is not the same as a planned row
+en region | A cool to mild season herb. In hot climates, sow at the cool end of the year. Southern timing follows that, not a northern May.
+en lore | Almanacs put leaf herbs on the waxing moon. A cool sowing decides the leaf crop.
+ru name | Укроп
+ru title | Когда сеять укроп
+ru summary | Сейте укроп сразу в грунт. Пересадку не любит, а в жару быстро зацветает: это полезно для семян и мешает, если нужен лист.
+ru sow | Сейте мелко в рабочую почву весной и ещё раз через несколько недель. Не заглубляйте. Прохладный старт даёт больше листа до цветка.
+ru transplant | Лучше не пересаживать. Если растите несколько штук в горшке, переносите маленькими и не рвите корень.
+ru harvest | Зелень срезайте, пока куст ещё облиственный. На семена оставьте выбранные зонтики до бурого цвета и досушите. После цветения новый лист замедляется.
+ru tips | Для зелени сейте повторно // Один весенний посев не протянет всё лето // Самосев в некоторых садах — не то же, что запланированный ряд
+ru region | Трава прохладного и мягкого сезона. В жаре сейте к прохладному краю года. Срок южного полушария следует за этим, а не за северным маем.
+ru lore | Альманахи ставят листовые травы на растущую Луну. Прохладный посев решает урожай листа.
+de name | Dill
+de title | Wann Dill säen
+de summary | Dill direkt säen. Umpflanzen mag er nicht, und in der Hitze schosst er: nützlich für Samen, hinderlich, wenn Sie Blatt wollen.
+de sow | Flach in begehbaren Boden im Frühjahr säen und einige Wochen später noch einmal. Nicht eingraben. Ein kühler Start gibt mehr Blatt vor der Blüte.
+de transplant | Lieber nicht. Wenn Sie ein paar im Topf ziehen, klein versetzen und die Wurzel nicht reißen.
+de harvest | Blatt schneiden, solange die Pflanze noch belaubt ist. Für Samen gewählte Dolden braun werden lassen und trocknen. Nach der Blüte wird neues Blatt langsamer.
+de tips | Für Blatt in Sätzen säen // Eine Frühjahrssaat hält nicht den ganzen Sommer // Selbstaussaat in manchen Gärten ist kein geplanter Satz
+de region | Ein Kraut der kühlen bis milden Saison. In der Hitze zum kühlen Ende des Jahres säen. Die Südhalbkugel folgt dem, nicht einem nördlichen Mai.
+de lore | Almanache legen Blattkräuter auf den zunehmenden Mond. Eine kühle Saat entscheidet die Blatternte.
+es name | Eneldo
+es title | Cuándo sembrar eneldo
+es summary | Siembra el eneldo directo. No le gusta el trasplante y con el calor se va a flor: útil si quieres semilla y un problema si quieres hoja.
+es sow | Siembra superficial en suelo trabajable en primavera, y otra vez unas semanas después. No lo entierres. Un inicio fresco da más hoja antes de la flor.
+es transplant | Evítalo. Si crías unos pocos en maceta, muévelos pequeños y no rompas la raíz.
+es harvest | Corta hoja mientras la planta siga hojosa. Para semilla, deja que las umbelas elegidas se pongan marrones y sécalas. Tras la flor, la hoja nueva se frena.
+es tips | Siembras escalonadas para tener hoja // Una siembra de primavera no dura todo el verano // Que se resiembre solo en algunos huertos no es un surco planeado
+es region | Hierba de estación fresca a suave. En clima cálido, siembra hacia el extremo fresco del año. El sur sigue eso, no un mayo del norte.
+es lore | Los almanaques ponen las hierbas de hoja en creciente. Una siembra fresca decide la cosecha de hoja.
+fr name | Aneth
+fr title | Quand semer l’aneth
+fr summary | Semez l’aneth en place. Il n’aime pas le repiquage et monte en fleur à la chaleur : utile pour la graine, gênant si vous voulez la feuille.
+fr sow | Semez en surface en sol travaillable au printemps, et encore quelques semaines plus tard. Ne l’enterrez pas. Un départ au frais donne plus de feuille avant la fleur.
+fr transplant | Évitez-le. Si vous en élevez quelques-uns en pot, déplacez-les petits sans casser la racine.
+fr harvest | Coupez la feuille tant que le pied est encore feuillu. Pour la graine, laissez brunir les ombelles choisies, puis séchez-les. Après la floraison, la nouvelle feuille ralentit.
+fr tips | Des semis en décalé pour avoir de la feuille // Un semis de printemps ne tient pas tout l’été // Un semis spontané dans certains jardins n’est pas un rang prévu
+fr region | Herbe de saison fraîche à douce. En climat chaud, semez vers le bout frais de l’année. L’hémisphère sud suit cela, pas un mai du nord.
+fr lore | Les almanachs mettent les herbes à feuilles en lune croissante. Un semis au frais décide la récolte de feuille.
+it name | Aneto
+it title | Quando seminare l’aneto
+it summary | Semina l’aneto in piena terra. Non ama il trapianto e al caldo va a fiore: utile per il seme, un problema se vuoi la foglia.
+it sow | Semina in superficie in terra lavorabile in primavera, e di nuovo qualche settimana dopo. Non interrarlo. Una partenza al fresco dà più foglia prima del fiore.
+it transplant | Evitalo. Se ne cresci qualcuno in vaso, spostalo piccolo senza rompere la radice.
+it harvest | Taglia la foglia finché la pianta è ancora fogliosa. Per il seme, lascia imbrunire le ombrelle scelte e falle seccare. Dopo la fioritura la foglia nuova rallenta.
+it tips | Semine scalari per avere foglia // Una semina di primavera non dura tutta l’estate // Un’autosemina in alcuni orti non è una fila prevista
+it region | Erba da stagione fresca o mite. In clima caldo, semina verso il capo fresco dell’anno. Il sud segue quello, non un maggio del nord.
+it lore | Gli almanacchi mettono le erbe da foglia in luna crescente. Una semina al fresco decide il raccolto di foglia.
+pt-br name | Endro
+pt-br title | Quando semear endro
+pt-br summary | Semeie o endro direto. Ele não gosta de transplante e no calor vai para a flor: útil se você quer semente e um problema se quer folha.
+pt-br sow | Semeie raso em solo trabalhável na primavera, e de novo algumas semanas depois. Não enterre. Um começo fresco dá mais folha antes da flor.
+pt-br transplant | Evite. Se criar alguns em vaso, mude-os pequenos sem quebrar a raiz.
+pt-br harvest | Corte a folha enquanto a planta ainda estiver folhosa. Para semente, deixe as umbelas escolhidas ficarem marrons e seque. Depois da flor, a folha nova desacelera.
+pt-br tips | Semeaduras escalonadas para ter folha // Uma semeadura de primavera não dura o verão todo // Uma ressementeira em algumas hortas não é uma linha planejada
+pt-br region | Erva de estação fresca a amena. Em clima quente, semeie para a ponta fresca do ano. O sul segue isso, não um maio do norte.
+pt-br lore | Os almanaques põem as ervas de folha na crescente. Uma semeadura fresca decide a colheita de folha.
+ja name | ディル
+ja title | ディルをいつまくか
+ja summary | ディルは直まきします。移植を嫌い、暑さで花に走ります。種が欲しいときは都合が良く、葉が欲しいときは困ります。
+ja sow | 春、耕せる土に浅くまき、数週後にもう一度。深く埋めません。涼しい始まりは、花の前の葉を多くします。
+ja transplant | 避けます。鉢で少し育てるなら、小さいうちに根を切らず移します。
+ja harvest | まだ葉があるうちに葉を切ります。種は、選んだ花序が褐色になってから乾かします。開花のあと、新しい葉は遅くなります。
+ja tips | 葉を続けるなら、まき時をずらす // 春の一度まきでは夏じゅう持ちません // こぼれ種は、計画した列と同じではありません
+ja region | 涼しいから穏やかな季節のハーブです。暑い気候では一年の涼しい端にまきます。南半球はそれに合わせ、北の五月には合わせません。
+ja lore | 農事暦は葉のハーブを満ちていく月に置きます。涼しい種まきが葉の収穫を決めます。
+@@ rosemary | herb | wane | rhs-rosemary,lore | pruning
+en name | Rosemary
+en title | When to plant rosemary
+en summary | Rosemary wants full sun and sharp drainage. It is hardy only in milder winters; elsewhere it lives in a pot that can come under cover. Wet feet kill it faster than cold air.
+en sow | Seed is slow and variable. A named plant or a cutting from healthy growth is the usual start. Do not take cuttings from a plant you cannot identify.
+en transplant | Plant in spring once the soil is workable and frost is easing, with the crown at soil level, in a gritty mix. In cold winters, keep a pot where you can move it before a hard freeze.
+en harvest | Snip soft tips through the growing season. Do not cut back into old bare wood if you want it to reshoot; it often will not.
+en tips | A saucer of standing water rots the pot // Poor flowering is usually shade or rich, wet soil, not a missing phase // Dry the sprigs in air, not in a steamy kitchen
+en region | Outdoor and evergreen in mild coastal climates, a summer patio plant where winters freeze hard. Southern-hemisphere planting follows the local spring.
+en lore | Some almanacs plant woody herbs on the waning moon to favour roots. Drainage decides whether the plant lives.
+ru name | Розмарин
+ru title | Когда сажать розмарин
+ru summary | Розмарину нужны полное солнце и резкий дренаж. В открытом грунте он зимует только в мягкие зимы; в остальных краях живёт в горшке, который можно укрыть. Мокрые корни убивают его быстрее холодного воздуха.
+ru sow | Из семян всходит медленно и неровно. Обычный старт — именное растение или черенок со здорового прироста. Не берите черенок с растения, которое не можете назвать.
+ru transplant | Сажайте весной, когда почва рабочая и заморозки отступают, точку роста на уровне почвы, в смесь с крупным песком. В холодную зиму держите горшок там, откуда его можно убрать до сильного мороза.
+ru harvest | Мягкие верхушки срезайте в сезон роста. Не режьте в старую голую древесину, если ждёте новых побегов: часто их не будет.
+ru tips | Блюдце со стоячей водой гноит горшок // Слабое цветение — обычно тень или богатая мокрая почва, а не пропущенная фаза // Веточки сушите на воздухе, не на пару кухни
+ru region | В мягком приморском климате он вечнозелёный в грунте, там, где зима сильно морозит, — растение летней террасы. Посадка в южном полушарии следует за местной весной.
+ru lore | Некоторые альманахи сажают деревянистые травы на убывающей Луне, чтобы помочь корням. Живёт ли растение, решает дренаж.
+de name | Rosmarin
+de title | Wann Rosmarin pflanzen
+de summary | Rosmarin will volle Sonne und scharfen Wasserabzug. Winterhart ist er nur in milden Wintern; sonst lebt er im Topf, den man ins Haus holen kann. Nasse Füße töten ihn schneller als kalte Luft.
+de sow | Saat ist langsam und ungleich. Üblich ist eine benannte Pflanze oder ein Steckling von gesundem Trieb. Keinen Steckling von einer Pflanze nehmen, die Sie nicht benennen können.
+de transplant | Im Frühjahr pflanzen, wenn der Boden begehbar ist und der Frost nachlässt, das Herz auf Bodenhöhe, in eine grusige Mischung. In kalten Wintern den Topf dorthin stellen, von wo Sie ihn vor hartem Frost holen können.
+de harvest | Weiche Spitzen in der Wachstumszeit schneiden. Nicht ins alte kahle Holz zurückschneiden, wenn Sie Neuaustrieb wollen; oft kommt keiner.
+de tips | Ein Untersetzer mit Staunässe lässt den Topf faulen // Schwache Blüte ist meist Schatten oder reicher, nasser Boden, keine verpasste Phase // Zweige an der Luft trocknen, nicht im Küchendampf
+de region | Im milden Küstenklima immergrün im Freien, wo der Winter hart friert eine Pflanze der Sommerterrasse. Die Südhalbkugel folgt dem dortigen Frühling.
+de lore | Manche Almanache pflanzen Holzkäuter am abnehmenden Mond, um die Wurzel zu fördern. Ob die Pflanze lebt, entscheidet der Abzug.
+es name | Romero
+es title | Cuándo plantar romero
+es summary | El romero quiere pleno sol y un drenaje seco. Solo es rústico en inviernos suaves; en los demás vive en una maceta que puedas resguardar. Los pies mojados lo matan antes que el aire frío.
+es sow | La semilla es lenta y desigual. Lo habitual es una planta con nombre o un esqueje de un brote sano. No tomes esquejes de una planta que no sepas nombrar.
+es transplant | Plántalo en primavera, cuando el suelo se trabaje y la helada afloje, con la corona a ras, en una mezcla con grava. En inviernos fríos, ten la maceta donde puedas meterla antes de una helada fuerte.
+es harvest | Corta puntas tiernas durante el crecimiento. No podes hasta la madera vieja y pelada si quieres que rebrote; a menudo no lo hace.
+es tips | Un plato con agua estancada pudre la maceta // Una floración pobre suele ser sombra o un suelo rico y húmedo, no una fase perdida // Seca los ramilletes al aire, no al vapor de la cocina
+es region | Perenne al aire en climas costeros suaves; planta de patio de verano donde el invierno hiela de verdad. El sur sigue su primavera local.
+es lore | Algunos almanaques plantan las hierbas leñosas en menguante para favorecer la raíz. Si la planta vive lo decide el drenaje.
+fr name | Romarin
+fr title | Quand planter le romarin
+fr summary | Le romarin veut le plein soleil et un drainage sec. Il n’est rustique que dans les hivers doux ; ailleurs il vit en pot, que l’on peut rentrer. Les pieds mouillés le tuent plus vite que l’air froid.
+fr sow | Le semis est lent et inégal. L’usage est une plante nommée ou une bouture d’une pousse saine. Ne prélevez pas de bouture sur une plante que vous ne savez pas nommer.
+fr transplant | Plantez au printemps, quand le sol se travaille et que le gel s’adoucit, le collet au niveau du sol, dans un mélange graveleux. Dans les hivers froids, gardez le pot là où vous pourrez le rentrer avant un gel dur.
+fr harvest | Coupez les pointes tendres pendant la croissance. Ne taillez pas dans le vieux bois nu si vous voulez une repousse ; souvent elle ne vient pas.
+fr tips | Une soucoupe d’eau stagnante pourrit le pot // Une floraison pauvre est en général l’ombre ou un sol riche et mouillé, pas une phase manquée // Séchez les brins à l’air, pas dans la vapeur de la cuisine
+fr region | Persistant dehors en climat côtier doux, plante de terrasse d’été là où l’hiver gèle dur. L’hémisphère sud suit son printemps local.
+fr lore | Certains almanachs plantent les herbes ligneuses en lune décroissante pour favoriser les racines. Le drainage décide si la plante vit.
+it name | Rosmarino
+it title | Quando piantare il rosmarino
+it summary | Il rosmarino vuole pieno sole e un drenaggio secco. È rustico solo negli inverni miti; altrove vive in un vaso che puoi riparare. I piedi bagnati lo uccidono prima dell’aria fredda.
+it sow | Il seme è lento e diseguale. L’uso è una pianta con nome o una talea di una crescita sana. Non prendere talee da una pianta che non sai nominare.
+it transplant | Pianta in primavera, quando il suolo si lavora e il gelo allenta, col colletto a livello del suolo, in un miscuglio ghiaioso. Negli inverni freddi tieni il vaso dove puoi ritirarlo prima di un gelo duro.
+it harvest | Taglia le punte tenere durante la crescita. Non potare nel legno vecchio e nudo se vuoi che ributti; spesso non lo fa.
+it tips | Un sottovaso di acqua ferma marcisce il vaso // Una fioritura scarsa di solito è ombra o un suolo ricco e bagnato, non una fase mancata // Secca i rametti all’aria, non nel vapore della cucina
+it region | Sempreverde fuori nei climi costieri miti, pianta da terrazza estiva dove l’inverno gela duro. Il sud segue la sua primavera locale.
+it lore | Alcuni almanacchi piantano le erbe legnose in luna calante per favorire le radici. Il drenaggio decide se la pianta vive.
+pt-br name | Alecrim
+pt-br title | Quando plantar alecrim
+pt-br summary | O alecrim quer sol pleno e drenagem seca. Só é rústico em invernos amenos; nos outros vive num vaso que você possa abrigar. Pé molhado o mata mais rápido que o ar frio.
+pt-br sow | A semente é lenta e desigual. O usual é uma planta com nome ou uma estaca de um broto sadio. Não tire estaca de uma planta que você não saiba nomear.
+pt-br transplant | Plante na primavera, quando o solo se trabalha e a geada afrouxa, com a coroa no nível do solo, numa mistura com pedrisco. Em invernos frios, deixe o vaso onde possa recolhê-lo antes de uma geada forte.
+pt-br harvest | Corte pontas macias durante o crescimento. Não pode até a madeira velha e nua se quiser que rebrote; muitas vezes não rebrota.
+pt-br tips | Um prato com água parada apodrece o vaso // Floração fraca em geral é sombra ou solo rico e úmido, não uma fase perdida // Seque os raminhos ao ar, não no vapor da cozinha
+pt-br region | Sempre-verde fora em climas costeiros amenos, planta de terraço de verão onde o inverno congela de verdade. O sul segue a primavera local.
+pt-br lore | Alguns almanaques plantam ervas lenhosas na minguante para favorecer a raiz. A drenagem decide se a planta vive.
+ja name | ローズマリー
+ja title | ローズマリーをいつ植えるか
+ja summary | ローズマリーは全日光と、水はけの良さを求めます。露地で冬を越すのは穏やかな冬だけです。それ以外は、取り込める鉢で育てます。冷たい空気より、湿った根の方が早く枯らします。
+ja sow | 種は遅く、ばらつきます。普通は名前のある株か、健全な新梢の挿し木です。名前の分からない株からは挿し木を取りません。
+ja transplant | 土が耕せ、霜が緩む春に、成長点を地際にして、砂利の混じる用土に植えます。寒い冬は、強い霜の前に移せる場所に鉢を置きます。
+ja harvest | 生育期に柔らかい先端を切ります。新しい芽を期待するなら、葉のない古い木部までは切らないでください。出ないことが多いです。
+ja tips | 受け皿の溜まり水は鉢を腐らせる // 花が少ないのは、たいてい日陰か肥えて湿った土で、外した月相ではない // 小枝は台所の湯気ではなく、風で乾かす
+ja region | 穏やかな海岸の気候では露地の常緑、冬が厳しく凍る土地では夏のテラスの植物です。南半球の植え時は、そこの春に従います。
+ja lore | 木質のハーブは根を助けるため欠けていく月に植える、とする暦もあります。株が生きるかは水はけが決めます。

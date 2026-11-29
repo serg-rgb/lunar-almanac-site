@@ -1,0 +1,146 @@
+@@ garlic | vegetable | wane | umn-garlic,lore | harvest
+en name | Garlic
+en title | When to plant garlic and lift the bulbs
+en summary | In a cold climate, plant cloves in autumn while the soil is workable, so roots grow before winter and tops stay small. Softneck types suit milder winters; hardneck types need a cold winter and make a scape.
+en sow | Separate the bulb just before planting. Set each clove basal plate down, point up, in a well-drained bed, a few centimetres deep and covered. Do not use supermarket cloves if they may have been treated to stop sprouting; certified seed garlic is the safer start.
+en transplant | Garlic is planted as cloves, not as a delicate transplant. If a clove heaves out in frost, firm it back. Mulch after the soil has cooled so frost does not lift the cloves.
+en harvest | When the lower leaves brown and about half the upper leaves are still green, lift a test bulb. The cloves should fill their skins. Bulbs left too long split and keep poorly. Cure them dry and airy.
+en tips | Cut a hardneck scape when it curls if you want a larger bulb // Water while the bulbs are sizing, then ease off as harvest nears // Do not store damp bulbs in a closed bag
+en region | Cold-winter gardens plant in autumn. Mild-winter gardens still plant in the cool season, often with softneck types, and the month is not the northern October. Southern-hemisphere autumn planting falls around March to May.
+en lore | Almanacs assign bulbs to the waning moon. If the wrappers of a mature bulb are already opening, lift it promptly.
+ru name | Чеснок
+ru title | Когда сажать чеснок и убирать головки
+ru summary | В холодном климате зубки сажают осенью, пока почва поддаётся обработке: корни успевают вырасти, а ботва остаётся небольшой. Мягкостебельный лучше для мягких зим, твёрдостебельный нуждается в холодной зиме и даёт стрелку.
+ru sow | Головку делят перед самой посадкой. Зубок ставят донцем вниз, верхушкой вверх, на хорошо дренированную грядку, на несколько сантиметров и прикрывают. Магазинный чеснок мог быть обработан против прорастания; надёжнее посадочный.
+ru transplant | Чеснок сажают зубками, а не нежной рассадой. Если мороз выпер зубки, вдавите их обратно. Мульчируйте, когда почва остынет, чтобы мороз их не выпирал.
+ru harvest | Когда нижние листья побуреют, а около половины верхних ещё зелёные, выкопайте пробную головку. Зубки должны заполнить оболочки. Перезревшая головка распадается и хуже хранится. Сушите в сухом проветриваемом месте.
+ru tips | Стрелку твёрдостебельного срезайте, когда она завилась, если хотите более крупную головку // Поливайте, пока луковица наливается, и сокращайте полив к уборке // Не храните сырые головки в закрытом пакете
+ru region | В холодную зиму сажают осенью. В мягкую зиму тоже в прохладный сезон, часто мягкостебельные сорта, и месяц — не северный октябрь. В южном полушарии осенняя посадка приходится примерно на март–май.
+ru lore | Альманахи относят луковичные к убывающей Луне. Если оболочки зрелой головки уже раскрываются, её пора убрать.
+de name | Knoblauch
+de title | Wann Knoblauch stecken und die Knollen heben
+de summary | In kaltem Klima die Zehen im Herbst stecken, solange der Boden offen ist: Wurzeln wachsen, das Laub bleibt klein. Weichhals passt zu milden Wintern, Harthals braucht einen kalten Winter und macht einen Blütentrieb.
+de sow | Die Knolle erst kurz vorher teilen. Jede Zehe mit dem Boden nach unten, Spitze nach oben, in ein durchlässiges Beet, einige Zentimeter tief und bedeckt. Supermarktzehen können gegen Austrieb behandelt sein; Pflanzgut ist der sicherere Start.
+de transplant | Knoblauch wird als Zehe gesteckt, nicht als zarte Jungpflanze. Hebt Frost eine Zehe heraus, wieder andrücken. Mulchen, wenn der Boden abgekühlt ist, damit Frost die Zehen nicht hebt.
+de harvest | Sind die unteren Blätter braun und etwa die Hälfte der oberen noch grün, eine Knolle prüfen. Die Zehen sollen ihre Hüllen füllen. Zu lange stehen gelassen platzen sie und lagern schlecht. Trocken und luftig nachtrocknen.
+de tips | Den Blütentrieb beim Harthals schneiden, wenn er sich kringelt, wenn Sie eine größere Knolle wollen // Gießen, während die Knolle wächst, und zur Ernte zurücknehmen // Feuchte Knollen nicht im geschlossenen Beutel lagern
+de region | Kalte Winter: Herbstpflanzung. Milde Winter ebenfalls in der kühlen Zeit, oft Weichhals, und der Monat ist nicht der nördliche Oktober. Auf der Südhalbkugel fällt die Herbstpflanzung etwa auf März bis Mai.
+de lore | Almanache legen Zwiebelgewächse auf den abnehmenden Mond. Öffnen sich die Hüllen einer reifen Knolle schon, bald roden.
+es name | Ajos
+es title | Cuándo plantar ajos y sacar las cabezas
+es summary | En clima frío, planta los dientes en otoño mientras se pueda trabajar la tierra, para que arraiguen antes del invierno y el verde se quede corto. El blando aguanta inviernos suaves; el duro necesita un invierno frío y echa un escapo.
+es sow | Separa la cabeza justo antes. Cada diente con la base abajo y la punta arriba, en un bancal drenado, a unos centímetros y cubierto. El ajo de tienda puede estar tratado para que no brote; es más seguro el de siembra.
+es transplant | El ajo se planta en diente, no como un trasplante delicado. Si la helada saca un diente, vuelve a afirmarlo. Acolcha cuando el suelo se haya enfriado, para que el hielo no los levante.
+es harvest | Cuando las hojas bajas se pongan marrones y cerca de la mitad de las de arriba sigan verdes, saca una cabeza de prueba. Los dientes deben llenar sus túnicas. Una cabeza que se pasa se abre y se guarda peor. Cúrala en seco y al aire.
+es tips | Corta el escapo del ajo duro cuando se rice, si quieres una cabeza mayor // Riega mientras el bulbo engorda y afloja al acercarse la cosecha // No guardes cabezas húmedas en una bolsa cerrada
+es region | Los inviernos fríos se plantan en otoño. Los suaves también en la estación fresca, a menudo con tipos blandos, y el mes no es el octubre del norte. En el sur, la plantación de otoño cae hacia marzo a mayo.
+es lore | Los almanaques reservan los bulbos para la menguante. Si las túnicas de una cabeza madura ya se abren, recógela pronto.
+fr name | Ail
+fr title | Quand planter l’ail et arracher les têtes
+fr summary | En climat froid, plantez les caïeux en automne tant que la terre se travaille, pour que les racines poussent avant l’hiver et que le feuillage reste court. L’ail à tige souple convient aux hivers doux; l’ail à tige dure a besoin d’un hiver froid et fait une hampe.
+fr sow | Séparez la tête juste avant. Chaque caïeu plateau en bas, pointe en haut, dans un sol drainant, à quelques centimètres et couvert. L’ail du commerce peut avoir été traité contre la germination; l’ail de semence est plus sûr.
+fr transplant | L’ail se plante en caïeu, pas comme un jeune plant fragile. Si le gel soulève un caïeu, retassez-le. Paillez une fois le sol refroidi, pour que le gel ne les soulève pas.
+fr harvest | Quand les feuilles du bas brunissent et qu’environ la moitié de celles du haut restent vertes, arrachez une tête d’essai. Les caïeux doivent remplir leurs tuniques. Une tête trop attendue éclate et se garde mal. Faites-la sécher au sec et à l’air.
+fr tips | Coupez la hampe de l’ail dur quand elle frise, si vous voulez une plus grosse tête // Arrosez pendant que le bulbe grossit, puis réduisez vers la récolte // Ne stockez pas des têtes humides dans un sac fermé
+fr region | Les hivers froids se plantent en automne. Les hivers doux aussi, en saison fraîche, souvent en tige souple, et le mois n’est pas l’octobre du nord. Dans l’hémisphère sud, la plantation d’automne tombe vers mars–mai.
+fr lore | Les almanachs placent les bulbes en lune décroissante. Si les tuniques d’une tête mûre commencent à s’ouvrir, arrachez-la sans tarder.
+it name | Aglio
+it title | Quando piantare l’aglio e levare i bulbi
+it summary | In clima freddo, pianta gli spicchi in autunno finché il terreno è lavorabile, così le radici crescono prima dell’inverno e le foglie restano corte. Il tenero sta agli inverni miti; il duro ha bisogno di un inverno freddo e fa uno scapo.
+it sow | Separa il bulbo appena prima. Ogni spicchio con la base in giù e la punta in su, in un’aiuola drenata, a qualche centimetro e coperto. L’aglio del supermercato può essere trattato perché non germogli; è più sicuro quello da seme.
+it transplant | L’aglio si pianta a spicchio, non come un trapianto delicato. Se il gelo ne solleva uno, rincalzalo. Pacciama quando il suolo si è raffreddato, perché il gelo non li sollevi.
+it harvest | Quando le foglie basse imbruniscono e circa metà di quelle alte è ancora verde, leva un bulbo di prova. Gli spicchi devono riempire le tuniche. Un bulbo lasciato troppo si apre e si conserva peggio. Fallo asciugare al secco e all’aria.
+it tips | Taglia lo scapo del duro quando si arriccia, se vuoi un bulbo più grosso // Annaffia mentre il bulbo ingrossa, poi riduci verso la raccolta // Non conservare bulbi umidi in un sacchetto chiuso
+it region | Gli inverni freddi si piantano in autunno. Quelli miti pure, nella stagione fresca, spesso con tipi teneri, e il mese non è l’ottobre del nord. A sud, la piantagione d’autunno cade verso marzo–maggio.
+it lore | Gli almanacchi mettono i bulbi in luna calante. Se le tuniche di un bulbo maturo si stanno già aprendo, raccoglilo subito.
+pt-br name | Alho
+pt-br title | Quando plantar alho e colher as cabeças
+pt-br summary | Em clima frio, plante os dentes no outono enquanto der para trabalhar a terra, para as raízes crescerem antes do inverno e a folhagem ficar curta. O de pescoço mole serve a invernos amenos; o de pescoço duro precisa de inverno frio e solta um escapo.
+pt-br sow | Separe a cabeça na hora. Cada dente com a base para baixo e a ponta para cima, num canteiro drenado, a alguns centímetros e coberto. Alho de mercado pode ter sido tratado para não brotar; o de plantio é mais seguro.
+pt-br transplant | O alho se planta em dente, não como uma muda delicada. Se a geada levantar um dente, firme de novo. Cubra o solo quando ele esfriar, para a geada não erguer os dentes.
+pt-br harvest | Quando as folhas de baixo ficarem marrons e cerca de metade das de cima ainda estiver verde, arranque uma cabeça de prova. Os dentes devem encher as películas. Cabeça que passa do ponto se abre e guarda pior. Cure em lugar seco e arejado.
+pt-br tips | Corte o escapo do alho duro quando ele enrolar, se quiser uma cabeça maior // Regue enquanto o bulbo engrossa e diminua perto da colheita // Não guarde cabeças úmidas num saco fechado
+pt-br region | Invernos frios se plantam no outono. Os amenos também, na estação fresca, muitas vezes com pescoço mole, e o mês não é o outubro do norte. No sul, o plantio de outono cai por volta de março a maio.
+pt-br lore | Os almanaques reservam os bulbos para a minguante. Se as películas de uma cabeça madura já estão abrindo, colha logo.
+ja name | ニンニク
+ja title | ニンニクをいつ植え、いつ掘るか
+ja summary | 寒い土地では、土が耕せる秋に鱗片を植えます。冬の前に根が伸び、葉はあまり伸びません。軟茎種は穏やかな冬向き、硬茎種は寒い冬が必要で、花茎を出します。
+ja sow | 植える直前に球を分けます。平らな基部が下、尖りが上になるよう、水はけのよい畝に数センチ埋めて覆います。店の球は芽を止める処理があることがあります。種球の方が安全です。
+ja transplant | ニンニクは鱗片で植え、繊細な苗ではありません。霜で浮いたら押し戻します。土が冷えてからマルチし、霜で鱗片が持ち上がらないようにします。
+ja harvest | 下の葉が褐色になり、上の葉のおよそ半分がまだ緑のとき、試しの球を掘ります。鱗片は皮を満たしているはずです。置きすぎると割れ、保存が悪くなります。乾いた風通しで乾かします。
+ja tips | 大きな球が欲しい硬茎種は、花茎が巻いたら切る // 球が太る間は水をやり、収穫が近いと控える // 湿った球を密閉袋に入れない
+ja region | 寒い冬の畑は秋に植えます。穏やかな冬でも涼しい季節に植え、軟茎種が多く、月は北の十月ではありません。南半球の秋植えはおよそ三月から五月です。
+ja lore | 農事暦は球根を欠けていく月に置きます。熟した球の皮がすでに開いていたら、すぐに掘ります。
+@@ potato | vegetable | wane | umn-potato,flowers,lore | harvest
+en name | Potatoes
+en title | When to plant potatoes and dig them
+en summary | Plant healthy seed potatoes in loose soil that is workable and not waterlogged, around the time of the last frost. Cold, soggy ground rots the sets.
+en sow | Plant seed tubers, not a sprouted potato from a bag if you can get proper seed. In a cool spring, some gardeners chit them in a bright, frost-free place first. A New England custom used dandelion flowers as a prompt to check whether the soil was ready; that is a local sign of spring, not a rule for every climate.
+en transplant | You are planting tubers, not seedlings. Cover them and hill the stems as they grow so tubers stay in the dark. Any green skin has been in the light.
+en harvest | Dig new potatoes for the table after flowering if you want them small. For storage, wait until the tops die back and a test tuber’s skin stays put when you rub it with your thumb. Do not eat green flesh; cut it away or discard the tuber. Store in the dark.
+en tips | Do not plant into cold mud // Hill so tubers are never in the sun // Do not store potatoes with apples; apples give off ethylene, which encourages sprouting
+en region | Time the planting to soil, not to a month name. In the southern hemisphere that is the local spring. In hot climates, grow them in the coolest part of the year you can still keep watered.
+en lore | Almanacs link the underground crop to the waning moon. Dandelion bloom is a separate, local sign of spring.
+ru name | Картофель
+ru title | Когда сажать картофель и копать клубни
+ru summary | Сажайте здоровые семенные клубни в рыхлую почву, которая поддаётся обработке и не залита, около последнего заморозка. Холодная мокрая земля гноит посадки.
+ru sow | Сажайте семенной картофель, а не проросший клубень из магазина, если есть посадочный. Прохладной весной клубни иногда заранее проращивают в светлом безморозном месте. В Новой Англии цветение одуванчика служило поводом проверить, готова ли почва: это местный знак весны, а не правило для всякого климата.
+ru transplant | Вы сажаете клубни, не рассаду. Засыпайте их и окучивайте стебли, чтобы клубни оставались в темноте. Зелёная кожура была на свету.
+ru harvest | Молодой картофель для стола подкапывают после цветения, если нужны мелкие клубни. Для хранения дождитесь отмирания ботвы и проверьте: у зрелого кожура не сходит под большим пальцем. Зелёную мякоть не едят: срежьте её или выбросьте клубень. Храните в темноте.
+ru tips | Не сажайте в холодную грязь // Окучивайте, чтобы клубни не видели солнца // Не храните картофель с яблоками: яблоки выделяют этилен, и клубни прорастают
+ru region | Срок привязан к почве, а не к названию месяца. В южном полушарии это местная весна. В жарком климате растите в самой прохладной части года, где ещё можете поливать.
+ru lore | Альманахи связывают подземный урожай с убывающей Луной. Цветение одуванчика — отдельная местная примета весны.
+de name | Kartoffeln
+de title | Wann Kartoffeln legen und roden
+de summary | Gesunde Pflanzkartoffeln in lockeren, begehbaren und nicht staunassen Boden legen, um die Zeit des letzten Frostes. Kalte Nässe lässt die Knollen faulen.
+de sow | Pflanzgut legen, nicht eine gekeimte Kartoffel aus der Tüte, wenn Sie Pflanzgut bekommen. In einem kühlen Frühjahr treiben manche Gärtner sie vorher hell und frostfrei vor. In Neuengland war die Löwenzahnblüte ein Anlass, den Boden zu prüfen: ein lokales Frühlingszeichen, keine Regel für jedes Klima.
+de transplant | Sie legen Knollen, keine Jungpflanzen. Zudecken und die Stängel anhäufeln, damit die Knollen dunkel bleiben. Grüne Schale war im Licht.
+de harvest | Frühkartoffeln nach der Blüte für den Tisch, wenn Sie sie klein wollen. Fürs Lager warten, bis das Kraut abstirbt und die Schale beim Daumentest hält. Grünes Fleisch nicht essen; wegschneiden oder die Knolle verwerfen. Dunkel lagern.
+de tips | Nicht in kalten Schlamm legen // Anhäufeln, damit keine Knolle in die Sonne kommt // Kartoffeln nicht bei Äpfeln lagern; Äpfel geben Ethylen ab, das Keimen fördert
+de region | Der Termin hängt am Boden, nicht am Monatsnamen. Auf der Südhalbkugel ist das der dortige Frühling. In heißem Klima in der kühlsten Zeit des Jahres, die Sie noch gießen können.
+de lore | Almanache binden die Knolle an den abnehmenden Mond. Die Löwenzahnblüte ist ein eigenes, örtliches Frühlingszeichen.
+es name | Patatas
+es title | Cuándo plantar patatas y sacarlas
+es summary | Planta tubérculos de siembra sanos en tierra suelta, trabajable y no encharcada, cerca de la última helada. El suelo frío y empapado pudre la simiente.
+es sow | Planta patata de siembra, no una patata brotada de la bolsa si puedes conseguir simiente. En una primavera fresca, algunos hortelanos las hacen brotar antes en un sitio luminoso y sin helada. En Nueva Inglaterra la flor del diente de león invitaba a mirar si la tierra estaba lista: es una señal local de primavera, no una regla para todo clima.
+es transplant | Plantas tubérculos, no plantones. Tápalos y aporca los tallos para que los tubérculos queden a oscuras. La piel verde ha estado a la luz.
+es harvest | Saca patatas nuevas para la mesa después de la flor si las quieres pequeñas. Para guardar, espera a que se seque la mata y a que la piel de un tubérculo de prueba no se vaya bajo el pulgar. No comas la carne verde; córtala o tira el tubérculo. Guarda en oscuridad.
+es tips | No plantes en barro frío // Aporca para que ningún tubérculo vea el sol // No guardes patatas con manzanas; las manzanas sueltan etileno, que hace brotar
+es region | La fecha va con el suelo, no con el nombre del mes. En el sur es la primavera de allí. En clima cálido, cultívalas en la parte más fresca del año en la que aún puedas regar.
+es lore | Los almanaques ligan el cultivo subterráneo a la menguante. La flor del diente de león es una señal de primavera aparte y local.
+fr name | Pommes de terre
+fr title | Quand planter les pommes de terre et les arracher
+fr summary | Plantez des plants sains dans une terre meuble, travaillable et non détrempée, autour de la dernière gelée. Le sol froid et gorgé d’eau fait pourrir les plants.
+fr sow | Plantez des plants certifiés, pas une pomme de terre germée du sac si vous pouvez avoir du plant. Dans un printemps frais, certains jardiniers les font germer d’abord au clair et hors gel. En Nouvelle-Angleterre, la fleur du pissenlit invitait à vérifier si le sol était prêt : un signe local de printemps, pas une règle pour tout climat.
+fr transplant | Vous plantez des tubercules, pas des plants feuillus. Recouvrez-les et buttez les tiges pour que les tubercules restent dans le noir. Une peau verte a vu la lumière.
+fr harvest | Arrachez des primeurs pour la table après la floraison si vous les voulez petites. Pour la conservation, attendez que les fanes meurent et que la peau d’un tubercule d’essai tienne sous le pouce. Ne mangez pas la chair verte ; coupez-la ou jetez le tubercule. Stockez à l’obscurité.
+fr tips | Ne plantez pas dans une boue froide // Buttez pour qu’aucun tubercule ne voie le soleil // Ne stockez pas les pommes de terre avec les pommes ; les pommes dégagent de l’éthylène, qui fait germer
+fr region | La date suit le sol, pas le nom du mois. Dans l’hémisphère sud, c’est le printemps de là-bas. En climat chaud, cultivez-les dans la partie la plus fraîche de l’année où vous pouvez encore arroser.
+fr lore | Les almanachs lient la culture souterraine à la lune décroissante. La floraison du pissenlit est un signe de printemps à part, et local.
+it name | Patate
+it title | Quando piantare le patate e raccoglierle
+it summary | Pianta tuberi da seme sani in terra sciolta, lavorabile e non acquitrinosa, intorno all’ultima gelata. Il suolo freddo e fradicio fa marcire i tuberi.
+it sow | Pianta patate da seme, non una patata germogliata del sacchetto se puoi avere semente vera. In una primavera fresca, alcuni ortolani le fanno pregermogliare al chiaro e al riparo dal gelo. Nel New England il fiore del dente di leone invitava a controllare se la terra era pronta: un segno locale di primavera, non una regola per ogni clima.
+it transplant | Pianti tuberi, non piantine. Coprili e rincalza i fusti perché i tuberi restino al buio. La buccia verde ha visto la luce.
+it harvest | Scava le novelle per tavola dopo la fioritura se le vuoi piccole. Per conservare, aspetta che la vegetazione muoia e che la buccia di un tubero di prova non ceda sotto il pollice. Non mangiare la polpa verde; tagliala o scarta il tubero. Conserva al buio.
+it tips | Non piantare nel fango freddo // Rincalza perché nessun tubero veda il sole // Non conservare le patate con le mele; le mele emettono etilene, che fa germogliare
+it region | La data segue il suolo, non il nome del mese. A sud è la primavera di là. In clima caldo, coltivale nella parte più fresca dell’anno in cui riesci ancora ad annaffiare.
+it lore | Gli almanacchi legano il raccolto sotterraneo alla luna calante. La fioritura del dente di leone è un segno di primavera a parte, e locale.
+pt-br name | Batatas
+pt-br title | Quando plantar batatas e colhê-las
+pt-br summary | Plante batata-semente sadia em terra solta, trabalhável e não encharcada, perto da última geada. Solo frio e encharcado apodrece a semente.
+pt-br sow | Plante batata de plantio, não uma batata brotada do saco se puder ter semente própria. Numa primavera fresca, alguns hortelãos deixam brotar antes num lugar claro e sem geada. Na Nova Inglaterra a flor do dente-de-leão convidava a ver se a terra estava pronta: um sinal local de primavera, não uma regra para todo clima.
+pt-br transplant | Você planta tubérculos, não mudas. Cubra e chegue terra nos caules para os tubérculos ficarem no escuro. Casca verde esteve na luz.
+pt-br harvest | Tire batatas novas para a mesa depois da floração se as quiser pequenas. Para guardar, espere a rama morrer e a casca de um tubérculo de prova não sair sob o polegar. Não coma a polpa verde; corte-a ou descarte o tubérculo. Guarde no escuro.
+pt-br tips | Não plante em lama fria // Amontoe para nenhum tubérculo ver o sol // Não guarde batatas com maçãs; as maçãs soltam etileno, que faz brotar
+pt-br region | A data segue o solo, não o nome do mês. No sul é a primavera de lá. Em clima quente, cultive na parte mais fresca do ano em que ainda consiga regar.
+pt-br lore | Os almanaques ligam a cultura subterrânea à minguante. A flor do dente-de-leão é um sinal de primavera à parte, e local.
+ja name | ジャガイモ
+ja title | ジャガイモをいつ植え、いつ掘るか
+ja summary | 健全な種いもを、耕せて滞水していない軟らかい土に、終霜の頃に植えます。冷たく湿った土は種いもを腐らせます。
+ja sow | できれば袋の中で芽を出した食用いもではなく、種いもを植えます。涼しい春には、霜の当たらない明るい場所で先に芽を出させる人もいます。ニューイングランドではタンポポの花が、土の準備を見る合図でした。それはその土地の春のしるしで、あらゆる気候の規則ではありません。
+ja transplant | 植えるのは苗ではなく塊茎です。覆い、茎を土寄せして塊茎を暗く保ちます。緑の皮は光に当たった印です。
+ja harvest | 小さく食べたい新じゃがは、開花のあと掘ります。保存用は茎葉が枯れ、試しのいもの皮が親指でこすっても残るまで待ちます。緑の果肉は食べません。切り除くか、いもを捨てます。暗所で保存します。
+ja tips | 冷たい泥には植えない // いもが日に当たらないよう土寄せする // ジャガイモをリンゴと一緒に置かない。リンゴのエチレンはいもの芽を促す
+ja region | 時期は月の名前ではなく土に合わせます。南半球ではそこの春です。暑い気候では、まだ水をやれる範囲で、一年でいちばん涼しい時期に作ります。
+ja lore | 農事暦は地下の収穫を欠けていく月に結びます。タンポポの花は、それとは別の、その土地の春のしるしです。

@@ -1,0 +1,146 @@
+@@ strawberry | berry | mixed | rhs-strawberry,lore | harvest,watering
+en name | Strawberries
+en title | When to plant strawberries
+en summary | Plant strawberries so the crown sits at soil level: buried crowns rot, and crowns sitting in the air dry out. June-bearers crop once; everbearers and day-neutrals crop over a longer stretch.
+en sow | Buy plants or rooted runners, not a packet as the usual start. In cold climates plant in early spring; in mild climates autumn planting is common while the soil is still warm.
+en transplant | Set the crown level with the soil, firm it, and water in. Do not bury the growing point. Space them so air can move.
+en harvest | Pick when the berry is fully coloured, with the cap. Leave mouldy fruit off the bed. A bed of June-bearers is often renewed after a few years.
+en tips | Fruit touching wet soil rots; straw or another mulch keeps it clean // Do not bury the crown // The first flowers on a new plant are sometimes removed so the plant establishes, a practice, not a moon rule
+en region | Cool-season planting. Hot climates struggle in midsummer; the southern hemisphere uses its own cool months. Birds will find a ripe bed.
+en lore | Some almanacs plant crowns on the waning moon as root work, and group the fruit with the waxing moon. Either is optional inside the planting season.
+ru name | Земляника
+ru title | Когда сажать землянику
+ru summary | Сажайте так, чтобы сердечко было на уровне почвы: заглублённое гниёт, а висящее в воздухе сохнет. Однократно плодоносящие отдают урожай один раз, ремонтантные и нейтральные к дню — дольше.
+ru sow | Обычный старт — растения или укоренённые усы, не пакет семян. В холодном климате сажают ранней весной, в мягком часто осенью, пока почва ещё тёплая.
+ru transplant | Сердечко на уровне почвы, обожмите и полейте. Точку роста не заглубляйте. Оставьте место воздуху.
+ru harvest | Снимайте, когда ягода полностью окрашена, с чашечкой. Гнилые плоды с грядки убирайте. Грядку однократно плодоносящих часто обновляют через несколько лет.
+ru tips | Ягода на мокрой почве гниёт; солома или другая мульча держит её чистой // Не заглубляйте сердечко // Первые цветки на новом растении иногда удаляют, чтобы оно прижилось: это приём, не лунное правило
+ru region | Посадка в прохладный сезон. В жаре середина лета трудна. Южное полушарие берёт свои прохладные месяцы. Птицы найдут спелую грядку.
+ru lore | Одни альманахи сажают розетки на убывающей Луне как работу с корнями, другие относят плод к растущей. И то и другое необязательно внутри сезона посадки.
+de name | Erdbeeren
+de title | Wann Erdbeeren pflanzen
+de summary | So pflanzen, dass das Herz auf Bodenhöhe sitzt: eingegrabene Herzen faulen, frei hängende trocknen. Einmaltragende tragen einmal, immertragende und tagneutrale über längere Zeit.
+de sow | Üblich sind Pflanzen oder bewurzelte Ausläufer, nicht eine Tüte Saat. In kaltem Klima im zeitigen Frühjahr, in mildem oft im Herbst, solange der Boden warm ist.
+de transplant | Das Herz auf Bodenhöhe, andrücken und angießen. Den Vegetationspunkt nicht eingraben. Abstand für Luft lassen.
+de harvest | Pflücken, wenn die Beere voll ausgefärbt ist, mit Kelch. Schimmelige Früchte vom Beet nehmen. Ein Beet einmaltragender Sorten wird oft nach einigen Jahren erneuert.
+de tips | Frucht auf nassem Boden fault; Stroh oder andere Mulch hält sie sauber // Das Herz nicht eingraben // Die ersten Blüten einer neuen Pflanze werden manchmal entfernt, damit sie einwurzelt: eine Praxis, keine Mondregel
+de region | Pflanzung in der kühlen Saison. In der Hitze ist der Hochsommer schwer. Die Südhalbkugel nimmt ihre kühlen Monate. Vögel finden ein reifes Beet.
+de lore | Manche Almanache pflanzen die Herzen am abnehmenden Mond als Wurzelarbeit, andere stellen die Frucht zum zunehmenden. Beides ist innerhalb der Pflanzzeit freiwillig.
+es name | Fresas
+es title | Cuándo plantar fresas
+es summary | Planta de modo que la corona quede a ras del suelo: enterrada se pudre, y al aire se seca. Las de junio dan una vez; las remontantes y las de día neutro, durante más tiempo.
+es sow | Lo habitual son plantas o estolones enraizados, no un sobre de semilla. En clima frío, a principios de primavera; en clima suave, es común plantar en otoño con el suelo aún templado.
+es transplant | La corona a ras, afirma y riega. No entierres el punto de crecimiento. Deja sitio al aire.
+es harvest | Coge cuando la fresa esté del todo coloreada, con el cáliz. Quita del bancal la fruta mohosa. Un bancal de las de una cosecha se renueva a menudo a los pocos años.
+es tips | La fruta sobre suelo mojado se pudre; paja u otro acolchado la mantiene limpia // No entierres la corona // A veces se quitan las primeras flores de una planta nueva para que arraigue: es una práctica, no una regla lunar
+es region | Plantación de estación fresca. En clima cálido el pleno verano es difícil. El sur usa sus meses frescos. Los pájaros encontrarán un bancal maduro.
+es lore | Unos almanaques plantan las coronas en menguante como trabajo de raíz, y otros agrupan el fruto con la creciente. Las dos son opcionales dentro de la temporada.
+fr name | Fraisiers
+fr title | Quand planter les fraisiers
+fr summary | Plantez de façon que le collet soit au niveau du sol : enterré il pourrit, et en l’air il sèche. Les non remontants donnent une fois ; les remontants et les indifférents, plus longtemps.
+fr sow | L’usage est des plants ou des stolons racinés, pas un sachet de graine. En climat froid, au début du printemps ; en climat doux, la plantation d’automne est courante tant que le sol est chaud.
+fr transplant | Le collet au niveau du sol, tassez et arrosez. N’enterrez pas le point de croissance. Laissez passer l’air.
+fr harvest | Cueillez quand le fruit est entièrement coloré, avec la collerette. Ôtez du carré les fruits moisis. Une planche de non remontants se renouvelle souvent après quelques années.
+fr tips | Un fruit sur sol mouillé pourrit ; de la paille ou un autre paillis le garde propre // N’enterrez pas le collet // On ôte parfois les premières fleurs d’un jeune plant pour qu’il s’installe : une pratique, pas une règle lunaire
+fr region | Plantation de saison fraîche. En climat chaud, le plein été est difficile. Le sud utilise ses mois frais. Les oiseaux trouveront une planche mûre.
+fr lore | Certains almanachs plantent les collets en lune décroissante comme travail de racines, d’autres rangent le fruit en lune croissante. Les deux sont facultatifs dans la saison de plantation.
+it name | Fragole
+it title | Quando piantare le fragole
+it summary | Pianta in modo che la corona stia a livello del suolo: interrata marcisce, e in aria secca. Le unifere danno una volta; le rifiorenti e le day-neutral, più a lungo.
+it sow | L’uso è piante o stoloni radicati, non una busta di seme. In clima freddo, a inizio primavera; in clima mite, è comune piantare in autunno col suolo ancora caldo.
+it transplant | La corona a livello del suolo, premi e annaffia. Non interrare il punto di crescita. Lascia passare l’aria.
+it harvest | Cogli quando il frutto è del tutto colorato, col calice. Togli dal letto i frutti ammuffiti. Un letto di unifere si rinnova spesso dopo qualche anno.
+it tips | Il frutto sul suolo bagnato marcisce; paglia o un’altra pacciamatura lo tiene pulito // Non interrare la corona // A volte si tolgono i primi fiori di una pianta nuova perché attecchisca: una pratica, non una regola lunare
+it region | Impianto di stagione fresca. In clima caldo la piena estate è difficile. Il sud usa i suoi mesi freschi. Gli uccelli troveranno un letto maturo.
+it lore | Alcuni almanacchi piantano le corone in luna calante come lavoro di radici, altri mettono il frutto in crescente. Entrambe sono facoltative nella stagione d’impianto.
+pt-br name | Morangos
+pt-br title | Quando plantar morangos
+pt-br summary | Plante de modo que a coroa fique no nível do solo: enterrada apodrece, e no ar seca. Os de uma safra dão uma vez; os remontantes e os de dia neutro, por mais tempo.
+pt-br sow | O usual são plantas ou estolões enraizados, não um pacote de semente. Em clima frio, no começo da primavera; em clima ameno, o plantio de outono é comum com o solo ainda quente.
+pt-br transplant | A coroa no nível do solo, firme e regue. Não enterre o ponto de crescimento. Deixe passar ar.
+pt-br harvest | Colha quando a fruta estiver toda colorida, com o cálice. Tire da cama a fruta mofada. Uma cama dos de uma safra muitas vezes se renova depois de alguns anos.
+pt-br tips | Fruta no solo molhado apodrece; palha ou outra cobertura a mantém limpa // Não enterre a coroa // Às vezes se tiram as primeiras flores de uma planta nova para ela pegar: uma prática, não uma regra da Lua
+pt-br region | Plantio de estação fresca. Em clima quente o auge do verão é difícil. O sul usa os meses frescos dele. Os pássaros acham uma cama madura.
+pt-br lore | Uns almanaques plantam as coroas na minguante como trabalho de raiz, outros agrupam o fruto com a crescente. As duas são opcionais dentro da estação.
+ja name | イチゴ
+ja title | イチゴをいつ植えるか
+ja summary | クラウンが地面と同じ高さになるよう植えます。埋めると腐り、浮かせると乾きます。一季なりは一度実り、四季なりや中日性はより長く実ります。
+ja sow | 普通は苗か発根したランナーで、種の袋ではありません。寒い土地では早春、穏やかな土地では土がまだ暖かい秋の植え付けが一般的です。
+ja transplant | クラウンを地際に、押さえて水をやります。成長点は埋めません。風が通る間隔を取ります。
+ja harvest | 実が全体に色づいたら、へた付きで採ります。カビた実は畝から除きます。一季なりの畝は、数年で更新することが多いです。
+ja tips | 湿った土に触れた実は腐る。わらや別のマルチで清潔に保つ // クラウンは埋めない // 新しい株の最初の花を取るのは、活着させるやり方であり、月の規則ではない
+ja region | 涼しい季節の植え付けです。暑い気候の盛夏は難しいです。南半球は自分の涼しい月を使います。熟した畝は鳥に見つかります。
+ja lore | クラウンは根の仕事として欠けていく月に、実は満ちていく月に、と分ける暦もあります。どちらも植え季の中では任意です。
+@@ raspberry | berry | wane | rhs-raspberry,lore | pruning
+en name | Raspberries
+en title | When to plant raspberries
+en summary | Plant dormant canes in early spring where winters are cold, or in late autumn where winters are mild. Do not plant where tomatoes, potatoes, eggplant or peppers have recently grown if verticillium wilt is a local risk.
+en sow | Canes, not a seed packet, are the usual start. Summer-fruiting types crop on last year’s canes; primocane types can crop on the current year’s canes. Know which you bought before you prune.
+en transplant | Plant at the same depth the cane grew, in full sun, with a trellis in mind. Water in and keep the row weeded. Do not let the roots dry out while you plant.
+en harvest | Pick when the berry leaves the core cleanly and is fully coloured. Daily picking in warm weather keeps mould down.
+en tips | Pruning depends on the type; cutting all canes of a summer-fruiting variety removes next year’s crop // A trellis keeps fruit off the soil // Do not ignore a site that grew wilt-prone crops
+en region | They want sun and a cool to mild season. In hot climates they struggle. Southern-hemisphere planting follows local dormancy.
+en lore | Almanacs often plant woody canes on the waning moon. The previous crop on that ground matters more.
+ru name | Малина
+ru title | Когда сажать малину
+ru summary | Спящие побеги сажают ранней весной там, где зима холодная, и поздней осенью там, где она мягкая. Не сажайте там, где недавно росли томаты, картофель, баклажаны или перец, если в вашем краю бывает вертициллёз.
+ru sow | Обычный старт — побеги, не пакет семян. Летние сорта плодоносят на прошлогодних побегах, ремонтантные могут — на побегах этого года. Прежде чем резать, узнайте, что купили.
+ru transplant | Сажайте на ту же глубину, на полном солнце, заранее думая об опоре. Полейте и держите ряд без сорняков. Пока сажаете, не дайте корням высохнуть.
+ru harvest | Снимайте, когда ягода чисто сходит с плодоложа и полностью окрашена. В тепле ежедневный сбор снижает плесень.
+ru tips | Обрезка зависит от типа: если срезать все побеги летнего сорта, урожая следующего года не будет // Опора держит ягоду над почвой // Не игнорируйте место, где росли культуры, склонные к увяданию
+ru region | Им нужны солнце и прохладный или мягкий сезон. В жаре им трудно. Посадка в южном полушарии следует за местным покоем.
+ru lore | Альманахи часто сажают деревянистые побеги на убывающей Луне. Важнее, что росло на этой земле раньше.
+de name | Himbeeren
+de title | Wann Himbeeren pflanzen
+de summary | Ruhende Ruten im zeitigen Frühjahr pflanzen, wo der Winter kalt ist, oder im Spätherbst, wo er mild ist. Nicht dorthin, wo kürzlich Tomaten, Kartoffeln, Auberginen oder Paprika standen, wenn Verticillium bei Ihnen vorkommt.
+de sow | Üblich sind Ruten, nicht eine Saattüte. Sommertragende fruchten am vorjährigen Holz, herbsttragende können am diesjährigen. Wissen Sie, was Sie gekauft haben, bevor Sie schneiden.
+de transplant | So tief setzen, wie die Rute stand, in voller Sonne, mit einem Gerüst im Sinn. Angießen und die Reihe unkrautfrei halten. Die Wurzeln beim Pflanzen nicht austrocknen lassen.
+de harvest | Pflücken, wenn die Beere sich sauber vom Zapfen löst und voll ausgefärbt ist. Tägliches Pflücken bei Wärme hält Schimmel klein.
+de tips | Der Schnitt hängt vom Typ ab; alle Ruten einer sommertragenden Sorte zu entfernen nimmt die Ernte des nächsten Jahres // Ein Gerüst hält die Frucht vom Boden // Einen Platz nach welkekranken Kulturen nicht ignorieren
+de region | Sie wollen Sonne und eine kühle bis milde Saison. In der Hitze tun sie sich schwer. Die Südhalbkugel folgt der dortigen Ruhe.
+de lore | Almanache pflanzen Holzruten oft am abnehmenden Mond. Was vorher auf dem Boden stand, wiegt mehr.
+es name | Frambuesas
+es title | Cuándo plantar frambuesas
+es summary | Planta cañas en reposo a principios de primavera donde el invierno es frío, o a finales de otoño donde es suave. No plantes donde hace poco hubo tomates, patatas, berenjenas o pimientos si la verticilosis es un riesgo local.
+es sow | Lo habitual son cañas, no un sobre de semilla. Las de verano fructifican en la caña del año anterior; las de caña del año pueden fructificar en la del año en curso. Ten claro cuál compraste antes de podar.
+es transplant | Planta a la misma profundidad, a pleno sol, pensando en un soporte. Riega y mantén la hilera sin hierbas. No dejes secar las raíces mientras plantas.
+es harvest | Coge cuando el fruto se suelta limpio del receptáculo y está del todo coloreado. Una cosecha diaria con calor baja el moho.
+es tips | La poda depende del tipo; cortar todas las cañas de una variedad de verano quita la cosecha del año siguiente // Un soporte aparta el fruto del suelo // No ignores un sitio que llevó cultivos propensos a la marchitez
+es region | Quieren sol y una estación fresca o suave. En clima cálido lo pasan mal. El sur sigue el reposo local.
+es lore | Los almanaques suelen plantar las cañas leñosas en menguante. Importa más el cultivo anterior en ese suelo.
+fr name | Framboisiers
+fr title | Quand planter des framboisiers
+fr summary | Plantez des cannes en repos au début du printemps là où l’hiver est froid, ou en fin d’automne là où il est doux. Ne plantez pas là où tomates, pommes de terre, aubergines ou poivrons ont poussé récemment si la verticilliose est un risque local.
+fr sow | L’usage est des cannes, pas un sachet. Les non remontants fructifient sur le bois de l’an passé ; les remontants peuvent fructifier sur les cannes de l’année. Sachez ce que vous avez acheté avant de tailler.
+fr transplant | Plantez à la même profondeur, en plein soleil, en pensant au palissage. Arrosez et tenez le rang sans herbes. Ne laissez pas les racines sécher pendant la plantation.
+fr harvest | Cueillez quand le fruit quitte nettement le réceptacle et est entièrement coloré. Une cueillette quotidienne par chaleur limite la moisissure.
+fr tips | La taille dépend du type ; couper toutes les cannes d’une variété d’été supprime la récolte de l’an prochain // Un palissage garde le fruit hors du sol // N’ignorez pas un emplacement qui a porté des cultures sensibles au flétrissement
+fr region | Ils veulent le soleil et une saison fraîche à douce. En climat chaud, ils peinent. L’hémisphère sud suit le repos local.
+fr lore | Les almanachs plantent souvent les cannes ligneuses en lune décroissante. La culture précédente sur ce sol compte plus.
+it name | Lamponi
+it title | Quando piantare i lamponi
+it summary | Pianta canne in riposo a inizio primavera dove l’inverno è freddo, o a fine autunno dove è mite. Non piantare dove di recente c’erano pomodori, patate, melanzane o peperoni se la verticilliosi è un rischio locale.
+it sow | L’uso è canne, non una busta di seme. Le unifere fruttificano sul legno dell’anno prima; le rifiorenti possono fruttificare sulle canne dell’anno. Sappi che cosa hai comprato prima di potare.
+it transplant | Pianta alla stessa profondità, in pieno sole, pensando a un sostegno. Annaffia e tieni la fila senza erbe. Non lasciare seccare le radici mentre pianti.
+it harvest | Cogli quando il frutto si stacca netto dal ricettacolo ed è del tutto colorato. Una raccolta quotidiana col caldo limita la muffa.
+it tips | La potatura dipende dal tipo; tagliare tutte le canne di una varietà unifera toglie il raccolto dell’anno dopo // Un sostegno tiene il frutto lontano dal suolo // Non ignorare un posto che ha ospitato colture soggette ad avvizzimento
+it region | Vogliono sole e una stagione fresca o mite. In clima caldo faticano. Il sud segue il riposo locale.
+it lore | Gli almanacchi piantano spesso le canne legnose in luna calante. Conta di più la coltura precedente su quel suolo.
+pt-br name | Framboesas
+pt-br title | Quando plantar framboesas
+pt-br summary | Plante canas em repouso no começo da primavera onde o inverno é frio, ou no fim do outono onde é ameno. Não plante onde há pouco houve tomate, batata, berinjela ou pimentão se a verticiliose for um risco local.
+pt-br sow | O usual são canas, não um pacote de semente. As de verão frutificam na cana do ano anterior; as de primocana podem frutificar na cana do ano. Saiba o que comprou antes de podar.
+pt-br transplant | Plante na mesma profundidade, em sol pleno, pensando num suporte. Regue e mantenha a linha sem mato. Não deixe as raízes secarem enquanto planta.
+pt-br harvest | Colha quando a fruta sair limpa do receptáculo e estiver toda colorida. Uma colheita diária no calor baixa o mofo.
+pt-br tips | A poda depende do tipo; cortar todas as canas de uma variedade de verão tira a safra do ano seguinte // Um suporte tira a fruta do solo // Não ignore um lugar que levou culturas sujeitas à murcha
+pt-br region | Querem sol e uma estação fresca ou amena. Em clima quente penam. O sul segue o repouso local.
+pt-br lore | Os almanaques costumam plantar canas lenhosas na minguante. A cultura anterior naquele solo pesa mais.
+ja name | ラズベリー
+ja title | ラズベリーをいつ植えるか
+ja summary | 休眠した茎は、冬が寒い土地では早春に、穏やかな土地では晩秋に植えます。バーティシリウムが土地の危険なら、最近トマト、ジャガイモ、ナス、トウガラシを植えた場所には植えません。
+ja sow | 普通は茎で、種の袋ではありません。夏実りは前年の茎に実り、プリモケインは当年の茎に実ることがあります。剪定の前に、買った型を知ってください。
+ja transplant | 育っていた深さに、全日光で、支柱を考えて植えます。水をやり、列の雑草を抑えます。植えている間に根を乾かさないでください。
+ja harvest | 実が芯からきれいに離れ、全体に色づいたら採ります。暖かい時期の毎日の収穫は、カビを抑えます。
+ja tips | 剪定は型によります。夏実り品種の茎を全部切ると、翌年の実がなくなります // 支柱は実を土から離す // 萎凋しやすい作物のあと地を無視しない
+ja region | 日当たりと、涼しいから穏やかな季節を求めます。暑い気候では苦労します。南半球の植え時は、そこの休眠に従います。
+ja lore | 農事暦は木質の茎を欠けていく月に植えることが多いです。その土の前作の方が重要です。

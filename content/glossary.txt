@@ -1,0 +1,204 @@
+@@ waxing
+en term | Waxing moon
+en def | The bright part of the Moon is growing, from new moon toward full moon.
+ru term | Растущая Луна
+ru def | Светлая часть Луны увеличивается, от новолуния к полнолунию.
+de term | Zunehmender Mond
+de def | Der helle Teil des Mondes wächst, vom Neumond zum Vollmond.
+es term | Luna creciente
+es def | La parte clara de la Luna aumenta, de luna nueva a luna llena.
+fr term | Lune croissante
+fr def | La partie claire de la Lune grandit, de la nouvelle lune à la pleine lune. Ce n’est pas la lune montante.
+it term | Luna crescente
+it def | La parte chiara della Luna aumenta, da luna nuova a luna piena.
+pt-br term | Lua crescente
+pt-br def | A parte clara da Lua aumenta, da lua nova à lua cheia.
+ja term | 満ちていく月
+ja def | 月の明るい部分が増えることで、新月から満月へ向かいます。
+@@ waning
+en term | Waning moon
+en def | The bright part is shrinking, from full moon toward the next new moon.
+ru term | Убывающая Луна
+ru def | Светлая часть уменьшается, от полнолуния к следующему новолунию.
+de term | Abnehmender Mond
+de def | Der helle Teil schrumpft, vom Vollmond zum nächsten Neumond.
+es term | Luna menguante
+es def | La parte clara mengua, de luna llena a la siguiente luna nueva.
+fr term | Lune décroissante
+fr def | La partie claire diminue, de la pleine lune à la nouvelle lune suivante. Ce n’est pas la lune descendante.
+it term | Luna calante
+it def | La parte chiara diminuisce, da luna piena alla luna nuova seguente.
+pt-br term | Lua minguante
+pt-br def | A parte clara diminui, da lua cheia à lua nova seguinte.
+ja term | 欠けていく月
+ja def | 明るい部分が減ることで、満月から次の新月へ向かいます。
+@@ gibbous
+en term | Gibbous
+en def | More than half the disc is lit, but it is not yet, or no longer, full. Waxing gibbous comes before full moon; waning gibbous comes after.
+ru term | Больше половины
+ru def | Освещено больше половины диска, но это ещё не полнолуние или уже не оно. До полнолуния диск растёт, после — убывает.
+de term | Über halb
+de def | Mehr als die Hälfte der Scheibe ist hell, aber es ist noch nicht oder nicht mehr Vollmond. Vorher nimmt der Mond zu, danach ab.
+es term | Gibosa
+es def | Más de la mitad del disco está iluminada, pero aún no es luna llena o ya no lo es. La gibosa creciente va antes; la menguante, después.
+fr term | Gibbeuse
+fr def | Plus de la moitié du disque est éclairée, sans être encore ou encore pleine. La gibbeuse croissante précède la pleine lune ; la décroissante la suit.
+it term | Gibbosa
+it def | Più di metà del disco è illuminata, ma non è ancora o non è più piena. La gibbosa crescente precede la luna piena; la calante la segue.
+pt-br term | Gibosa
+pt-br def | Mais da metade do disco está iluminada, mas ainda não é lua cheia ou já não é. A gibosa crescente vem antes; a minguante, depois.
+ja term | 凸月
+ja def | 円盤の半分より多くが明るいが、まだ満月ではないか、もう満月ではない状態です。満ちる凸月は満月の前、欠ける凸月は満月のあとです。
+@@ utc
+en term | UTC
+en def | Coordinated Universal Time, the single clock used for the quarter times. Convert it to your zone; near a quarter the civil date can shift by a day.
+ru term | UTC
+ru def | Всемирное координированное время, одни часы для моментов четвертей. Переведите его в свой пояс: около четверти календарная дата может сдвинуться на сутки.
+de term | UTC
+de def | Koordinierte Weltzeit, die eine Uhr der Viertelzeiten. Rechnen Sie in Ihre Zone um; nahe einem Viertel kann das Datum um einen Tag springen.
+es term | UTC
+es def | Tiempo universal coordinado, el reloj único de las horas de los cuartos. Conviértelo a tu zona; cerca de un cuarto la fecha civil puede moverse un día.
+fr term | UTC
+fr def | Temps universel coordonné, l’horloge unique des quartiers. Convertissez-le dans votre fuseau ; près d’un quartier la date civile peut décaler d’un jour.
+it term | UTC
+it def | Tempo universale coordinato, l’orologio unico dei quarti. Convertilo nel tuo fuso; vicino a un quarto la data civile può spostarsi di un giorno.
+pt-br term | UTC
+pt-br def | Tempo universal coordenado, o relógio único dos quartos. Converta para o seu fuso; perto de um quarto a data civil pode mudar um dia.
+ja term | 協定世界時
+ja def | 四分点の時刻に使う一つの時計です。自分の時刻に換算してください。四分点の近くでは、暦日が一日ずれることがあります。
+@@ frost
+en term | Last frost
+en def | The last spring night you expect a killing freeze where you garden. It is local. Count seed-starting weeks back from it, not from a month name.
+ru term | Последний заморозок
+ru def | Последняя весенняя ночь, когда вы ждёте губительный мороз у себя в саду. Она местная. Недели рассады отсчитывают от неё, а не от названия месяца.
+de term | Letzter Frost
+de def | Die letzte Frühlingsnacht, an der Sie an Ihrem Ort einen tötenden Frost erwarten. Sie ist örtlich. Die Wochen der Anzucht zählen von ihr zurück, nicht vom Monatsnamen.
+es term | Última helada
+es def | La última noche de primavera en la que esperas una helada que mate, donde cultivas. Es local. Las semanas del semillero se cuentan desde ella, no desde el nombre del mes.
+fr term | Dernière gelée
+fr def | La dernière nuit de printemps où vous attendez un gel destructeur là où vous jardinez. Elle est locale. Les semaines de semis se comptent depuis elle, pas depuis le nom du mois.
+it term | Ultima gelata
+it def | L’ultima notte di primavera in cui ti aspetti un gelo che uccide, dove coltivi. È locale. Le settimane di semina si contano da lei, non dal nome del mese.
+pt-br term | Última geada
+pt-br def | A última noite de primavera em que você espera um gelo que mate, onde cultiva. É local. As semanas de muda se contam a partir dela, não do nome do mês.
+ja term | 終霜
+ja def | 自分の畑で、春の最後に作物を枯らす霜を予想する夜です。土地のものです。苗の週数は月の名前からではなく、そこから数えます。
+@@ harden
+en term | Harden off
+en def | Give indoor plants longer spells outdoors for about a week before planting, and bring them in if frost is forecast.
+ru term | Закалка
+ru def | Перед высадкой около недели удлиняйте рассаде прогулки на воздухе и заносите её, если обещают заморозок.
+de term | Abhärten
+de def | Zimmerpflanzen vor dem Pflanzen etwa eine Woche lang länger ins Freie stellen und hereinholen, wenn Frost angesagt ist.
+es term | Aclimatar
+es def | Dar a las plantas de interior salidas cada vez más largas durante cerca de una semana antes de plantar, y meterlas si anuncian helada.
+fr term | Endurcir
+fr def | Donner aux plants d’intérieur des sorties de plus en plus longues pendant environ une semaine avant la plantation, et les rentrer si une gelée est annoncée.
+it term | Abituare all’aria
+it def | Dare alle piante da interno uscite sempre più lunghe per circa una settimana prima del trapianto, e riportarle dentro se è annunciata gelata.
+pt-br term | Acostumar
+pt-br def | Dar às plantas de interior saídas cada vez mais longas por cerca de uma semana antes de plantar, e recolhê-las se houver previsão de geada.
+ja term | 慣らす
+ja def | 植える前のおよそ一週、室内の苗を外に出す時間を延ばし、霜の予報があれば取り込むことです。
+@@ graft
+en term | Graft union
+en def | The join between the fruiting variety and the rootstock. On apple, pear and plum it stays above the soil. If it is buried, the top may root and you lose the rootstock’s effect.
+ru term | Место прививки
+ru def | Стык плодового сорта и подвоя. У яблони, груши и сливы его оставляют над почвой. Если заглубить, верх может дать свои корни, и действие подвоя пропадёт.
+de term | Veredelungsstelle
+de def | Die Verbindung von Edelsorte und Unterlage. Bei Apfel, Birne und Pflaume bleibt sie über der Erde. Wird sie eingegraben, kann der obere Teil eigene Wurzeln bilden und die Wirkung der Unterlage entfällt.
+es term | Punto de injerto
+es def | La unión de la variedad que da fruto y el patrón. En manzano, peral y ciruelo queda por encima del suelo. Si se entierra, la parte de arriba puede echar raíces propias y se pierde el efecto del patrón.
+fr term | Point de greffe
+fr def | La jonction entre la variété qui fructifie et le porte-greffe. Sur pommier, poirier et prunier elle reste au-dessus du sol. Enterrée, le haut peut raciner et l’effet du porte-greffe se perd.
+it term | Punto d’innesto
+it def | L’unione tra la varietà che fruttifica e il portinnesto. Su melo, pero e susino resta sopra il suolo. Se si interra, la parte alta può radicare e si perde l’effetto del portinnesto.
+pt-br term | Ponto de enxerto
+pt-br def | A união da variedade que frutifica e o porta-enxerto. Em macieira, pereira e ameixeira fica acima do solo. Se enterrado, a parte de cima pode enraizar e perde-se o efeito do porta-enxerto.
+ja term | 接ぎ木の位置
+ja def | 実のなる品種と台木のつなぎ目です。リンゴ、ナシ、スモモでは地面より上に残します。埋めると上部が自分の根を出し、台木の効果が失われることがあります。
+@@ basal
+en term | Basal plate
+en def | The flat end of a garlic clove, where the roots come out. Plant it downward.
+ru term | Донце
+ru def | Плоский конец зубка чеснока, откуда выходят корни. Его ставят вниз.
+de term | Zwiebelboden
+de def | Das flache Ende einer Knoblauchzehe, aus dem die Wurzeln kommen. Nach unten stecken.
+es term | Base del diente
+es def | El extremo plano del diente de ajo, por donde salen las raíces. Se planta hacia abajo.
+fr term | Plateau
+fr def | Le bout plat du caïeu d’ail, d’où sortent les racines. On le plante vers le bas.
+it term | Piatto basale
+it def | L’estremità piatta dello spicchio d’aglio, da cui escono le radici. Si pianta verso il basso.
+pt-br term | Base do dente
+pt-br def | A extremidade plana do dente de alho, de onde saem as raízes. Planta-se para baixo.
+ja term | 基部
+ja def | ニンニクの鱗片の平らな端で、そこから根が出ます。下向きに植えます。
+@@ crown
+en term | Crown
+en def | The point where a strawberry’s leaves meet the roots. It sits at soil level. Buried, it rots; held in the air, it dries.
+ru term | Сердечко
+ru def | Место, где листья земляники встречаются с корнями. Оно на уровне почвы. Заглублённое гниёт, висящее в воздухе сохнет.
+de term | Herz
+de def | Die Stelle, an der die Blätter der Erdbeere auf die Wurzeln treffen. Sie sitzt auf Bodenhöhe. Eingegraben fault sie, in der Luft trocknet sie.
+es term | Corona
+es def | El punto donde las hojas de la fresa se encuentran con las raíces. Queda a ras del suelo. Enterrada se pudre; al aire se seca.
+fr term | Collet
+fr def | Le point où les feuilles du fraisier rencontrent les racines. Il est au niveau du sol. Enterré, il pourrit ; en l’air, il sèche.
+it term | Corona
+it def | Il punto in cui le foglie della fragola incontrano le radici. Sta a livello del suolo. Interrata marcisce; in aria secca.
+pt-br term | Coroa
+pt-br def | O ponto em que as folhas do morango encontram as raízes. Fica no nível do solo. Enterrada apodrece; no ar seca.
+ja term | クラウン
+ja def | イチゴの葉と根が出会うところです。地面と同じ高さにします。埋めると腐り、浮かせると乾きます。
+@@ direct
+en term | Direct sow
+en def | Sow the seed where the plant will grow, instead of raising it in a pot and moving it. Carrots, peas, beans and dill prefer this.
+ru term | Прямой посев
+ru def | Сеять туда, где растение будет расти, а не растить в горшке и переносить. Морковь, горох, фасоль и укроп предпочитают это.
+de term | Direktsaat
+de def | Die Saat dorthin legen, wo die Pflanze wachsen soll, statt sie im Topf zu ziehen und zu versetzen. Möhren, Erbsen, Bohnen und Dill ziehen das vor.
+es term | Siembra directa
+es def | Sembrar donde la planta va a crecer, en vez de criarla en maceta y moverla. Zanahoria, guisante, judía y eneldo lo prefieren.
+fr term | Semis en place
+fr def | Semer là où la plante va pousser, au lieu de l’élever en pot et de la déplacer. Carotte, pois, haricot et aneth le préfèrent.
+it term | Semina diretta
+it def | Seminare dove la pianta crescerà, invece di allevarla in vaso e spostarla. Carota, pisello, fagiolo e aneto lo preferiscono.
+pt-br term | Semeadura direta
+pt-br def | Semear onde a planta vai crescer, em vez de criá-la em vaso e mudá-la. Cenoura, ervilha, feijão e endro preferem isso.
+ja term | 直まき
+ja def | 鉢で育てて移すのではなく、育つ場所に種をまくことです。ニンジン、エンドウ、インゲン、ディルはこれを好みます。
+@@ daylength
+en term | Day length
+en def | How long the day is. Onions bulb because of it, so a long-day variety in a short-day climate makes leaves and no bulb. Latitude sets the day length, not the moon.
+ru term | Длина дня
+ru def | Сколько длится день. Лук образует луковицу из-за неё, поэтому длиннодневный сорт на коротком дне даёт перо без луковицы. Длину дня задаёт широта, не Луна.
+de term | Tageslänge
+de def | Wie lang der Tag ist. Zwiebeln bilden die Zwiebel deswegen, also macht eine Langtagssorte im Kurztagsklima Laub und keine Zwiebel. Die Breite setzt die Tageslänge, nicht der Mond.
+es term | Duración del día
+es def | Cuánto dura el día. La cebolla ahueca el bulbo por eso, así que una variedad de día largo en clima de día corto hace hoja y no bulbo. La latitud fija la duración, no la Luna.
+fr term | Longueur du jour
+fr def | Combien de temps dure le jour. L’oignon fait son bulbe à cause d’elle, donc une variété de jour long en climat de jour court fait des feuilles et pas de bulbe. La latitude fixe la longueur, pas la Lune.
+it term | Lunghezza del giorno
+it def | Quanto dura il giorno. La cipolla fa il bulbo per questo, quindi una varietà a giorno lungo in clima a giorno corto fa foglia e non bulbo. La latitudine fissa la lunghezza, non la Luna.
+pt-br term | Duração do dia
+pt-br def | Quanto tempo dura o dia. A cebola forma o bulbo por isso, então uma variedade de dia longo em clima de dia curto faz folha e não bulbo. A latitude fixa a duração, não a Lua.
+ja term | 日の長さ
+ja def | 昼がどれだけ長いかです。タマネギはこれで球になります。短日の土地の長日品種は葉ばかりで球になりません。日の長さを決めるのは緯度で、月ではありません。
+@@ illumination
+en term | Illumination
+en def | The share of the Moon’s disc that is sunlit, here estimated at 12:00 UTC from the quarter times. It is not a promise of how the Moon will look from your street.
+ru term | Освещённость
+ru def | Доля диска Луны, освещённая Солнцем. Здесь она оценена на 12:00 UTC по моментам четвертей. Это не обещание, как Луна будет выглядеть с вашей улицы.
+de term | Beleuchtung
+de def | Der Anteil der Mondscheibe, den die Sonne trifft, hier um 12:00 UTC aus den Viertelzeiten geschätzt. Kein Versprechen, wie der Mond von Ihrer Straße aussieht.
+es term | Iluminación
+es def | La parte del disco lunar que el sol ilumina, aquí estimada a las 12:00 UTC a partir de los cuartos. No es una promesa de cómo se verá la Luna desde tu calle.
+fr term | Éclairement
+fr def | La part du disque lunaire éclairée par le soleil, ici estimée à 12:00 UTC à partir des quartiers. Ce n’est pas une promesse de l’aspect de la Lune depuis votre rue.
+it term | Illuminazione
+it def | La quota del disco lunare illuminata dal sole, qui stimata alle 12:00 UTC dai quarti. Non è una promessa di come la Luna apparirà dalla tua strada.
+pt-br term | Iluminação
+pt-br def | A parte do disco lunar iluminada pelo sol, aqui estimada às 12:00 UTC a partir dos quartos. Não é uma promessa de como a Lua vai parecer da sua rua.
+ja term | 輝面
+ja def | 月の円盤のうち太陽に照らされている割合で、ここでは四分点から協定世界時正午に推定しています。あなたの通りから月がどう見えるかの約束ではありません。
