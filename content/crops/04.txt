@@ -247,7 +247,7 @@ de region | Kurztag passt zu niedrigeren Breiten und wird oft im Herbst gesteckt
 de lore | Almanache legen Zwiebelgewächse auf den abnehmenden Mond. Tageslänge und ein Beet ohne Unkraut entscheiden die Ernte.
 es name | Cebollas
 es title | Cuándo plantar cebollas
-es summary | La cebolla ahueca el bulbo por la duración del día, no por la Luna. Elige variedad de día largo, intermedio o corto según tu latitud y planta en cuanto se pueda trabajar la tierra.
+es summary | La cebolla forma el bulbo por la duración del día, no por la Luna. Elige variedad de día largo, intermedio o corto según tu latitud y planta en cuanto se pueda trabajar la tierra.
 es sow | De semilla, en inviernos largos, empieza dentro 8–10 semanas antes de plantar. De bulbillos o plantones, a principios de primavera con el suelo trabajable, o en otoño en inviernos suaves para los tipos que van con ese calendario.
 es transplant | No entierres los plantones más de lo que crecían. Los bulbillos, con la punta arriba, no bajo un montículo. La cebolla soporta peor que casi todo la competencia de las hierbas.
 es harvest | Arranca cuando el tallo se tumbe y el cuello se ablande, y cura en un sitio seco y aireado hasta que las túnicas crujan. Los cuellos gruesos se guardan mal.

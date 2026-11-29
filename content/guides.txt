@@ -19,66 +19,66 @@ ru s3h | Закалите, прежде чем высаживать
 ru s3 | Растение, которое сразу из тёплой комнаты попадает на ветер и солнце, останавливается или получает ожог. Около недели удлиняйте прогулки и заносите, если обещают заморозок. Высаживайте, когда прогрелась почва, а не только воздух, и полейте. Стебель томата можно заглубить чуть глубже. С перцем, капустными и базиликом так не делают.
 ru s4h | Что добавляет традиция
 ru s4 | Англо-американские альманахи советуют сеять и высаживать надземные культуры на растущей Луне и часто пропускают день новолуния и день полнолуния. Этот обычай можно соблюдать внутри окна заморозков. Обзор 2020 года в Agronomy не нашёл надёжных доказательств, что фаза меняет рост растений. Службы распространения опыта советуют опираться на заморозки, температуру почвы и сорт.
-de title | Jungpflanzen im Haus
-de desc | Zählen Sie vom letzten Frost zurück, geben Sie den Sämlingen Licht und Wärme und härten Sie sie ab. Der zunehmende Mond ist eine freiwillige Überlieferung in dieser Rechnung, nicht die Rechnung selbst.
-de s1h | Vom Frost zurückzählen, nicht von der Phase
-de s1 | Der Saattermin ist der Pflanztermin minus die Wochen, die die Kultur im Haus braucht. Tomaten oft sechs bis acht Wochen. Paprika und Aubergine oft acht bis zehn. Basilikum kürzer, etwa vier bis sechs. Zucchini und Gurken, wenn überhaupt vorgezogen, nur zwei bis vier Wochen: ein langes Topfleben vertragen sie nicht. || Ihr letzter Frost ist örtlich. Ein Kalendermonat auf dieser Seite ist kein Frostdatum. Auf der Südhalbkugel fällt er in andere Monate. Wo es keinen Frost gibt, ersetzen ihn Nachttemperatur und Regenzeit.
-de s2h | Wärme, Licht und eine Erde, die abzieht
-de s2 | Die meisten Gemüsesamen wollen feuchte, nicht nasse Aussaaterde und Wärme an den Wurzeln. Tomaten keimen gut nahe 21–27 °C. Paprika lieber wärmer. Nach dem Auflaufen wiegt helles Licht mehr als zusätzliche Wärme: ein heißer, dunkler Raum macht lange Pflanzen. Eine winterliche Fensterbank reicht oft nicht; eine einfache Lampe nahe an den Blättern ist die übliche Hilfe. || Keine Gartenerde in den kleinen Topf. Sie verdichtet sich, zieht schlecht ab und kann Umfallkrankheit mitbringen. Üblich ist gekaufte Aussaaterde.
-de s3h | Abhärten vor dem Pflanzen
-de s3 | Eine Pflanze, die geradewegs aus dem warmen Zimmer in Wind und Sonne kommt, stockt oder verbrennt. Etwa eine Woche lang längere Aufenthalte draußen, und hereinholen, wenn Frost angesagt ist. Pflanzen, wenn der Boden warm ist, nicht nur die Luft, und angießen. Einen Tomatenstiel etwas tiefer zu setzen ist sinnvoll. Bei Paprika, Kohlgewächsen und Basilikum nicht.
-de s4h | Was die Überlieferung hinzufügt
-de s4 | Angloamerikanische Almanache legen Aussaat und Pflanzung oberirdischer Kulturen auf den zunehmenden Mond und lassen den Neu- und den Vollmondtag oft aus. Den Brauch kann man innerhalb des Frostfensters befolgen. Eine Übersicht in Agronomy von 2020 fand keine verlässliche Grundlage, dass die Phase das Wachstum ändert. Die Beratung nennt Frost, Bodentemperatur und Sorte.
-es title | Semilleros en casa
-es desc | Cuenta desde tu última helada, da luz y calor a las plántulas y aclimátalas. La luna creciente es una tradición opcional dentro de esa cuenta, no la cuenta misma.
+de title | Aussaat im Haus
+de desc | Rechnen Sie vom letzten Frost an Ihrem Standort zurück, geben Sie den Sämlingen Licht und Wärme und gewöhnen Sie sie ans Freie. Der zunehmende Mond ist dabei nur eine freiwillige Überlieferung, keine Rechengrundlage.
+de s1h | Vom Frost zurückrechnen, nicht von der Mondphase
+de s1 | Der Aussaattag ergibt sich aus dem Tag, an dem Sie auspflanzen wollen, abzüglich der Wochen im Haus. Tomaten brauchen oft sechs bis acht Wochen, Paprika und Auberginen acht bis zehn, Basilikum nur etwa vier bis sechs. Zucchini und Gurken, falls Sie sie überhaupt vorziehen, bleiben zwei bis vier Wochen im Topf. Länger mögen sie das nicht. || Der letzte Frost gilt für Ihren Garten, nicht für einen Monatsnamen in diesem Kalender. Auf der Südhalbkugel liegt er in anderen Monaten. Wo es gar nicht friert, entscheiden Nachttemperatur und Regenzeit.
+de s2h | Wärme, Licht und durchlässige Aussaaterde
+de s2 | Die meisten Gemüsesamen wollen feuchte, nicht nasse Erde und warme Wurzeln. Tomaten keimen gut bei etwa 21–27 °C, Paprika lieber etwas wärmer. Sobald die Keimlinge da sind, zählt helles Licht mehr als noch mehr Wärme. In einem heißen, dunklen Raum werden sie lang und weich. Eine winterliche Fensterbank reicht oft nicht. Eine einfache Lampe dicht über den Blättern ist die übliche Abhilfe. || Für kleine Töpfe nehmen Sie keine Gartenerde. Sie verdichtet sich, hält zu viel Wasser und kann die Umfallkrankheit mitbringen. Eine gekaufte Aussaaterde ist der normale Weg.
+de s3h | Vor dem Auspflanzen abhärten
+de s3 | Eine Pflanze, die ohne Übergang aus dem warmen Zimmer in Wind und Sonne kommt, stockt oder verbrennt. Geben Sie ihr etwa eine Woche lang immer längere Zeit draußen und holen Sie sie herein, wenn Frost angesagt ist. Pflanzen Sie erst, wenn auch der Boden warm ist, nicht nur die Luft, und gießen Sie an. Tomaten dürfen Sie etwas tiefer setzen. Bei Paprika, Kohlgewächsen und Basilikum lassen Sie das.
+de s4h | Was die Überlieferung dazusagt
+de s4 | Angloamerikanische Almanache legen Aussaat und Pflanzung von Blatt-, Blüten- und Fruchtgemüse auf den zunehmenden Mond und lassen den Tag von Neu- und Vollmond oft aus. Wer mag, hält sich innerhalb der frostfreien Zeit daran. Eine Übersicht in der Zeitschrift Agronomy von 2020 fand keine verlässliche Grundlage dafür, dass die Mondphase das Wachstum verändert. Die Gartenberatung nennt Frost, Bodentemperatur und Sorte.
+es title | Sembrar en casa
+es desc | Cuenta hacia atrás desde la última helada de tu huerto, da luz y calor a las plántulas y acostúmbralas al exterior. La luna creciente es una tradición que puedes seguir dentro de ese cálculo, no el cálculo mismo.
 es s1h | Cuenta desde la helada, no desde la fase
-es s1 | La fecha de siembra es la fecha de plantación menos las semanas que el cultivo necesita dentro. Los tomates, a menudo seis u ocho. Pimientos y berenjenas, ocho o diez. La albahaca, menos, unas cuatro o seis. Calabacines y pepinos, si se empiezan, solo dos o cuatro semanas: no quieren una larga vida en maceta. || Tu última helada es local. Un mes de este sitio no es una fecha de helada. En el sur cae en otros meses. Donde no hay helada, la sustituyen la temperatura nocturna y la estación de lluvias.
-es s2h | Calor, luz y un sustrato que drene
-es s2 | La mayoría de las semillas de hortaliza quieren un sustrato húmedo, no empapado, y calor en las raíces. Los tomates nacen bien cerca de 21–27 °C. Los pimientos, más cálidos. Una vez nacidos, la luz fuerte pesa más que el calor de más: una habitación caliente y oscura los ahila. Un alféizar de invierno a menudo no basta; una lámpara cerca de las hojas es el arreglo habitual. || No uses tierra del huerto en una maceta pequeña. Se compacta, drena mal y puede traer el ahogamiento de plántulas. Lo corriente es un sustrato de siembra.
-es s3h | Aclimata antes de plantar
-es s3 | Una planta que pasa directa de una habitación cálida al viento y al sol se frena o se quema. Durante cerca de una semana, alarga las salidas y métela si anuncian helada. Planta cuando el suelo, no solo el aire, se haya templado, y riega. Enterrar un poco el tallo del tomate es útil. No lo hagas con pimientos, coles ni albahaca.
+es s1 | El día de siembra sale del día en que piensas plantar fuera, menos las semanas que la planta pasa en casa. Al tomate suelen hacerle falta seis u ocho; al pimiento y a la berenjena, ocho o diez; a la albahaca, solo unas cuatro o seis. El calabacín y el pepino, si es que los empiezas en maceta, no deberían pasar de dos a cuatro semanas. Más tiempo les sienta mal. || La última helada es la de tu huerto, no el nombre de un mes de este calendario. En el hemisferio sur cae en otros meses. Donde no hiela, mandan la temperatura de la noche y la estación de lluvias.
+es s2h | Calor, luz y un sustrato que escurra
+es s2 | Casi todas las semillas de hortaliza quieren un sustrato húmedo, no encharcado, y calor en las raíces. El tomate nace bien hacia 21–27 °C; el pimiento, un poco más caliente. En cuanto salen, la luz fuerte importa más que seguir calentando. En una habitación caliente y oscura se ahilan. Un alféizar en pleno invierno muchas veces no basta. Lo habitual es una lámpara cerca de las hojas. || No metas tierra del huerto en una maceta pequeña. Se apelmaza, retiene demasiada agua y puede traer el ahogamiento de las plántulas. Lo normal es un sustrato de siembra comprado.
+es s3h | Acostumbrarlas antes de plantar
+es s3 | Una planta que sale de golpe de una habitación cálida al viento y al sol se para o se quema. Durante cerca de una semana, alarga las salidas y métela si anuncian helada. Planta cuando también el suelo esté templado, no solo el aire, y riega al plantar. Al tomate le va bien enterrar un poco el tallo. Al pimiento, a las coles y a la albahaca, no.
 es s4h | Lo que añade la tradición
-es s4 | Los almanaques angloamericanos proponen sembrar y trasplantar lo de superficie en luna creciente, y a menudo saltan el día de luna nueva y el de luna llena. Puedes seguir esa costumbre dentro de la ventana de heladas. Una revisión de 2020 en Agronomy no halló pruebas fiables de que la fase cambie el crecimiento. Los servicios de extensión remiten a la helada, la temperatura del suelo y la variedad.
-fr title | Semis à l’abri
-fr desc | Comptez depuis votre dernière gelée, donnez lumière et chaleur aux plants et endurcissez-les. La lune croissante est une tradition facultative dans ce compte, pas le compte lui-même.
+es s4 | Los almanaques angloamericanos proponen sembrar y trasplantar hojas, flores y frutos en luna creciente, y a menudo dejan sin siembra el día de luna nueva y el de luna llena. Quien quiera, puede seguir esa costumbre dentro del periodo sin heladas. Una revisión de 2020 en la revista Agronomy no halló pruebas fiables de que la fase cambie el crecimiento. Los servicios de extensión señalan la helada, la temperatura del suelo y la variedad.
+fr title | Semer à l’abri
+fr desc | Comptez à rebours depuis la dernière gelée de chez vous, donnez de la lumière et de la chaleur aux jeunes plants et habituez-les dehors. La lune croissante est une tradition que l’on peut suivre dans ce calcul. Elle ne le remplace pas.
 fr s1h | Compter depuis le gel, pas depuis la phase
-fr s1 | La date de semis est la date de plantation moins les semaines que la culture passe à l’abri. Tomates, souvent six à huit. Poivrons et aubergines, huit à dix. Basilic, moins, environ quatre à six. Courgettes et concombres, s’ils sont démarrés, seulement deux à quatre semaines : ils n’aiment pas une longue vie en pot. || Votre dernière gelée est locale. Un mois de ce site n’est pas une date de gel. Dans l’hémisphère sud, elle tombe à d’autres mois. Là où il n’y a pas de gel, la température de la nuit et la saison des pluies le remplacent.
-fr s2h | Chaleur, lumière et un mélange qui draine
-fr s2 | La plupart des graines de légume veulent un terreau humide, pas détrempé, et de la chaleur aux racines. Les tomates lèvent bien vers 21–27 °C. Les poivrons, plus chaud. Une fois levés, une forte lumière pèse plus qu’un surplus de chaleur : une pièce chaude et sombre les étiole. Un rebord de fenêtre d’hiver ne suffit souvent pas ; une lampe près des feuilles est le recours habituel. || N’utilisez pas de terre du jardin dans un petit pot. Elle se tasse, draine mal et peut apporter la fonte des semis. L’usage est un terreau à semis.
-fr s3h | Endurcir avant de planter
-fr s3 | Un plant passé directement d’une pièce chaude au vent et au soleil bloque ou brûle. Pendant environ une semaine, allongez les sorties et rentrez-le si une gelée est annoncée. Plantez quand le sol, pas seulement l’air, s’est réchauffé, et arrosez. Enterrer un peu la tige d’une tomate est utile. Ne le faites pas pour les poivrons, les choux ni le basilic.
+fr s1 | Le jour du semis se déduit du jour où vous comptez planter dehors, moins les semaines passées à l’abri. La tomate en demande souvent six à huit, le poivron et l’aubergine huit à dix, le basilic seulement quatre à six environ. Courgette et concombre, si vous les démarrez en godet, n’y restent que deux à quatre semaines. Au-delà, ils s’en trouvent mal. || La dernière gelée est celle de votre jardin, pas le nom d’un mois de ce calendrier. Dans l’hémisphère sud, elle tombe à d’autres mois. Là où il ne gèle pas, ce sont la température de la nuit et la saison des pluies qui décident.
+fr s2h | Chaleur, lumière et un terreau qui draine
+fr s2 | La plupart des graines de légume veulent un terreau humide, pas détrempé, et des racines au chaud. La tomate lève bien vers 21–27 °C, le poivron un peu plus chaud. Dès la levée, une forte lumière compte plus qu’un supplément de chaleur. Dans une pièce chaude et sombre, les plants s’étiolent. Un rebord de fenêtre en plein hiver ne suffit souvent pas. Le recours habituel est une lampe tout près des feuilles. || Ne mettez pas de terre du jardin dans un petit godet. Elle se tasse, garde trop d’eau et peut apporter la fonte des semis. On prend d’ordinaire un terreau à semis du commerce.
+fr s3h | Les habituer dehors avant de planter
+fr s3 | Un plant qui passe sans transition d’une pièce chaude au vent et au soleil bloque ou brûle. Pendant environ une semaine, allongez les sorties et rentrez-le si une gelée est annoncée. Plantez quand le sol aussi s’est réchauffé, pas seulement l’air, et arrosez à la plantation. On peut enterrer un peu la tige d’une tomate. On ne le fait pas pour le poivron, les choux ni le basilic.
 fr s4h | Ce que la tradition ajoute
-fr s4 | Les almanachs anglo-américains proposent de semer et de planter les cultures aériennes en lune croissante, et sautent souvent le jour de la nouvelle lune et celui de la pleine lune. Vous pouvez suivre cet usage dans la fenêtre de gel. Une revue de 2020 dans Agronomy n’a pas trouvé de preuve fiable que la phase change la croissance. Les services de conseil renvoient au gel, à la température du sol et à la variété.
-it title | Semine al riparo
-it desc | Conta dall’ultima gelata, dai luce e calore alle piantine e abituale all’aria. La luna crescente è una tradizione facoltativa dentro quel conto, non il conto stesso.
+fr s4 | Les almanachs anglo-américains proposent de semer et de planter feuilles, fleurs et fruits en lune croissante, et laissent souvent de côté le jour de la nouvelle lune et celui de la pleine lune. On peut suivre cet usage tant qu’on est hors gel. Une revue parue en 2020 dans la revue Agronomy n’a pas trouvé de preuve fiable que la phase change la croissance. Les services de conseil citent le gel, la température du sol et la variété.
+it title | Seminare al riparo
+it desc | Conta a ritroso dall’ultima gelata del tuo orto, dai luce e calore alle piantine e falle abituare all’esterno. La luna crescente è una tradizione che puoi seguire dentro quel calcolo. Non lo sostituisce.
 it s1h | Conta dal gelo, non dalla fase
-it s1 | La data di semina è la data di trapianto meno le settimane che la coltura passa al riparo. Pomodori, spesso sei–otto. Peperoni e melanzane, otto–dieci. Basilico, meno, circa quattro–sei. Zucchine e cetrioli, se si avviano, solo due–quattro settimane: non amano una lunga vita in vaso. || La tua ultima gelata è locale. Un mese di questo sito non è una data di gelo. A sud cade in altri mesi. Dove non c’è gelo, lo sostituiscono la temperatura notturna e la stagione delle piogge.
-it s2h | Calore, luce e un miscuglio che dreni
-it s2 | La maggior parte dei semi di ortaggio vuole un terriccio umido, non fradicio, e calore alle radici. I pomodori nascono bene verso 21–27 °C. I peperoni, più caldi. Una volta nati, la luce forte pesa più del calore in più: una stanza calda e buia li fila. Un davanzale d’inverno spesso non basta; una lampada vicina alle foglie è il rimedio usuale. || Non usare terra dell’orto in un vaso piccolo. Si compatta, drena male e può portare il marciume del colletto. L’uso è un terriccio da semina.
-it s3h | Abituare all’aria prima di piantare
-it s3 | Una pianta passata direttamente da una stanza calda al vento e al sole si blocca o si scotta. Per circa una settimana allunga le uscite e riportala dentro se è annunciata gelata. Pianta quando il suolo, non solo l’aria, si è scaldato, e annaffia. Interrare un poco il fusto del pomodoro è utile. Non farlo con peperoni, cavoli o basilico.
+it s1 | Il giorno della semina esce dal giorno in cui conti di mettere a dimora, meno le settimane al riparo. Al pomodoro ne servono spesso sei–otto, a peperone e melanzana otto–dieci, al basilico solo quattro–sei circa. Zucchina e cetriolo, se li avvii in vaso, ci restano due–quattro settimane. Di più non gli fa bene. || L’ultima gelata è quella del tuo orto, non il nome di un mese di questo calendario. Nell’emisfero sud cade in altri mesi. Dove non gela, decidono la temperatura della notte e la stagione delle piogge.
+it s2h | Calore, luce e un terriccio che scoli
+it s2 | Quasi tutti i semi da orto vogliono un terriccio umido, non fradicio, e radici al caldo. Il pomodoro nasce bene verso 21–27 °C, il peperone un po’ più caldo. Appena spuntano, la luce forte conta più di un altro po’ di calore. In una stanza calda e buia filano. Un davanzale in pieno inverno spesso non basta. Il rimedio solito è una lampada vicina alle foglie. || Non mettere terra dell’orto in un vasetto. Si compatta, trattiene troppa acqua e può portare il marciume al colletto. Di solito si usa un terriccio da semina comprato.
+it s3h | Farle abituare fuori prima di piantare
+it s3 | Una pianta che passa di colpo da una stanza calda al vento e al sole si blocca o si scotta. Per circa una settimana allunga le uscite e riportala dentro se annunciano gelata. Metti a dimora quando anche il suolo si è scaldato, non solo l’aria, e annaffia. Al pomodoro si può interrare un poco il fusto. A peperone, cavoli e basilico no.
 it s4h | Che cosa aggiunge la tradizione
-it s4 | Gli almanacchi angloamericani propongono di seminare e trapiantare le colture fuori terra in luna crescente, e spesso saltano il giorno di luna nuova e quello di luna piena. Puoi seguire l’uso dentro la finestra del gelo. Una rassegna del 2020 su Agronomy non ha trovato prove affidabili che la fase cambi la crescita. I servizi di consulenza rimandano al gelo, alla temperatura del suolo e alla varietà.
-pt-br title | Mudas sob abrigo
-pt-br desc | Conte da sua última geada, dê luz e calor às mudas e acostume-as. A lua crescente é uma tradição opcional dentro dessa conta, não a conta em si.
-pt-br s1h | Conte da geada, não da fase
-pt-br s1 | A data de semear é a data de plantar menos as semanas que a cultura precisa sob abrigo. Tomates, muitas vezes seis a oito. Pimentão e berinjela, oito a dez. Manjericão, menos, cerca de quatro a seis. Abobrinha e pepino, se forem começados, só duas a quatro semanas: não gostam de uma vida longa no vaso. || A sua última geada é local. Um mês neste site não é uma data de geada. No sul ela cai em outros meses. Onde não há geada, a temperatura da noite e a estação das chuvas a substituem.
-pt-br s2h | Calor, luz e uma mistura que drene
-pt-br s2 | A maioria das sementes de hortaliça quer um substrato úmido, não encharcado, e calor nas raízes. Tomates nascem bem perto de 21–27 °C. Pimentões, mais quentes. Depois de nascer, luz forte pesa mais que calor extra: um cômodo quente e escuro estica as plantas. Um peitoril de inverno muitas vezes não basta; uma lâmpada perto das folhas é o recurso usual. || Não use terra da horta num vaso pequeno. Ela compacta, drena mal e pode trazer tombamento. O usual é um substrato de semeadura.
-pt-br s3h | Acostumar antes de plantar
-pt-br s3 | Uma planta que sai direto de um cômodo quente para o vento e o sol trava ou queima. Por cerca de uma semana, alongue as saídas e recolha se houver previsão de geada. Plante quando o solo, não só o ar, tiver aquecido, e regue. Enterrar um pouco o caule do tomate é útil. Não faça isso com pimentão, repolho ou manjericão.
+it s4 | Gli almanacchi angloamericani propongono di seminare e trapiantare foglie, fiori e frutti in luna crescente, e spesso lasciano senza semina il giorno di luna nuova e quello di luna piena. Chi vuole, può seguire l’usanza finché si è fuori dal gelo. Una rassegna del 2020 sulla rivista Agronomy non ha trovato prove affidabili che la fase cambi la crescita. I servizi di assistenza indicano il gelo, la temperatura del suolo e la varietà.
+pt-br title | Semear em casa
+pt-br desc | Conte para trás a partir da última geada da sua horta, dê luz e calor às mudas e vá acostumando-as lá fora. A lua crescente é uma tradição que você pode seguir dentro dessa conta. Ela não substitui a conta.
+pt-br s1h | Conte a partir da geada, não da fase
+pt-br s1 | O dia de semear sai do dia em que você pretende plantar fora, menos as semanas sob abrigo. O tomate costuma precisar de seis a oito, o pimentão e a berinjela de oito a dez, o manjericão só de uns quatro a seis. Abobrinha e pepino, se é que vão para o vaso, ficam só duas a quatro semanas. Mais tempo não lhes faz bem. || A última geada é a da sua horta, não o nome de um mês neste calendário. No hemisfério sul ela cai em outros meses. Onde não geia, quem decide é a temperatura da noite e a estação das chuvas.
+pt-br s2h | Calor, luz e um substrato que escorra
+pt-br s2 | Quase toda semente de hortaliça quer um substrato úmido, não encharcado, e raiz quente. O tomate nasce bem por volta de 21–27 °C; o pimentão, um pouco mais quente. Assim que nascem, luz forte pesa mais do que esquentar ainda mais. Num cômodo quente e escuro as mudas estiolam. Um peitoril no auge do inverno muitas vezes não basta. O recurso comum é uma lâmpada perto das folhas. || Não ponha terra da horta num vasinho. Ela compacta, segura água demais e pode trazer tombamento. O usual é um substrato de semeadura comprado.
+pt-br s3h | Acostumar lá fora antes de plantar
+pt-br s3 | Uma muda que sai de uma vez de um cômodo quente para o vento e o sol trava ou queima. Por cerca de uma semana, vá alongando as saídas e recolha se a previsão for de geada. Plante quando o solo também tiver aquecido, não só o ar, e regue na hora. No tomate vale enterrar um pouco o caule. No pimentão, no repolho e no manjericão, não.
 pt-br s4h | O que a tradição acrescenta
-pt-br s4 | Os almanaques anglo-americanos propõem semear e transplantar as culturas de superfície na lua crescente, e muitas vezes pulam o dia de lua nova e o de lua cheia. Você pode seguir esse costume dentro da janela de geada. Uma revisão de 2020 na Agronomy não encontrou evidência confiável de que a fase mude o crescimento. Os serviços de extensão remetem à geada, à temperatura do solo e à cultivar.
-ja title | 室内で苗を始める
-ja desc | 終霜から週を逆算し、苗に光と暖かさを与え、外に慣らします。満ちていく月は、その計算の中の任意の言い伝えであり、計算そのものではありません。
-ja s1h | 相からではなく、霜から数える
-ja s1 | 種まきの日は、植え付けの日から、その作物が室内に要する週を引いた日です。トマトはしばしば六〜八週。ピーマンとナスは八〜十週。バジルは短く、およそ四〜六週。ズッキーニとキュウリを鉢で始めるなら二〜四週だけです。鉢での長居を嫌います。 || 終霜はその土地のものです。このサイトの月は霜の日ではありません。南半球では別の月に当たります。霜がない土地では、夜の気温と雨季が代わります。
-ja s2h | 暖かさ、光、水の抜ける用土
-ja s2 | 多くの野菜の種は、湿っているが濡れていない用土と、根元の暖かさを求めます。トマトはおよそ21〜27 °Cでよく発芽します。ピーマンはより暖かめです。芽が出たら、余分な熱より強い光です。暑く暗い部屋は徒長させます。冬の窓辺では足りないことが多く、葉の近くの簡単な照明が普通の手当てです。 || 小さな鉢に畑の土は使いません。締まり、水が抜けず、苗立枯病を運ぶことがあります。普通は市販の種まき用土です。
-ja s3h | 植える前に慣らす
-ja s3 | 暖かい部屋から風と日に直接出した株は、止まるか焼けます。およそ一週、外に出す時間を延ばし、霜の予報があれば取り込みます。空気だけでなく土が温まってから植え、水をやります。トマトの茎を少し深植えするのは有用です。ピーマン、アブラナ、バジルにはしません。
-ja s4h | 言い伝えが足すもの
-ja s4 | 英米の農事暦は、地上の作物の種まきと植え付けを満ちていく月にし、新月の日と満月の日をしばしば外します。霜の窓の中で、その習慣に従うことはできます。2020年の Agronomy の総説は、月相が植物の育ちを変える信頼できる証拠を見つけていません。普及機関は、霜、地温、品種を使うよう言います。
+pt-br s4 | Os almanaques anglo-americanos sugerem semear e transplantar folha, flor e fruto na lua crescente, e muitas vezes deixam sem semeadura o dia de lua nova e o de lua cheia. Quem quiser, segue esse costume enquanto estiver fora da geada. Uma revisão de 2020 na revista Agronomy não encontrou evidência confiável de que a fase mude o crescimento. Os serviços de extensão apontam a geada, a temperatura do solo e a cultivar.
+ja title | 室内で種をまく
+ja desc | 自分の畑の終霜から週を逆算し、苗に光と暖かさを与えて、外の空気に慣らします。満ちていく月は、その計算のあいだで任意に合わせる言い伝えです。計算の代わりにはなりません。
+ja s1h | 月の相からではなく、霜から数える
+ja s1 | 種まきの日は、外に植えるつもりの日から、室内に置く週を引いた日です。トマトはたいてい六〜八週、ピーマンとナスは八〜十週、バジルは四〜六週ほどです。ズッキーニとキュウリを鉢で始めるとしても、二〜四週までにしてください。それ以上は株が嫌います。 || 終霜は自分の畑のことで、この暦の月の名前ではありません。南半球では別の月に当たります。霜の降りない土地では、夜の気温と雨季が代わります。
+ja s2h | 暖かさ、光、水はけのよい用土
+ja s2 | 多くの野菜の種は、濡れていない程度に湿った用土と、根元の暖かさを必要とします。トマトはおよそ21〜27 °Cでよく芽を出します。ピーマンはもう少し暖かめです。芽が出たら、さらに暖めるより強い光です。暑くて暗い部屋では徒長します。真冬の窓辺では足りないことが多く、葉のすぐ上の簡単な照明が普通の手当てです。 || 小さな鉢に畑の土は入れません。締まって水が残り、苗立枯病を持ち込むことがあります。普通は市販の種まき用土を使います。
+ja s3h | 植える前に外へ慣らす
+ja s3 | 暖かい部屋から風と日ざしへいきなり出すと、株は止まるか葉焼けします。およそ一週間、外に出す時間を延ばし、霜の予報があれば取り込みます。空気だけでなく土が温まってから植え、そのとき水をやります。トマトは茎を少し深植えして構いません。ピーマン、アブラナ科、バジルは深植えしません。
+ja s4h | 言い伝えが付け加えること
+ja s4 | 英米の農事暦は、葉・花・実の種まきと植え付けを満ちていく月に置き、新月の日と満月の日はしばしば外します。霜の心配がない期間の中で、その習慣に従うことはできます。2020年の学術誌 Agronomy の総説は、月の満ち欠けが生育を変える信頼できる証拠を見つけていません。普及機関が挙げるのは、霜、地温、品種です。
 @@ pruning | rhs-prune,rhs-apple-prune,rhs-plum,study | apple,pear,plum,raspberry
 en title | Pruning fruit trees and cane fruit
 en desc | Prune apples and pears in the dormant season if you understand the tree. In damp climates, stone fruit is often pruned in summer. A waning moon is a tradition, not the reason the cut heals.
@@ -100,28 +100,28 @@ ru s3h | Не срежьте цветы, которых ждали
 ru s3 | Весеннецветущие кустарники заложили почки в прошлом году. Жёсткая зимняя стрижка снимает цветение. Малина зависит от типа: отплодоносившие побеги летнего сорта убирают после сбора, а молодые оставляют. Если срезать все побеги летнего сорта, следующего урожая не будет. Ремонтантные устроены иначе. Знайте, что посадили.
 ru s4h | Традиция и то, что решает срез
 ru s4 | Многие альманахи ставят обрезку на убывающую Луну. Такой день можно выбрать, если вы уже в нужном сезоне и погода сухая. Обзор Agronomy 2020 года не нашёл надёжных доказательств, что фаза меняет физиологию растения. Важнее сухой день, острый инструмент и срез, который вы можете объяснить.
-de title | Obstbäume und Beeren schneiden
-de desc | Äpfel und Birnen in der Ruhe schneiden, wenn Sie den Baum verstehen. In feuchtem Klima wird Steinobst oft im Sommer geschnitten. Der abnehmende Mond ist Überlieferung, nicht der Grund, warum die Wunde heilt.
-de s1h | Äpfel und Birnen, solange der Baum schläft
-de s1 | Die übliche Zeit für Apfel und Birne ist der Spätwinter, an einem trockenen Tag, in der Ruhe und bevor die Knospen treiben. Zuerst totes, beschädigtes und reibendes Holz. Dann, wenn Sie die Form kennen, dichte Triebe lichten, damit Licht an die Frucht kommt. Ein harter Schnitt an einem Baum, den Sie nicht verstehen, nimmt die Ernte des nächsten Jahres. || Die Royal Horticultural Society veröffentlicht praktische Schnittlehren für Äpfel. Lesen Sie die zu Ihrer Form: Busch, Kordon oder Spalier.
-de s2h | Steinobst in feuchtem Klima
-de s2 | Pflaumen, Kirschen und anderes Steinobst lässt man in einem nassen Winter oft in Ruhe. In Großbritannien rät man häufig zum Sommerschnitt, weil Silberglanz und bakterieller Krebs in Winterschnitte eindringen können. Das ist eine örtliche Vorsicht, kein allgemeines Gesetz. In trockenem Klima fragen Sie einen örtlichen Obstberater, bevor Sie einen britischen Kalender kopieren.
-de s3h | Nicht die Blüte wegschneiden, die Sie wollten
-de s3 | Frühjahrsblühende Sträucher haben die Knospen im Vorjahr angesetzt. Ein harter Winterschnitt nimmt die Blüte. Bei Himbeeren entscheidet der Typ: die abgetragenen Ruten sommertragender Sorten entfernt man nach der Ernte, die neuen bleiben. Alle Ruten einer sommertragenden Sorte zu entfernen nimmt die nächste Ernte. Herbsttragende sind anders. Wissen Sie, was Sie gepflanzt haben.
-de s4h | Die Überlieferung und was den Schnitt entscheidet
-de s4 | Viele Almanache legen den Schnitt auf den abnehmenden Mond. Einen solchen Tag können Sie wählen, wenn Sie schon in der richtigen Jahreszeit sind und das Wetter trocken ist. Die Agronomy-Übersicht von 2020 fand keine verlässliche Grundlage, dass die Phase die Physiologie ändert. Ein trockener Tag, ein scharfes Werkzeug und ein Schnitt, den Sie erklären können, wiegen mehr.
-es title | Poda de frutales y de caña
-es desc | Poda manzanos y perales en el reposo si entiendes el árbol. En clima húmedo, el fruto de hueso se poda a menudo en verano. La menguante es una tradición, no la razón de que el corte cierre.
-es s1h | Manzanos y perales, mientras el árbol duerme
-es s1 | El momento habitual para manzano y peral es el final del invierno, en un día seco, en reposo y antes de que las yemas se muevan. Primero la madera muerta, dañada y cruzada. Luego, si conoces la forma, aclara los brotes espesos para que la luz llegue al fruto. Un corte fuerte en un árbol que no entiendes quita la cosecha del año siguiente. || La Royal Horticultural Society publica guías prácticas de poda del manzano. Lee la de la forma que tienes: mata, cordón o espaldera.
-es s2h | Fruto de hueso en clima húmedo
-es s2 | Ciruelos, cerezos y otros frutos de hueso se dejan a menudo en paz en un invierno húmedo. En el Reino Unido el consejo suele ser la poda de verano, porque el plateado y el chancro bacteriano pueden entrar por los cortes de invierno. Es una precaución local, no una ley universal. En clima seco, pregunta a un asesor local antes de copiar un calendario británico.
-es s3h | No podes las flores que querías
-es s3 | Los arbustos de flor primaveral formaron las yemas el año anterior. Un corte fuerte en invierno quita la flor. En la frambuesa depende del tipo: las cañas de verano que ya fructificaron se quitan después de la cosecha y se guardan las nuevas. Cortar todas las cañas de una variedad de verano quita la cosecha siguiente. Las de caña del año son distintas. Ten claro cuál plantaste.
-es s4h | La tradición, y lo que decide el corte
-es s4 | Muchos almanaques ponen la poda en menguante. Puedes elegir ese día si ya estás en la estación correcta y el tiempo está seco. La revisión de Agronomy de 2020 no halló pruebas fiables de que la fase cambie la fisiología. Pesan más un día seco, una herramienta afilada y un corte que sepas explicar.
-fr title | Tailler les fruitiers et les framboisiers
-fr desc | Taillez pommiers et poiriers au repos si vous comprenez l’arbre. En climat humide, les fruits à noyau se taillent souvent en été. La lune décroissante est une tradition, pas la raison pour laquelle la plaie se referme.
+de title | Obstgehölze schneiden
+de desc | Äpfel und Birnen schneiden Sie in der Winterruhe, wenn Sie den Aufbau des Baums kennen. In feuchtem Klima kommt Steinobst oft erst im Sommer an die Reihe. Der abnehmende Mond ist eine Überlieferung. Die Wunde heilt nicht deshalb.
+de s1h | Apfel und Birne, solange der Baum ruht
+de s1 | Üblich ist der Spätwinter, ein trockener Tag, noch in der Ruhe und bevor die Knospen aufbrechen. Zuerst kommt totes, beschädigtes und sich reibendes Holz weg. Wenn Sie die Form des Baums kennen, lichten Sie danach dichte Triebe, damit Licht an die Frucht kommt. Ein harter Schnitt an einem Baum, den Sie nicht verstehen, nimmt Ihnen die Ernte des nächsten Jahres. || Die Royal Horticultural Society hat praktische Anleitungen zum Apfelschnitt. Lesen Sie die zu Ihrer Form, ob Busch, Schnurbaum oder Spalier.
+de s2h | Steinobst, wenn das Klima feucht ist
+de s2 | Pflaumen, Kirschen und anderes Steinobst lässt man in einem nassen Winter oft in Ruhe. In Großbritannien rät man häufig zum Schnitt im Sommer, weil Silberglanz und bakterieller Krebs durch Winterschnitte eindringen können. Das ist eine Vorsicht für dieses Klima, kein Gesetz für alle. In einem trockenen Klima fragen Sie eine örtliche Obstberatung, bevor Sie einen britischen Kalender nachmachen.
+de s3h | Nicht die Blüte wegschneiden, auf die Sie warten
+de s3 | Sträucher, die im Frühjahr blühen, haben die Knospen schon im Vorjahr angesetzt. Ein starker Winterschnitt nimmt die Blüte mit. Bei Himbeeren kommt es auf die Sorte an. Sommertragende Ruten, die schon getragen haben, nimmt man nach der Ernte heraus. Die neuen bleiben stehen. Schneiden Sie bei einer sommertragenden Sorte alle Ruten ab, ist die nächste Ernte weg. Herbsttragende Sorten funktionieren anders. Sie müssen wissen, was Sie gepflanzt haben.
+de s4h | Die Überlieferung, und was den Schnitt wirklich bestimmt
+de s4 | Viele Almanache legen den Schnitt auf den abnehmenden Mond. Einen solchen Tag können Sie wählen, wenn Sie ohnehin in der richtigen Jahreszeit sind und das Wetter trocken ist. Die Übersicht in Agronomy von 2020 fand keine verlässliche Grundlage dafür, dass die Phase die Physiologie der Pflanze verändert. Mehr Gewicht haben ein trockener Tag, ein scharfes Werkzeug und ein Schnitt, den Sie begründen können.
+es title | Podar frutales y frambuesos
+es desc | Poda manzanos y perales en el reposo invernal si entiendes cómo está formado el árbol. En climas húmedos, el fruto de hueso se poda a menudo en verano. La luna menguante es una tradición. La herida no cierra por eso.
+es s1h | Manzano y peral, mientras el árbol descansa
+es s1 | Lo habitual es el final del invierno, un día seco, todavía en reposo y antes de que se muevan las yemas. Primero quita la madera muerta, dañada y la que se cruza. Si conoces la forma del árbol, aclara después los brotes espesos para que la luz llegue a la fruta. Un corte fuerte en un árbol que no entiendes te quita la cosecha del año que viene. || La Royal Horticultural Society publica guías prácticas de poda del manzano. Lee la que corresponda a la forma que tienes: mata, cordón o espaldera.
+es s2h | Fruta de hueso si el clima es húmedo
+es s2 | Ciruelos, cerezos y otros frutales de hueso se dejan a menudo en paz durante un invierno húmedo. En el Reino Unido se suele aconsejar la poda de verano, porque el plateado y el chancro bacteriano pueden entrar por los cortes de invierno. Es una precaución de ese clima, no una ley para todos. En un clima seco, pregunta a quien asesore frutales en tu zona antes de copiar un calendario británico.
+es s3h | No te quites la flor que estabas esperando
+es s3 | Los arbustos que florecen en primavera formaron las yemas el año anterior. Una poda fuerte en invierno se lleva la flor. En el frambueso depende de la variedad. Las cañas de verano que ya dieron fruto se quitan después de la cosecha y se dejan las nuevas. Si cortas todas las cañas de una variedad de verano, no hay cosecha al año siguiente. Las que fructifican en la caña del año van por otro camino. Ten claro cuál plantaste.
+es s4h | La tradición, y lo que de verdad decide el corte
+es s4 | Muchos almanaques ponen la poda en luna menguante. Puedes elegir ese día si ya estás en la estación correcta y el tiempo está seco. La revisión de 2020 en Agronomy no halló pruebas fiables de que la fase cambie la fisiología de la planta. Pesan más un día seco, una herramienta afilada y un corte que sepas explicar.
+fr title | Tailler les fruitiers
+fr desc | Taillez pommiers et poiriers au repos hivernal si vous comprenez la forme de l’arbre. En climat humide, les fruits à noyau se taillent souvent en été. La lune décroissante est une tradition. La plaie ne se referme pas pour cette raison.
 fr s1h | Pommiers et poiriers, pendant que l’arbre dort
 fr s1 | Le moment habituel pour le pommier et le poirier est la fin de l’hiver, un jour sec, au repos et avant le débourrement. D’abord le bois mort, abîmé et croisé. Ensuite, si vous connaissez la forme, éclaircissez les pousses serrées pour que la lumière atteigne le fruit. Une taille sévère sur un arbre que vous ne comprenez pas enlève la récolte de l’an prochain. || La Royal Horticultural Society publie des guides pratiques de taille du pommier. Lisez celui de la forme que vous avez : gobelet, cordon ou palmette.
 fr s2h | Fruits à noyau en climat humide
@@ -130,8 +130,8 @@ fr s3h | Ne taillez pas les fleurs que vous attendiez
 fr s3 | Les arbustes à floraison printanière ont formé leurs bourgeons l’année précédente. Une taille sévère en hiver enlève la floraison. Pour le framboisier, cela dépend du type : les cannes d’été qui ont fructifié s’enlèvent après la récolte, les nouvelles restent. Couper toutes les cannes d’une variété d’été supprime la récolte suivante. Les remontants sont différents. Sachez ce que vous avez planté.
 fr s4h | La tradition, et ce qui décide la coupe
 fr s4 | Beaucoup d’almanachs placent la taille en lune décroissante. Vous pouvez choisir un tel jour si vous êtes déjà dans la bonne saison et que le temps est sec. La revue d’Agronomy de 2020 n’a pas trouvé de preuve fiable que la phase change la physiologie. Un jour sec, un outil tranchant et une coupe que vous pouvez expliquer comptent plus.
-it title | Potare fruttiferi e lamponi
-it desc | Pota meli e peri nel riposo se capisci l’albero. In clima umido i frutti a nocciolo si potano spesso d’estate. La luna calante è una tradizione, non la ragione per cui il taglio si chiude.
+it title | Potare gli alberi da frutto
+it desc | Pota meli e peri nel riposo invernale se capisci com’è fatto l’albero. Nei climi umidi i frutti a nocciolo si potano spesso d’estate. La luna calante è una tradizione. Il taglio non si chiude per questo.
 it s1h | Meli e peri, mentre l’albero dorme
 it s1 | Il momento usuale per melo e pero è la fine dell’inverno, in un giorno asciutto, nel riposo e prima che le gemme si muovano. Prima il legno morto, danneggiato e incrociato. Poi, se conosci la forma, dirada i getti fitti perché la luce arrivi al frutto. Un taglio forte su un albero che non capisci toglie il raccolto dell’anno dopo. || La Royal Horticultural Society pubblica guide pratiche di potatura del melo. Leggi quella della forma che hai: cespuglio, cordone o spalliera.
 it s2h | Frutti a nocciolo in clima umido
@@ -140,24 +140,24 @@ it s3h | Non potare i fiori che volevi
 it s3 | Gli arbusti a fioritura primaverile hanno formato le gemme l’anno prima. Un taglio forte d’inverno toglie la fioritura. Per il lampone dipende dal tipo: le canne unifere che hanno fruttificato si tolgono dopo la raccolta, le nuove restano. Tagliare tutte le canne di una varietà unifera toglie il raccolto seguente. Le rifiorenti sono diverse. Sappi che cosa hai piantato.
 it s4h | La tradizione, e che cosa decide il taglio
 it s4 | Molti almanacchi mettono la potatura in luna calante. Puoi scegliere quel giorno se sei già nella stagione giusta e il tempo è asciutto. La rassegna di Agronomy del 2020 non ha trovato prove affidabili che la fase cambi la fisiologia. Contano di più un giorno asciutto, un attrezzo affilato e un taglio che sai spiegare.
-pt-br title | Podar frutíferas e framboesas
-pt-br desc | Pode macieiras e pereiras no repouso se você entende a árvore. Em clima úmido, a fruta de caroço muitas vezes se poda no verão. A lua minguante é uma tradição, não a razão de o corte fechar.
+pt-br title | Podar frutíferas
+pt-br desc | Pode macieiras e pereiras no repouso de inverno se você entende a forma da árvore. Em clima úmido, a fruta de caroço muitas vezes se poda no verão. A lua minguante é tradição. O corte não fecha por causa dela.
 pt-br s1h | Macieiras e pereiras, enquanto a árvore dorme
 pt-br s1 | A época usual para macieira e pereira é o fim do inverno, num dia seco, em repouso e antes de as gemas incharem. Primeiro a madeira morta, danificada e cruzada. Depois, se você conhece a forma, rale os brotos densos para a luz chegar à fruta. Um corte forte numa árvore que você não entende tira a safra do ano seguinte. || A Royal Horticultural Society publica guias práticos de poda da macieira. Leia o da forma que você tem: arbusto, cordão ou espaldeira.
 pt-br s2h | Fruta de caroço em clima úmido
 pt-br s2 | Ameixeiras, cerejeiras e outras frutas de caroço muitas vezes ficam em paz num inverno molhado. No Reino Unido o conselho costuma ser a poda de verão, porque a folha de prata e o cancro bacteriano podem entrar pelos cortes de inverno. É uma precaução local, não uma lei universal. Em clima seco, pergunte a um conselheiro local antes de copiar um calendário britânico.
 pt-br s3h | Não pode as flores que você queria
-pt-br s3 | Arbustos de flor de primavera formaram as gemas no ano anterior. Um corte forte no inverno tira a flor. Na framboesa depende do tipo: as canas de verão que já frutificaram saem depois da colheita, e as novas ficam. Cortar todas as canas de uma variedade de verão tira a safra seguinte. As de primocana são diferentes. Saiba o que plantou.
+pt-br s3 | Arbustos de flor de primavera formaram as gemas no ano anterior. Um corte forte no inverno tira a flor. Na framboesa depende do tipo: as canas de verão que já frutificaram saem depois da colheita, e as novas ficam. Cortar todas as canas de uma variedade de verão tira a safra seguinte. As que frutificam na cana do mesmo ano são diferentes. Saiba o que plantou.
 pt-br s4h | A tradição, e o que decide o corte
 pt-br s4 | Muitos almanaques põem a poda na minguante. Você pode escolher esse dia se já estiver na estação certa e o tempo estiver seco. A revisão da Agronomy de 2020 não encontrou evidência confiável de que a fase mude a fisiologia. Pesam mais um dia seco, uma ferramenta afiada e um corte que você saiba explicar.
-ja title | 果樹とキイチゴの剪定
-ja desc | 木を理解しているなら、リンゴとナシは休眠期に剪定します。湿った気候では、核果は夏に剪定することが多いです。欠けていく月は言い伝えであり、切り口がふさがる理由ではありません。
+ja title | 果樹を剪定する
+ja desc | 樹形が分かっているなら、リンゴとナシは冬の休眠中に剪定します。湿った気候では、核果類は夏に剪定することが多いです。欠けていく月は言い伝えです。切り口がふさがる理由ではありません。
 ja s1h | 木が眠っているときのリンゴとナシ
 ja s1 | リンゴとナシの普通の時期は晩冬、乾いた日、休眠中で芽が動く前です。まず枯れた枝、傷んだ枝、交差する枝を除きます。形を理解しているなら、果実に光が届くよう混んだ新梢を間引きます。理解していない木の強い剪定は、翌年の実を奪います。 || 英国王立園芸協会は、リンゴの実用的な剪定案内を出しています。ブッシュ、コルドン、エスパリエなど、自分の形の案内を読んでください。
 ja s2h | 湿った気候の核果
 ja s2 | スモモ、サクラの類その他の核果は、濡れた冬にはしばしば触れません。英国では夏の剪定が勧められることが多いです。銀葉病や細菌性がんしゅが冬の切り口から入ることがあるためです。これは現地の用心であり、普遍の法則ではありません。乾いた気候で英国の暦を写す前に、現地の果樹の助言を求めてください。
 ja s3h | 欲しかった花を剪定で失わない
-ja s3 | 春咲きの低木は、前年に花芽を作ります。冬の強い剪定は花を除きます。ラズベリーは型によります。夏実りの、すでに実った茎は収穫後に除き、新しい茎は残します。夏実り品種の茎を全部切ると、次の実がなくなります。プリモケインは別です。植えたものを知ってください。
+ja s3 | 春咲きの低木は、前年に花芽を作ります。冬の強い剪定は花を除きます。ラズベリーは型によります。夏実りの、すでに実った茎は収穫後に除き、新しい茎は残します。夏実り品種の茎を全部切ると、次の実がなくなります。当年の茎に実る型は別です。植えたものを知ってください。
 ja s4h | 言い伝えと、切り口を決めるもの
 ja s4 | 多くの農事暦は剪定を欠けていく月に置きます。すでに正しい季節で、天気が乾いていれば、その日を選べます。2020年の Agronomy の総説は、月相が植物の生理を変える信頼できる証拠を見つけていません。乾いた日、鋭い刃、説明できる切り口の方が重要です。
 @@ harvest | umn-garlic,umn-potato,rhs-apple,lore | garlic,potato,carrot,apple,onion
@@ -192,7 +192,7 @@ de s3 | Äpfel geben Ethylen ab, das Kartoffeln zum Keimen bringt. Getrennt halt
 de s4h | Die Überlieferung des abnehmenden Mondes
 de s4 | Manche Almanache behalten den abnehmenden Mond dem Roden von Wurzeln und Zwiebeln fürs Lager vor. Einen solchen Tag kann man wählen, wenn die Kultur wirklich reif ist. Die Phase dörrt keine nasse Zwiebel und heilt keine grüne Kartoffel. Die Agronomy-Übersicht von 2020 fand keine verlässliche Verbindung zwischen Phase und Pflanzenphysiologie.
 es title | Cosecha y conservación
-es desc | La madurez es una señal en la planta, no una fase. Cura los alliums, deja que la piel de la patata se afirme y guárdala a oscuras, y no juntes manzanas con patatas.
+es desc | El punto de cosecha se ve en la planta, no en la fase. Seca ajos y cebollas, guarda la patata con la piel firme y a oscuras, y no la juntes con las manzanas.
 es s1h | Cada cultivo tiene su señal
 es s1 | El ajo se prueba cuando las hojas bajas se ponen marrones y cerca de la mitad de las de arriba siguen verdes. La cebolla se arranca cuando el tallo se tumba y el cuello se ablanda. La patata de guarda espera a que muera la mata y la piel aguante bajo el pulgar. La zanahoria se comprueba sacando una. La manzana se suelta con un leve levantamiento y giro, con el pedúnculo. Una fecha de una tabla lunar no sustituye estas señales.
 es s2h | Cura antes de guardar
@@ -202,7 +202,7 @@ es s3 | Las manzanas sueltan etileno, que hace brotar las patatas. Sepáralas. U
 es s4h | La tradición de la menguante
 es s4 | Algunos almanaques reservan la menguante para sacar raíces y bulbos que se van a guardar. Puedes elegir ese día cuando el cultivo esté de verdad listo. La fase no cura un bulbo húmedo ni una patata verde. La revisión de Agronomy de 2020 no halló una relación fiable entre la fase y la fisiología de la planta.
 fr title | Récolte et conservation
-fr desc | La maturité est un signe sur la plante, pas une phase. Faites sécher les alliums, gardez les pommes de terre à peau ferme et dans le noir, et ne stockez pas les pommes avec elles.
+fr desc | Le bon moment de cueillir se voit sur la plante, pas sur la phase. Faites sécher ail et oignons, gardez les pommes de terre à peau ferme et dans le noir, et ne les stockez pas avec les pommes.
 fr s1h | Chaque culture a son signe
 fr s1 | L’ail se teste quand les feuilles du bas brunissent et qu’environ la moitié de celles du haut restent vertes. L’oignon s’arrache quand les fanes tombent et que le collet mollit. Les pommes de terre de conservation attendent que les fanes meurent et que la peau tienne sous le pouce. La carotte se vérifie en en arrachant une. La pomme se détache d’un léger soulèvement et d’une torsion, avec le pédoncule. Une date de table lunaire ne remplace pas ces signes.
 fr s2h | Sécher avant de stocker
@@ -212,7 +212,7 @@ fr s3 | Les pommes dégagent de l’éthylène, qui fait germer les pommes de te
 fr s4h | La tradition de la lune décroissante
 fr s4 | Certains almanachs réservent la lune décroissante à l’arrachage des racines et des bulbes à conserver. Vous pouvez choisir un tel jour une fois la culture vraiment prête. La phase ne sèche pas un bulbe humide et ne corrige pas une pomme de terre verte. La revue d’Agronomy de 2020 n’a pas trouvé de lien fiable entre la phase et la physiologie de la plante.
 it title | Raccolta e conservazione
-it desc | La maturità è un segno sulla pianta, non una fase. Fai asciugare gli allium, tieni le patate con la buccia ferma e al buio, e non conservarle con le mele.
+it desc | Il punto di raccolta si vede sulla pianta, non nella fase. Fai asciugare aglio e cipolle, tieni le patate con la buccia ferma e al buio, e non lasciarle con le mele.
 it s1h | Ogni coltura ha il suo segno
 it s1 | L’aglio si prova quando le foglie basse imbruniscono e circa metà di quelle alte è ancora verde. La cipolla si leva quando le foglie si adagiano e il colletto si ammorbidisce. Le patate da conserva aspettano che la vegetazione muoia e la buccia tenga sotto il pollice. La carota si controlla tirandone una. La mela si stacca con un lieve sollevamento e una torsione, col picciolo. Una data di una tabella lunare non sostituisce questi segni.
 it s2h | Asciugare prima di conservare
@@ -222,7 +222,7 @@ it s3 | Le mele emettono etilene, che fa germogliare le patate. Tienile separate
 it s4h | La tradizione della luna calante
 it s4 | Alcuni almanacchi riservano la luna calante a levare radici e bulbi da conservare. Puoi scegliere quel giorno quando il raccolto è davvero pronto. La fase non asciuga un bulbo umido e non corregge una patata verde. La rassegna di Agronomy del 2020 non ha trovato un legame affidabile tra la fase e la fisiologia della pianta.
 pt-br title | Colheita e guarda
-pt-br desc | A maturidade é um sinal na planta, não uma fase. Cure os alliums, mantenha a casca da batata firme e no escuro, e não guarde maçãs com batatas.
+pt-br desc | O ponto da colheita se vê na planta, não na fase. Cure alho e cebola, guarde a batata com a casca firme e no escuro, e não a deixe junto das maçãs.
 pt-br s1h | Cada cultura tem o seu sinal
 pt-br s1 | O alho se prova quando as folhas de baixo ficam marrons e cerca de metade das de cima ainda está verde. A cebola se arranca quando as folhas tombam e o pescoço amolece. A batata de guarda espera a rama morrer e a casca aguentar sob o polegar. A cenoura se confere puxando uma. A maçã sai com um leve levantamento e giro, com o cabinho. Uma data de tabela lunar não substitui esses sinais.
 pt-br s2h | Cure antes de guardar

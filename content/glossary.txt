@@ -37,7 +37,7 @@ en term | Gibbous
 en def | More than half the disc is lit, but it is not yet, or no longer, full. Waxing gibbous comes before full moon; waning gibbous comes after.
 ru term | Больше половины
 ru def | Освещено больше половины диска, но это ещё не полнолуние или уже не оно. До полнолуния диск растёт, после — убывает.
-de term | Über halb
+de term | Dreiviertelmond
 de def | Mehr als die Hälfte der Scheibe ist hell, aber es ist noch nicht oder nicht mehr Vollmond. Vorher nimmt der Mond zu, danach ab.
 es term | Gibosa
 es def | Más de la mitad del disco está iluminada, pero aún no es luna llena o ya no lo es. La gibosa creciente va antes; la menguante, después.
@@ -110,7 +110,7 @@ de def | Die Verbindung von Edelsorte und Unterlage. Bei Apfel, Birne und Pflaum
 es term | Punto de injerto
 es def | La unión de la variedad que da fruto y el patrón. En manzano, peral y ciruelo queda por encima del suelo. Si se entierra, la parte de arriba puede echar raíces propias y se pierde el efecto del patrón.
 fr term | Point de greffe
-fr def | La jonction entre la variété qui fructifie et le porte-greffe. Sur pommier, poirier et prunier elle reste au-dessus du sol. Enterrée, le haut peut raciner et l’effet du porte-greffe se perd.
+fr def | La jonction entre la variété qui fructifie et le porte-greffe. Sur pommier, poirier et prunier elle reste au-dessus du sol. Si on l’enterre, le haut peut faire ses propres racines et l’effet du porte-greffe se perd.
 it term | Punto d’innesto
 it def | L’unione tra la varietà che fruttifica e il portinnesto. Su melo, pero e susino resta sopra il suolo. Se si interra, la parte alta può radicare e si perde l’effetto del portinnesto.
 pt-br term | Ponto de enxerto
@@ -176,7 +176,7 @@ ru def | Сколько длится день. Лук образует луко�
 de term | Tageslänge
 de def | Wie lang der Tag ist. Zwiebeln bilden die Zwiebel deswegen, also macht eine Langtagssorte im Kurztagsklima Laub und keine Zwiebel. Die Breite setzt die Tageslänge, nicht der Mond.
 es term | Duración del día
-es def | Cuánto dura el día. La cebolla ahueca el bulbo por eso, así que una variedad de día largo en clima de día corto hace hoja y no bulbo. La latitud fija la duración, no la Luna.
+es def | Cuánto dura el día. La cebolla forma el bulbo por eso, así que una variedad de día largo en clima de día corto hace hoja y no bulbo. La latitud fija la duración, no la Luna.
 fr term | Longueur du jour
 fr def | Combien de temps dure le jour. L’oignon fait son bulbe à cause d’elle, donc une variété de jour long en climat de jour court fait des feuilles et pas de bulbe. La latitude fixe la longueur, pas la Lune.
 it term | Lunghezza del giorno

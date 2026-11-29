@@ -28,11 +28,11 @@ de region | Kalte Winter: Herbstpflanzung. Milde Winter ebenfalls in der kühlen
 de lore | Almanache legen Zwiebelgewächse auf den abnehmenden Mond. Öffnen sich die Hüllen einer reifen Knolle schon, bald roden.
 es name | Ajos
 es title | Cuándo plantar ajos y sacar las cabezas
-es summary | En clima frío, planta los dientes en otoño mientras se pueda trabajar la tierra, para que arraiguen antes del invierno y el verde se quede corto. El blando aguanta inviernos suaves; el duro necesita un invierno frío y echa un escapo.
+es summary | En clima frío, planta los dientes en otoño mientras se pueda trabajar la tierra, para que arraiguen antes del invierno y el verde se quede corto. El blando aguanta inviernos suaves; el de cuello duro necesita un invierno frío y echa un tallo floral.
 es sow | Separa la cabeza justo antes. Cada diente con la base abajo y la punta arriba, en un bancal drenado, a unos centímetros y cubierto. El ajo de tienda puede estar tratado para que no brote; es más seguro el de siembra.
 es transplant | El ajo se planta en diente, no como un trasplante delicado. Si la helada saca un diente, vuelve a afirmarlo. Acolcha cuando el suelo se haya enfriado, para que el hielo no los levante.
 es harvest | Cuando las hojas bajas se pongan marrones y cerca de la mitad de las de arriba sigan verdes, saca una cabeza de prueba. Los dientes deben llenar sus túnicas. Una cabeza que se pasa se abre y se guarda peor. Cúrala en seco y al aire.
-es tips | Corta el escapo del ajo duro cuando se rice, si quieres una cabeza mayor // Riega mientras el bulbo engorda y afloja al acercarse la cosecha // No guardes cabezas húmedas en una bolsa cerrada
+es tips | Corta el tallo floral del ajo de cuello duro cuando se rice, si quieres una cabeza mayor // Riega mientras el bulbo engorda y afloja al acercarse la cosecha // No guardes cabezas húmedas en una bolsa cerrada
 es region | Los inviernos fríos se plantan en otoño. Los suaves también en la estación fresca, a menudo con tipos blandos, y el mes no es el octubre del norte. En el sur, la plantación de otoño cae hacia marzo a mayo.
 es lore | Los almanaques reservan los bulbos para la menguante. Si las túnicas de una cabeza madura ya se abren, recógela pronto.
 fr name | Ail
@@ -55,11 +55,11 @@ it region | Gli inverni freddi si piantano in autunno. Quelli miti pure, nella s
 it lore | Gli almanacchi mettono i bulbi in luna calante. Se le tuniche di un bulbo maturo si stanno già aprendo, raccoglilo subito.
 pt-br name | Alho
 pt-br title | Quando plantar alho e colher as cabeças
-pt-br summary | Em clima frio, plante os dentes no outono enquanto der para trabalhar a terra, para as raízes crescerem antes do inverno e a folhagem ficar curta. O de pescoço mole serve a invernos amenos; o de pescoço duro precisa de inverno frio e solta um escapo.
+pt-br summary | Em clima frio, plante os dentes no outono enquanto der para trabalhar a terra, para as raízes crescerem antes do inverno e a folhagem ficar curta. O de pescoço mole serve a invernos amenos; o de pescoço duro precisa de inverno frio e solta uma haste floral.
 pt-br sow | Separe a cabeça na hora. Cada dente com a base para baixo e a ponta para cima, num canteiro drenado, a alguns centímetros e coberto. Alho de mercado pode ter sido tratado para não brotar; o de plantio é mais seguro.
 pt-br transplant | O alho se planta em dente, não como uma muda delicada. Se a geada levantar um dente, firme de novo. Cubra o solo quando ele esfriar, para a geada não erguer os dentes.
 pt-br harvest | Quando as folhas de baixo ficarem marrons e cerca de metade das de cima ainda estiver verde, arranque uma cabeça de prova. Os dentes devem encher as películas. Cabeça que passa do ponto se abre e guarda pior. Cure em lugar seco e arejado.
-pt-br tips | Corte o escapo do alho duro quando ele enrolar, se quiser uma cabeça maior // Regue enquanto o bulbo engrossa e diminua perto da colheita // Não guarde cabeças úmidas num saco fechado
+pt-br tips | Corte a haste floral do alho de pescoço duro quando ela enrolar, se quiser uma cabeça maior // Regue enquanto o bulbo engrossa e diminua perto da colheita // Não guarde cabeças úmidas num saco fechado
 pt-br region | Invernos frios se plantam no outono. Os amenos também, na estação fresca, muitas vezes com pescoço mole, e o mês não é o outubro do norte. No sul, o plantio de outono cai por volta de março a maio.
 pt-br lore | Os almanaques reservam os bulbos para a minguante. Se as películas de uma cabeça madura já estão abrindo, colha logo.
 ja name | ニンニク

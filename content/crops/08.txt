@@ -129,7 +129,7 @@ it lore | Gli almanacchi piantano spesso le canne legnose in luna calante. Conta
 pt-br name | Framboesas
 pt-br title | Quando plantar framboesas
 pt-br summary | Plante canas em repouso no começo da primavera onde o inverno é frio, ou no fim do outono onde é ameno. Não plante onde há pouco houve tomate, batata, berinjela ou pimentão se a verticiliose for um risco local.
-pt-br sow | O usual são canas, não um pacote de semente. As de verão frutificam na cana do ano anterior; as de primocana podem frutificar na cana do ano. Saiba o que comprou antes de podar.
+pt-br sow | O usual são canas, não um pacote de semente. As de verão frutificam na cana do ano anterior; as de outono podem frutificar na cana do mesmo ano. Saiba o que comprou antes de podar.
 pt-br transplant | Plante na mesma profundidade, em sol pleno, pensando num suporte. Regue e mantenha a linha sem mato. Não deixe as raízes secarem enquanto planta.
 pt-br harvest | Colha quando a fruta sair limpa do receptáculo e estiver toda colorida. Uma colheita diária no calor baixa o mofo.
 pt-br tips | A poda depende do tipo; cortar todas as canas de uma variedade de verão tira a safra do ano seguinte // Um suporte tira a fruta do solo // Não ignore um lugar que levou culturas sujeitas à murcha
@@ -138,7 +138,7 @@ pt-br lore | Os almanaques costumam plantar canas lenhosas na minguante. A cultu
 ja name | ラズベリー
 ja title | ラズベリーをいつ植えるか
 ja summary | 休眠した茎は、冬が寒い土地では早春に、穏やかな土地では晩秋に植えます。バーティシリウムが土地の危険なら、最近トマト、ジャガイモ、ナス、トウガラシを植えた場所には植えません。
-ja sow | 普通は茎で、種の袋ではありません。夏実りは前年の茎に実り、プリモケインは当年の茎に実ることがあります。剪定の前に、買った型を知ってください。
+ja sow | 普通は茎で始め、種の袋ではありません。夏実りは前年の茎に実り、秋実りの型は当年の茎に実ることがあります。剪定の前に、買った型を知ってください。
 ja transplant | 育っていた深さに、全日光で、支柱を考えて植えます。水をやり、列の雑草を抑えます。植えている間に根を乾かさないでください。
 ja harvest | 実が芯からきれいに離れ、全体に色づいたら採ります。暖かい時期の毎日の収穫は、カビを抑えます。
 ja tips | 剪定は型によります。夏実り品種の茎を全部切ると、翌年の実がなくなります // 支柱は実を土から離す // 萎凋しやすい作物のあと地を無視しない
