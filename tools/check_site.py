@@ -2,8 +2,9 @@
 import json
 import re
 import sys
-from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlparse
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
@@ -12,6 +13,9 @@ CANON = re.compile(r'rel="canonical" href="([^"]+)"')
 HREFLANG = re.compile(r'rel="alternate" hreflang="([^"]+)" href="([^"]+)"')
 H1 = re.compile(r'<h1[\s>]')
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+XHTML_NS = 'http://www.w3.org/1999/xhtml'
+LOCALES = ('en', 'de', 'es', 'fr', 'it', 'pt-br', 'ru', 'ja')
 
 
 def route_of(path: Path) -> str:
@@ -27,6 +31,53 @@ def file_for(route: str) -> Path:
     if route == '/':
         return DIST / 'index.html'
     return DIST / route.strip('/') / 'index.html'
+
+
+def check_indexnow_key(errors):
+    keys = [path for path in DIST.iterdir() if path.is_file() and re.fullmatch(r'[0-9a-f]{32}\.txt', path.name)]
+    if len(keys) != 1:
+        errors.append(f'expected one IndexNow key file in dist, found {len(keys)}')
+        return
+    raw = keys[0].read_bytes()
+    key = keys[0].stem.encode('ascii')
+    if raw not in (key, key + b'\n'):
+        errors.append(f'{keys[0].name} must contain only the key')
+        return
+    print(f'indexnow key file /{keys[0].name}')
+
+
+def check_sitemap(by_route, errors):
+    path = DIST / 'sitemap.xml'
+    if not path.exists():
+        errors.append('missing sitemap.xml')
+        return
+    root = ET.parse(path).getroot()
+    seen = []
+    locales = set()
+    for url in root.findall(f'{{{SITEMAP_NS}}}url'):
+        loc = url.find(f'{{{SITEMAP_NS}}}loc')
+        route = urlparse((loc.text or '').strip()).path or '/'
+        links = [
+            (link.get('hreflang'), link.get('href'))
+            for link in url.findall(f'{{{XHTML_NS}}}link')
+            if link.get('rel') == 'alternate'
+        ]
+        seen.append(route)
+        parts = [part for part in route.split('/') if part]
+        if parts:
+            locales.add(parts[0])
+        html = by_route.get(route)
+        if html is None:
+            errors.append(f'sitemap loc {route} has no page')
+            continue
+        expected = HREFLANG.findall(html)
+        if links != expected:
+            errors.append(f'{route} sitemap hreflang does not match the HTML page')
+    missing_locales = [code for code in LOCALES if code not in locales]
+    if missing_locales:
+        errors.append(f'sitemap missing locales {", ".join(missing_locales)}')
+    if len(seen) != len(set(seen)) or set(seen) != set(by_route):
+        errors.append(f'sitemap has {len(seen)} urls for {len(by_route)} pages')
 
 
 def main():
@@ -120,6 +171,8 @@ def main():
         if not ok:
             missing_banner.append(route)
             errors.append(f'{route} missing Moonplan banner')
+    check_indexnow_key(errors)
+    check_sitemap(by_route, errors)
     print(f'{len(html_pages)} pages, {len(html_pages) - len(missing_banner)} with Moonplan banner')
     print(f'{len(pages)} pages, {len(errors)} errors')
     for line in errors[:40]:

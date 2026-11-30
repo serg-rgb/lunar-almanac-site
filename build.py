@@ -463,11 +463,8 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
         f'<a href="/{code}/{path}"{" aria-current=\"true\"" if code == lang else ""}>{esc(NAMES[code])}</a>'
         for code in codes
     )
-    alts = ''.join(
-        f'<link rel="alternate" hreflang="{tag(code)}" href="{ORIGIN}/{code}/{path}">'
-        for code in codes
-    )
-    default = '/en/' + path if path else '/'
+    alternates = page_alternates(path, codes)
+    alts = alternate_tags(alternates)
     crumb_bits = []
     crumb_data = [('/', c['brand'])]
     if crumbs:
@@ -492,7 +489,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
     logo = f'<img src="/assets/mark.svg" width="34" height="34" alt="">{esc(c["brand"])}'
     html = f'''<!doctype html><html lang="{tag(lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{theme}
 <title>{title_e} · {esc(c["brand"])}</title><meta name="description" content="{desc_e}">
-<link rel="canonical" href="{ORIGIN}{route}">{alts}<link rel="alternate" hreflang="x-default" href="{ORIGIN}{default}">
+<link rel="canonical" href="{ORIGIN}{route}">{alts}
 <meta property="og:title" content="{title_e}"><meta property="og:description" content="{desc_e}"><meta property="og:url" content="{ORIGIN}{route}">
 <meta property="og:type" content="{'article' if kind == 'Article' else 'website'}"><meta property="og:image" content="{ORIGIN}/assets/night-garden.webp">
 <meta property="og:locale" content="{OG_LOCALE[lang]}"><meta property="og:site_name" content="{esc(c["brand"])}">
@@ -509,7 +506,8 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
     target = OUT / route.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(html, encoding='utf-8')
-    SITEMAP.append((route, CONTENT_DATE if not (article and article.get('datePublished') == '2026-11-18') else '2026-11-18'))
+    lastmod = CONTENT_DATE if not (article and article.get('datePublished') == '2026-11-18') else '2026-11-18'
+    SITEMAP.append((route, lastmod, alternates))
 
 
 def schema_graph(lang, route, title, desc, crumbs, kind, article, faq=None):
@@ -1158,8 +1156,20 @@ def edition(lang, c):
             month_page(lang, c, year, month)
 
 
+def page_alternates(path, codes):
+    pairs = [(tag(code), f'{ORIGIN}/{code}/{path}') for code in codes]
+    default = f'{ORIGIN}/en/{path}' if path else f'{ORIGIN}/'
+    pairs.append(('x-default', default))
+    return pairs
+
+
+def alternate_tags(pairs):
+    return ''.join(f'<link rel="alternate" hreflang="{lang}" href="{href}">' for lang, href in pairs)
+
+
 def selector():
-    alts = ''.join(f'<link rel="alternate" hreflang="{tag(code)}" href="{ORIGIN}/{code}/">' for code in LANGS)
+    alternates = page_alternates('', LANGS)
+    alts = alternate_tags(alternates)
     links = ''.join(f'<a href="/{code}/"><small>{esc(tag(code))}</small>{esc(name)}</a>' for code, name in NAMES.items())
     graph = schema_graph('en', '/', 'Lunar Almanac', 'A lunar planting calendar in eight languages.', [('/', 'Lunar Almanac')], 'WebPage', None)
     payload = json.dumps(graph, ensure_ascii=False).replace('<', '\\u003c')
@@ -1171,7 +1181,7 @@ def selector():
     html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{theme}
 <title>Lunar Almanac · eight languages</title>
 <meta name="description" content="A lunar planting calendar in eight languages: sowing dates, crop guides and monthly moon-phase tables for 2026 and 2027.">
-<link rel="canonical" href="{ORIGIN}/">{alts}<link rel="alternate" hreflang="x-default" href="{ORIGIN}/">
+<link rel="canonical" href="{ORIGIN}/">{alts}
 <meta property="og:title" content="Lunar Almanac"><meta property="og:description" content="Sowing calendars and crop guides in eight languages.">
 <meta property="og:url" content="{ORIGIN}/"><meta property="og:type" content="website"><meta property="og:image" content="{ORIGIN}/assets/night-garden.webp">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eef2ec">
@@ -1183,7 +1193,7 @@ def selector():
 <div class="wrap">{promo(read('en'), 'en')}</div>
 <script src="{STATIC["js"]}"></script></body></html>'''
     (OUT / 'index.html').write_text(html, encoding='utf-8')
-    SITEMAP.append(('/', CONTENT_DATE))
+    SITEMAP.append(('/', CONTENT_DATE, alternates))
 
 
 def publish(src, rel):
@@ -1235,14 +1245,38 @@ def prepare_output():
     STATIC['js'] = publish(ROOT / 'assets/site.js', 'site.js')
 
 
+def indexnow_key_file():
+    found = [path for path in ROOT.iterdir() if path.is_file() and re.fullmatch(r'[0-9a-f]{32}\.txt', path.name)]
+    if len(found) != 1:
+        names = ', '.join(path.name for path in found) or 'none'
+        raise SystemExit(f'expected one 32-hex IndexNow key file at the repo root, found {names}')
+    path = found[0]
+    raw = path.read_bytes()
+    if raw not in (path.stem.encode('ascii'), path.stem.encode('ascii') + b'\n'):
+        raise SystemExit(f'{path.name} must contain only the key')
+    return path
+
+
+def publish_indexnow_key():
+    src = indexnow_key_file()
+    (OUT / src.name).write_bytes(src.read_bytes())
+
+
 def write_sitemap():
     ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+    xhtml = 'http://www.w3.org/1999/xhtml'
     ET.register_namespace('', ns)
+    ET.register_namespace('xhtml', xhtml)
     urlset = ET.Element(f'{{{ns}}}urlset')
-    for route, lastmod in SITEMAP:
+    for route, lastmod, alternates in SITEMAP:
         url = ET.SubElement(urlset, f'{{{ns}}}url')
         ET.SubElement(url, f'{{{ns}}}loc').text = ORIGIN + route
         ET.SubElement(url, f'{{{ns}}}lastmod').text = lastmod
+        for lang, href in alternates:
+            link = ET.SubElement(url, f'{{{xhtml}}}link')
+            link.set('rel', 'alternate')
+            link.set('hreflang', lang)
+            link.set('href', href)
     ET.ElementTree(urlset).write(OUT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
     (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n', encoding='utf-8')
 
@@ -1259,8 +1293,10 @@ def not_found():
 
 
 def build():
+    SITEMAP.clear()
     load_content()
     prepare_output()
+    publish_indexnow_key()
     for lang in LANGS:
         edition(lang, read(lang))
     selector()
