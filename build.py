@@ -87,6 +87,8 @@ SOURCES = {
     'flowers': ('The Old Farmer’s Almanac · phenology', 'https://www.almanac.com/phenology-garden-planting-natures-signs'),
     'feast': ('Российский этнографический музей · Яблочный Спас', 'https://ethnomuseum.ru/collections/ethnocalendar/august/preobrazhenie-vtoroj-yablochnyj-spas/'),
     'astro': ('Astronomy Engine · Don Cross', 'https://github.com/cosinekitty/astronomy'),
+    'psu-winter': ('Penn State Extension · starting seeds in winter', 'https://extension.psu.edu/starting-seeds-in-winter'),
+    'ncsu-winter': ('NC State Extension · winter sowing', 'https://beaufort.ces.ncsu.edu/news/winter-seed-sowing-in-milk-jugs-a-gardeners-guide-to-early-starts-and-resilient-plants/'),
 }
 
 OG_LOCALE = {
@@ -215,6 +217,9 @@ def load_content():
             text = record['i18n'][lang]
             if not text.get('title') or not text.get('desc') or not text.get('s1') or not text.get('faqs'):
                 raise SystemExit(f'article {record["head"][0]} {lang} is incomplete')
+        for key in record['head'][1].split(','):
+            if key.strip() and key.strip() not in SOURCES:
+                raise SystemExit(f'Unknown source {key} on article {record["head"][0]}')
     GUIDES = load_records(ROOT / 'content/guides.txt')
     require_fields(GUIDES, ('title', 'desc', 's1h', 's1', 's2h', 's2', 's3h', 's3', 's4h', 's4'), 'guide')
     FAQS = load_records(ROOT / 'content/faq.txt')
@@ -506,7 +511,7 @@ def write_page(lang, c, path, title, desc, body, kind='WebPage', crumbs=None, ar
     target = OUT / route.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(html, encoding='utf-8')
-    lastmod = CONTENT_DATE if not (article and article.get('datePublished') == '2026-11-18') else '2026-11-18'
+    lastmod = article.get('datePublished') if article and article.get('datePublished') else CONTENT_DATE
     SITEMAP.append((route, lastmod, alternates))
 
 
@@ -685,7 +690,7 @@ def guides_page(lang, c):
 def guide_page(lang, c, guide):
     text = guide['i18n'][lang]
     sections = ''.join(
-        f'<section><h2>{esc(text[f"s{n}h"])}</h2>{paras(text[f"s{n}"])}</section>'
+        f'<section><h2>{esc(text[f"s{n}h"])}</h2>{rich_blocks(text[f"s{n}"], lang, c)}</section>'
         for n in range(1, 5)
     )
     related = guide['head'][2] if len(guide['head']) > 2 else ''
@@ -900,6 +905,16 @@ TABLE_HEAD = {
     'pt-br': ('Mês', 'Dias de lua minguante, sem lua nova nem cheia'),
     'ja': ('月', '欠けていく日（新月と満月の日を除く）'),
 }
+WAX_HEAD = {
+    'en': ('Month', 'Waxing days, excluding new moon and full moon'),
+    'ru': ('Месяц', 'Растущая Луна, без новолуния и полнолуния'),
+    'de': ('Monat', 'Zunehmende Tage, ohne Neu- und Vollmond'),
+    'es': ('Mes', 'Días de luna creciente, sin luna nueva ni llena'),
+    'fr': ('Mois', 'Jours de lune croissante, hors nouvelle et pleine lune'),
+    'it': ('Mese', 'Giorni di luna crescente, senza luna nuova né piena'),
+    'pt-br': ('Mês', 'Dias de lua crescente, sem lua nova nem cheia'),
+    'ja': ('月', '満ちていく日（新月と満月の日を除く）'),
+}
 QUARTER_HEAD = {
     'en': ('Quarter', 'UTC'),
     'ru': ('Четверть', 'UTC'),
@@ -912,16 +927,21 @@ QUARTER_HEAD = {
 }
 
 
-def waning_days(year, month):
-    """UTC dates when the Moon is waning and the day is not new or full."""
+def phase_days(year, month, waxing):
+    """UTC dates of one phase, excluding the new-moon day and the full-moon day."""
     found = []
     day = datetime(year, month, 1, 12, tzinfo=timezone.utc)
-    while day.month == month:
+    while day.year == year and day.month == month:
         pause = any(moment.date() == day.date() and quarter in (0, 2) for moment, quarter in EVENTS)
-        if angle_at(day) >= 180 and not pause:
+        is_wax = angle_at(day) < 180
+        if (is_wax if waxing else not is_wax) and not pause:
             found.append(day.day)
         day += timedelta(days=1)
     return found
+
+
+def waning_days(year, month):
+    return phase_days(year, month, waxing=False)
 
 
 def month_label(lang, c, year, month):
@@ -1017,11 +1037,11 @@ def quarter_table(year, month, lang, c):
     return f'<div class="table-wrap"><table><caption>{caption}</caption><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
-def phase_day_table(months, lang, c, year=2027):
-    heads = TABLE_HEAD[lang]
+def phase_day_table(spans, lang, c, waxing=False):
+    heads = WAX_HEAD[lang] if waxing else TABLE_HEAD[lang]
     rows = []
-    for month in months:
-        days = format_day_list(lang, waning_days(year, month))
+    for year, month in spans:
+        days = format_day_list(lang, phase_days(year, month, waxing))
         rows.append(f'<tr><th scope="row">{month_link(lang, c, year, month)}</th><td>{esc(days)}</td></tr>')
     head = ''.join(f'<th scope="col">{esc(item)}</th>' for item in heads)
     return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
@@ -1032,9 +1052,15 @@ def rich_blocks(text, lang, c):
     for part in text.split('||'):
         part = part.strip()
         if part == '{potato-north}':
-            blocks.append(phase_day_table((3, 4, 5, 6), lang, c))
+            blocks.append(phase_day_table([(2027, month) for month in (3, 4, 5, 6)], lang, c))
         elif part == '{potato-south}':
-            blocks.append(phase_day_table((8, 9, 10, 11), lang, c))
+            blocks.append(phase_day_table([(2027, month) for month in (8, 9, 10, 11)], lang, c))
+        elif part == '{wax-winter}':
+            blocks.append(phase_day_table([(2026, 12), (2027, 1), (2027, 2)], lang, c, waxing=True))
+        elif part == '{wax-seeds-north}':
+            blocks.append(phase_day_table([(2027, month) for month in (2, 3, 4, 5)], lang, c, waxing=True))
+        elif part == '{wax-seeds-south}':
+            blocks.append(phase_day_table([(2027, month) for month in (7, 8, 9, 10)], lang, c, waxing=True))
         elif part.startswith('{quarters:') and part.endswith('}'):
             year, month = part[len('{quarters:'):-1].split('-')
             blocks.append(quarter_table(int(year), int(month), lang, c))
@@ -1079,6 +1105,36 @@ NOTE = {
 }
 
 
+SCHEDULE_NOTE = {
+    'en': 'The 2027 count from your own frost, with waxing days if you want them: ',
+    'ru': 'Отсчёт 2027 года от вашего заморозка и дни растущей Луны, если хотите обычай: ',
+    'de': 'Die Rechnung für 2027 ab Ihrem eigenen Frost, mit zunehmenden Tagen, wenn Sie sie wollen: ',
+    'es': 'La cuenta de 2027 desde tu propia helada, con días de creciente si los quieres: ',
+    'fr': 'Le décompte 2027 depuis votre propre gel, avec les jours croissants si vous les voulez : ',
+    'it': 'Il conto del 2027 dalla tua gelata, con i giorni di crescente se li vuoi: ',
+    'pt-br': 'A conta de 2027 a partir da sua geada, com dias de crescente se você os quiser: ',
+    'ja': '自分の霜から数えた2027年と、使いたいときの満ちていく日：',
+}
+WINTER_NOTE = {
+    'en': 'What a December windowsill and a winter jug can grow: ',
+    'ru': 'Что в декабре реально вырастить на подоконнике и в контейнере на морозе: ',
+    'de': 'Was eine Dezember-Fensterbank und ein Winterbehälter wirklich hergeben: ',
+    'es': 'Lo que de verdad da un alféizar de diciembre y un recipiente de invierno: ',
+    'fr': 'Ce qu’un rebord de fenêtre en décembre et un contenant d’hiver peuvent vraiment donner : ',
+    'it': 'Che cosa dà davvero un davanzale di dicembre e un contenitore invernale: ',
+    'pt-br': 'O que um peitoril de dezembro e um recipiente de inverno realmente dão: ',
+    'ja': '十二月の窓辺と、冬の容器で実際に育つもの：',
+}
+SCHEDULE_ON = {'tomato', 'pepper', 'eggplant'}
+WINTER_ON = {'basil', 'parsley', 'lettuce', 'spinach'}
+
+
+def article_link(lang, slug):
+    item = next(article for article in ARTICLES if article['head'][0] == slug)
+    title = item['i18n'][lang]['title']
+    return f'<a href="/{lang}/guides/{slug}/">{esc(title)}</a>'
+
+
 def article_note(lang, c, slug):
     by_slug = {item['head'][0]: item for item in ARTICLES}
     evidence = by_slug.get('does-planting-by-the-moon-work')
@@ -1092,7 +1148,19 @@ def article_note(lang, c, slug):
         return f'<p class="note">{esc(lead)}{evidence_link} · {potato_link}.</p>'
     if slug == 'traditions':
         return f'<p class="note">{esc(direct)}{evidence_link}.</p>'
+    if slug in SCHEDULE_ON and by_slug.get('seed-starting-calendar-2027'):
+        return f'<p class="note">{esc(SCHEDULE_NOTE[lang])}{article_link(lang, "seed-starting-calendar-2027")}.</p>'
+    if slug in WINTER_ON and by_slug.get('winter-sowing-and-microgreens'):
+        return f'<p class="note">{esc(WINTER_NOTE[lang])}{article_link(lang, "winter-sowing-and-microgreens")}.</p>'
     return ''
+
+
+def article_published(article):
+    raw = CONTENT_DATE
+    if len(article['head']) > 2 and re.fullmatch(r'\d{4}-\d{2}-\d{2}', article['head'][2].strip()):
+        raw = article['head'][2].strip()
+    year, month, day = (int(part) for part in raw.split('-'))
+    return raw, (year, month, day)
 
 
 def article_pages(lang, c):
@@ -1114,16 +1182,17 @@ def article_pages(lang, c):
             for question, answer in faq
         )
         plain_faq = [(expand_plain(q, lang, c), expand_plain(a, lang, c)) for q, a in faq]
-        when = published_label(lang, c, (2026, 11, 29))
+        stamp, ymd = article_published(article)
+        when = published_label(lang, c, ymd)
         body = (
             f'<article class="prose"><header class="lead"><p class="kicker">{esc(c["guides"])}</p>'
-            f'<h1>{esc(text["title"])}</h1><p><time datetime="2026-11-29">{esc(when)}</time></p>'
+            f'<h1>{esc(text["title"])}</h1><p><time datetime="{stamp}">{esc(when)}</time></p>'
             f'<p class="lede">{esc(text["desc"])}</p></header>{"".join(sections)}'
             f'<section class="faq" id="faq"><h2>{esc(text["faqh"])}</h2>{questions}</section></article>'
             f'{sources_aside(c, article["head"][1].split(","))}{contextual(c, lang)}'
         )
         meta = {
-            'headline': text['title'], 'datePublished': '2026-11-29', 'dateModified': '2026-11-29',
+            'headline': text['title'], 'datePublished': stamp, 'dateModified': stamp,
             'author': {'@id': ORIGIN + '/#organization'},
             'image': ORIGIN + '/assets/night-garden.webp',
         }

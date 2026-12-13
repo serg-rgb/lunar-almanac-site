@@ -8,7 +8,7 @@ en s2 | Most vegetable seeds want a moist, not soggy, seed mix and warmth at the
 en s3h | Harden off before you plant
 en s3 | A plant moved straight from a warm room into wind and sun stalls or scorches. For about a week, give it longer spells outside and bring it in if a frost is forecast. Plant when the soil, not just the air, has warmed, and water it in. Burying a tomato stem a little deeper is useful. Do not do that to peppers, brassicas or basil.
 en s4h | What the tradition adds
-en s4 | Anglo-American almanacs suggest sowing and transplanting above-ground crops on a waxing moon, and they often skip the new-moon day and the full-moon day. That is a custom you can follow inside the frost window. A 2020 review in Agronomy found no reliable evidence that the phase changes how plants grow. Extension services tell gardeners to use frost, soil temperature and the variety.
+en s4 | Anglo-American almanacs suggest sowing and transplanting above-ground crops on a waxing moon, and they often skip the new-moon day and the full-moon day. That is a custom you can follow inside the frost window. A 2020 review in Agronomy found no reliable evidence that the phase changes how plants grow. Extension services tell gardeners to use frost, soil temperature and the variety. How those weeks sit on the 2027 calendar is {article:seed-starting-calendar-2027}. What you can sow in midwinter, indoors or in a jug left outside, is {article:winter-sowing-and-microgreens}.
 ru title | Рассада в помещении
 ru desc | Отсчитайте недели от последнего заморозка, дайте всходам свет и тепло и закалите их. Растущая Луна — необязательная традиция внутри этого отсчёта, а не сам отсчёт.
 ru s1h | Считайте от заморозка, не от фазы
@@ -18,7 +18,7 @@ ru s2 | Большинству овощных семян нужна влажна
 ru s3h | Закалите, прежде чем высаживать
 ru s3 | Растение, которое сразу из тёплой комнаты попадает на ветер и солнце, останавливается или получает ожог. Около недели удлиняйте прогулки и заносите, если обещают заморозок. Высаживайте, когда прогрелась почва, а не только воздух, и полейте. Стебель томата можно заглубить чуть глубже. С перцем, капустными и базиликом так не делают.
 ru s4h | Что добавляет традиция
-ru s4 | Англо-американские альманахи советуют сеять и высаживать надземные культуры на растущей Луне и часто пропускают день новолуния и день полнолуния. Этот обычай можно соблюдать внутри окна заморозков. Обзор 2020 года в Agronomy не нашёл надёжных доказательств, что фаза меняет рост растений. Службы распространения опыта советуют опираться на заморозки, температуру почвы и сорт.
+ru s4 | Англо-американские альманахи советуют сеять и высаживать надземные культуры на растущей Луне и часто пропускают день новолуния и день полнолуния. Этот обычай можно соблюдать внутри окна заморозков. Обзор 2020 года в Agronomy не нашёл надёжных доказательств, что фаза меняет рост растений. Службы распространения опыта советуют опираться на заморозки, температуру почвы и сорт. Как эти недели ложатся на календарь 2027 года, разобрано в {article:seed-starting-calendar-2027}. Что можно посеять в середине зимы, дома или в контейнере на улице, — в {article:winter-sowing-and-microgreens}.
 de title | Aussaat im Haus
 de desc | Rechnen Sie vom letzten Frost an Ihrem Standort zurück, geben Sie den Sämlingen Licht und Wärme und gewöhnen Sie sie ans Freie. Der zunehmende Mond ist dabei nur eine freiwillige Überlieferung, keine Rechengrundlage.
 de s1h | Vom Frost zurückrechnen, nicht von der Mondphase
@@ -28,7 +28,7 @@ de s2 | Die meisten Gemüsesamen wollen feuchte, nicht nasse Erde und warme Wurz
 de s3h | Vor dem Auspflanzen abhärten
 de s3 | Eine Pflanze, die ohne Übergang aus dem warmen Zimmer in Wind und Sonne kommt, stockt oder verbrennt. Geben Sie ihr etwa eine Woche lang immer längere Zeit draußen und holen Sie sie herein, wenn Frost angesagt ist. Pflanzen Sie erst, wenn auch der Boden warm ist, nicht nur die Luft, und gießen Sie an. Tomaten dürfen Sie etwas tiefer setzen. Bei Paprika, Kohlgewächsen und Basilikum lassen Sie das.
 de s4h | Was die Überlieferung dazusagt
-de s4 | Angloamerikanische Almanache legen Aussaat und Pflanzung von Blatt-, Blüten- und Fruchtgemüse auf den zunehmenden Mond und lassen den Tag von Neu- und Vollmond oft aus. Wer mag, hält sich innerhalb der frostfreien Zeit daran. Eine Übersicht in der Zeitschrift Agronomy von 2020 fand keine verlässliche Grundlage dafür, dass die Mondphase das Wachstum verändert. Die Gartenberatung nennt Frost, Bodentemperatur und Sorte.
+de s4 | Angloamerikanische Almanache legen Aussaat und Pflanzung von Blatt-, Blüten- und Fruchtgemüse auf den zunehmenden Mond und lassen den Tag von Neu- und Vollmond oft aus. Wer mag, hält sich innerhalb der frostfreien Zeit daran. Eine Übersicht in der Zeitschrift Agronomy von 2020 fand keine verlässliche Grundlage dafür, dass die Mondphase das Wachstum verändert. Die Gartenberatung nennt Frost, Bodentemperatur und Sorte. Wie diese Wochen im Kalender 2027 liegen, steht in {article:seed-starting-calendar-2027}. Was Sie mitten im Winter säen können, im Haus oder in einem Behälter draußen, steht in {article:winter-sowing-and-microgreens}.
 es title | Sembrar en casa
 es desc | Cuenta hacia atrás desde la última helada de tu huerto, da luz y calor a las plántulas y acostúmbralas al exterior. La luna creciente es una tradición que puedes seguir dentro de ese cálculo, no el cálculo mismo.
 es s1h | Cuenta desde la helada, no desde la fase
@@ -38,7 +38,7 @@ es s2 | Casi todas las semillas de hortaliza quieren un sustrato húmedo, no enc
 es s3h | Acostumbrarlas antes de plantar
 es s3 | Una planta que sale de golpe de una habitación cálida al viento y al sol se para o se quema. Durante cerca de una semana, alarga las salidas y métela si anuncian helada. Planta cuando también el suelo esté templado, no solo el aire, y riega al plantar. Al tomate le va bien enterrar un poco el tallo. Al pimiento, a las coles y a la albahaca, no.
 es s4h | Lo que añade la tradición
-es s4 | Los almanaques angloamericanos proponen sembrar y trasplantar hojas, flores y frutos en luna creciente, y a menudo dejan sin siembra el día de luna nueva y el de luna llena. Quien quiera, puede seguir esa costumbre dentro del periodo sin heladas. Una revisión de 2020 en la revista Agronomy no halló pruebas fiables de que la fase cambie el crecimiento. Los servicios de extensión señalan la helada, la temperatura del suelo y la variedad.
+es s4 | Los almanaques angloamericanos proponen sembrar y trasplantar hojas, flores y frutos en luna creciente, y a menudo dejan sin siembra el día de luna nueva y el de luna llena. Quien quiera, puede seguir esa costumbre dentro del periodo sin heladas. Una revisión de 2020 en la revista Agronomy no halló pruebas fiables de que la fase cambie el crecimiento. Los servicios de extensión señalan la helada, la temperatura del suelo y la variedad. Cómo caen esas semanas en el calendario de 2027 está en {article:seed-starting-calendar-2027}. Lo que puedes sembrar en pleno invierno, dentro o en un recipiente a la intemperie, está en {article:winter-sowing-and-microgreens}.
 fr title | Semer à l’abri
 fr desc | Comptez à rebours depuis la dernière gelée de chez vous, donnez de la lumière et de la chaleur aux jeunes plants et habituez-les dehors. La lune croissante est une tradition que l’on peut suivre dans ce calcul. Elle ne le remplace pas.
 fr s1h | Compter depuis le gel, pas depuis la phase
@@ -48,7 +48,7 @@ fr s2 | La plupart des graines de légume veulent un terreau humide, pas détrem
 fr s3h | Les habituer dehors avant de planter
 fr s3 | Un plant qui passe sans transition d’une pièce chaude au vent et au soleil bloque ou brûle. Pendant environ une semaine, allongez les sorties et rentrez-le si une gelée est annoncée. Plantez quand le sol aussi s’est réchauffé, pas seulement l’air, et arrosez à la plantation. On peut enterrer un peu la tige d’une tomate. On ne le fait pas pour le poivron, les choux ni le basilic.
 fr s4h | Ce que la tradition ajoute
-fr s4 | Les almanachs anglo-américains proposent de semer et de planter feuilles, fleurs et fruits en lune croissante, et laissent souvent de côté le jour de la nouvelle lune et celui de la pleine lune. On peut suivre cet usage tant qu’on est hors gel. Une revue parue en 2020 dans la revue Agronomy n’a pas trouvé de preuve fiable que la phase change la croissance. Les services de conseil citent le gel, la température du sol et la variété.
+fr s4 | Les almanachs anglo-américains proposent de semer et de planter feuilles, fleurs et fruits en lune croissante, et laissent souvent de côté le jour de la nouvelle lune et celui de la pleine lune. On peut suivre cet usage tant qu’on est hors gel. Une revue parue en 2020 dans la revue Agronomy n’a pas trouvé de preuve fiable que la phase change la croissance. Les services de conseil citent le gel, la température du sol et la variété. La place de ces semaines sur le calendrier 2027 est dans {article:seed-starting-calendar-2027}. Ce que vous pouvez semer en plein hiver, à l’abri ou dans un contenant dehors, est dans {article:winter-sowing-and-microgreens}.
 it title | Seminare al riparo
 it desc | Conta a ritroso dall’ultima gelata del tuo orto, dai luce e calore alle piantine e falle abituare all’esterno. La luna crescente è una tradizione che puoi seguire dentro quel calcolo. Non lo sostituisce.
 it s1h | Conta dal gelo, non dalla fase
@@ -58,7 +58,7 @@ it s2 | Quasi tutti i semi da orto vogliono un terriccio umido, non fradicio, e 
 it s3h | Farle abituare fuori prima di piantare
 it s3 | Una pianta che passa di colpo da una stanza calda al vento e al sole si blocca o si scotta. Per circa una settimana allunga le uscite e riportala dentro se annunciano gelata. Metti a dimora quando anche il suolo si è scaldato, non solo l’aria, e annaffia. Al pomodoro si può interrare un poco il fusto. A peperone, cavoli e basilico no.
 it s4h | Che cosa aggiunge la tradizione
-it s4 | Gli almanacchi angloamericani propongono di seminare e trapiantare foglie, fiori e frutti in luna crescente, e spesso lasciano senza semina il giorno di luna nuova e quello di luna piena. Chi vuole, può seguire l’usanza finché si è fuori dal gelo. Una rassegna del 2020 sulla rivista Agronomy non ha trovato prove affidabili che la fase cambi la crescita. I servizi di assistenza indicano il gelo, la temperatura del suolo e la varietà.
+it s4 | Gli almanacchi angloamericani propongono di seminare e trapiantare foglie, fiori e frutti in luna crescente, e spesso lasciano senza semina il giorno di luna nuova e quello di luna piena. Chi vuole, può seguire l’usanza finché si è fuori dal gelo. Una rassegna del 2020 sulla rivista Agronomy non ha trovato prove affidabili che la fase cambi la crescita. I servizi di assistenza indicano il gelo, la temperatura del suolo e la varietà. Come quelle settimane cadono sul calendario 2027 è in {article:seed-starting-calendar-2027}. Che cosa puoi seminare in pieno inverno, al riparo o in un contenitore fuori, è in {article:winter-sowing-and-microgreens}.
 pt-br title | Semear em casa
 pt-br desc | Conte para trás a partir da última geada da sua horta, dê luz e calor às mudas e vá acostumando-as lá fora. A lua crescente é uma tradição que você pode seguir dentro dessa conta. Ela não substitui a conta.
 pt-br s1h | Conte a partir da geada, não da fase
@@ -68,7 +68,7 @@ pt-br s2 | Quase toda semente de hortaliça quer um substrato úmido, não encha
 pt-br s3h | Acostumar lá fora antes de plantar
 pt-br s3 | Uma muda que sai de uma vez de um cômodo quente para o vento e o sol trava ou queima. Por cerca de uma semana, vá alongando as saídas e recolha se a previsão for de geada. Plante quando o solo também tiver aquecido, não só o ar, e regue na hora. No tomate vale enterrar um pouco o caule. No pimentão, no repolho e no manjericão, não.
 pt-br s4h | O que a tradição acrescenta
-pt-br s4 | Os almanaques anglo-americanos sugerem semear e transplantar folha, flor e fruto na lua crescente, e muitas vezes deixam sem semeadura o dia de lua nova e o de lua cheia. Quem quiser, segue esse costume enquanto estiver fora da geada. Uma revisão de 2020 na revista Agronomy não encontrou evidência confiável de que a fase mude o crescimento. Os serviços de extensão apontam a geada, a temperatura do solo e a cultivar.
+pt-br s4 | Os almanaques anglo-americanos sugerem semear e transplantar folha, flor e fruto na lua crescente, e muitas vezes deixam sem semeadura o dia de lua nova e o de lua cheia. Quem quiser, segue esse costume enquanto estiver fora da geada. Uma revisão de 2020 na revista Agronomy não encontrou evidência confiável de que a fase mude o crescimento. Os serviços de extensão apontam a geada, a temperatura do solo e a cultivar. Como essas semanas caem no calendário de 2027 está em {article:seed-starting-calendar-2027}. O que dá para semear no meio do inverno, em casa ou num recipiente lá fora, está em {article:winter-sowing-and-microgreens}.
 ja title | 室内で種をまく
 ja desc | 自分の畑の終霜から週を逆算し、苗に光と暖かさを与えて、外の空気に慣らします。満ちていく月は、その計算のあいだで任意に合わせる言い伝えです。計算の代わりにはなりません。
 ja s1h | 月の相からではなく、霜から数える
@@ -78,7 +78,7 @@ ja s2 | 多くの野菜の種は、濡れていない程度に湿った用土と
 ja s3h | 植える前に外へ慣らす
 ja s3 | 暖かい部屋から風と日ざしへいきなり出すと、株は止まるか葉焼けします。およそ一週間、外に出す時間を延ばし、霜の予報があれば取り込みます。空気だけでなく土が温まってから植え、そのとき水をやります。トマトは茎を少し深植えして構いません。ピーマン、アブラナ科、バジルは深植えしません。
 ja s4h | 言い伝えが付け加えること
-ja s4 | 英米の農事暦は、葉・花・実の種まきと植え付けを満ちていく月に置き、新月の日と満月の日はしばしば外します。霜の心配がない期間の中で、その習慣に従うことはできます。2020年の学術誌 Agronomy の総説は、月の満ち欠けが生育を変える信頼できる証拠を見つけていません。普及機関が挙げるのは、霜、地温、品種です。
+ja s4 | 英米の農事暦は、葉・花・実の種まきと植え付けを満ちていく月に置き、新月の日と満月の日はしばしば外します。霜の心配がない期間の中で、その習慣に従うことはできます。2020年の学術誌 Agronomy の総説は、月の満ち欠けが生育を変える信頼できる証拠を見つけていません。普及機関が挙げるのは、霜、地温、品種です。その週を2027年の暦のどこに置くかは {article:seed-starting-calendar-2027} にあります。真冬に、室内か、外に置いた容器でまけるものは {article:winter-sowing-and-microgreens} にあります。
 @@ pruning | rhs-prune,rhs-apple-prune,rhs-plum,study | apple,pear,plum,raspberry
 en title | Pruning fruit trees and cane fruit
 en desc | Prune apples and pears in the dormant season if you understand the tree. In damp climates, stone fruit is often pruned in summer. A waning moon is a tradition, not the reason the cut heals.
